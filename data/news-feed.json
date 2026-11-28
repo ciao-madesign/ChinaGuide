@@ -1,16 +1,40 @@
 {
-  "generatedAt": "2026-11-27T14:50:28.439Z",
+  "generatedAt": "2026-11-28T13:58:52.430Z",
   "sources": {
     "xinhua": {
       "status": "ok",
       "feedUrl": "https://news.google.com/rss/search?q=site%3Anews.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Xinhua News | High-speed rails in China's Yangtze River Delta top 8,500 km as three new lines open",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeTdXOE9wX180MWVoMW5BOGdRNGpDc0ZtT21iNDBDb09LbWtwajA3M3EwQU01Q3FudzB3SmJNb2Zlc0t3VnBrdkVydG1uQzFWWkJCNXdzRVlLeGN1bk9lcXQwU1hycldpdHItZFdULWtFWkVuNGszT1R4OHI?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 04:43:11 GMT",
+          "title": "Xinhua Middle East news summary at 2200 GMT, Nov. 27",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sYTlsX0xOY05UcUNhbmJkdWRobjhYcWFJM0hBTnVrLVpPWXRBYlJWVzlTZWxIbEV6YnJ3ZW5TWEd3Z2xMblE2LWpybS1lX3dlaTR4WTBRR1J1V0hsak5zdFpLWGVhXzFGS3RkaE1jTzlxaFc2RHMyZlNxaG8?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 21:52:30 GMT",
           "source": "Xinhua",
-          "text": null
+          "text": [
+            "JERUSALEM -- Israeli opposition bloc leader Gadi Eisenkot said Friday he intends to form a new government within the eight days remaining in his mandate, accusing Prime Minister Benjamin Netanyahu's Likud party of conducting unity negotiations without any genuine intention of reaching an agreement.",
+            "In a social media post, Eisenkot said that the two sides had held five meetings over two weeks, but Likud allegedly refused to make concrete proposals or compromise on key issues, including removing far-right parties from the government, establishing a state commission of inquiry into the Oct. 7, 2023 attack, and passing legislation requiring broader military service. (Israel-Forming New Gov't-Gadi Eisenkot)",
+            "KUWAIT CITY -- Kuwait on Friday summoned Iran's ambassador Mohammad Totonchi to protest a drone attack that killed two Italian nationals and wounded two others in the Gulf country a day earlier.",
+            "In a statement on social media platform X, Kuwait's Foreign Ministry said it had handed Totonchi a formal protest note over what it described as \"continued Iranian attacks\" against the country, the latest of which it said targeted a vital facility and caused \"extensive material damage.\" (Kuwait-Iranian Ambassador-Summoning)",
+            "GAZA -- Izz al-Din, son of Hamas' political bureau chief Khalil al-Hayya, survived an Israeli airstrike targeting a residential apartment in Gaza City on Friday, which wounded six Palestinians, including members of his family, Hamas sources said.",
+            "Bassem Naim, a member of Hamas' political bureau, said in a statement that al-Hayya's youngest surviving son and his family survived what he described as an Israeli assassination attempt. (Gaza-Hamas-Killing)",
+            "JERUSALEM -- Head of Israel's intelligence agency Mossad, Roman Gofman, is pushing for an independent Israeli strike on Iran if the United States decides against a joint attack, Israeli daily Yedioth Ahronoth and news website Ynet reported on Friday.",
+            "According to the report, Gofman argued in the latest security discussions that waiting longer could allow an \"operational threat\" to develop. (Israel-Iran-Mossad)  ■"
+          ]
+        },
+        {
+          "title": "Chinese business community urges U.S. to withdraw proposed tariffs",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sVE9TSmVoakNsclQ0bGtpNmxpN0hGWUpNV3A5X0JmdXI1ZVNOaG1Fa1BGNWxSbGNXamhUQzRIOUl5UXg0MjVKcmdEZHJ5UlNaOVZLUGZBTWJ2YVlud3RUS2NiRTY5SjM3MlRKYXJqQXNPS3Vld1g1TmpUQm8?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 12:34:15 GMT",
+          "source": "Xinhua",
+          "text": [
+            "BEIJING, Nov. 27 (Xinhua) -- The Chinese business community has urged the United States to withdraw its proposed additional tariffs on China and 13 other economies following a Section 301 investigation into alleged \"structural excess capacity\" in manufacturing sectors, the China Council for the Promotion of International Trade (CCPIT) said Friday.",
+            "The Office of the United States Trade Representative recently announced findings of its Section 301 investigation and proposed imposing additional tariffs on 14 economies, including China.",
+            "\"The Chinese business community firmly opposes this,\" a CCPIT spokesperson said, adding that the community rejects the claim of \"structural excess capacity\" as a false narrative and opposes the U.S. side using the allegation as a pretext to interfere in normal China-U.S. economic and trade exchanges.",
+            "Assessments of industrial supply and demand conditions should take into account factors including global market demand, technological progress and investment cycles, the spokesperson said. Trade surpluses are shaped by multiple factors such as the international division of labor, market demand and macroeconomic conditions, and trade surpluses alone are insufficient to determine structural excess capacity.",
+            "Tariff wars and trade wars benefit no one, the spokesperson said, adding that broad-based tariff hikes will push up procurement costs for U.S. downstream enterprises, place additional burdens on consumers and disrupt global industrial and supply chains.",
+            "The Chinese business community calls on the United States to withdraw the proposed tariff measures and resolve relevant issues through consultations with China on the basis of equality, respect and mutual benefit, to maintain stable and sound China-U.S. economic and trade relations, the spokesperson said.",
+            "The CCPIT will continue to follow the concerns of Chinese and U.S. enterprises and foster practical cooperation and communication among the business communities of China, the United States and other countries, the spokesperson added.  ■"
+          ]
         },
         {
           "title": "Xinhua China news advisory -- Nov. 27",
@@ -23,45 +47,6 @@
             "-- News Analysis: China's AI industry is far more than a market bubble",
             "-- Feature: Tibetan director tells plateau stories to world",
             "http://www.youtube.com/user/ChinaViewTV  ■"
-          ]
-        },
-        {
-          "title": "Xinhua world news summary at 0030 GMT, Nov. 27",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lVkF4N282ZGRFalZhNHdVcU5iU3NWSFhtTFBEWC03UHRlRnFHcXBnYXVaa3BVeVdTdmtZS1hzRzYwSHBLLS13OEY1OVVoRmZxZjJkN2dDak9HWjZvbVRUY0hiakUxeWNHdFhWSGJydTRJQS1uZEp0VXRlelA?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 00:19:00 GMT",
-          "source": "Xinhua",
-          "text": [
-            "MEXICO CITY -- Mexican President Claudia Sheinbaum reaffirmed Mexico's solidarity with Cuba on Thursday, voiced opposition to any trade or energy blockades imposed on the Caribbean island, and defended the Cuban people's right to determine their own destiny.",
-            "During her daily press conference, the president stressed that Mexico's foreign policy is rooted in respect for the self-determination of peoples, and stated that no country should intervene in Cuba's internal affairs. (Mexico-Cuba)",
-            "WASHINGTON -- A powerful storm swept across the U.S. East Coast on Thursday, Thanksgiving Day, triggering flood warnings, causing flight delays and leaving more than 800,000 people without electricity.",
-            "High-wind and flood warnings were in effect from Virginia Beach to New York City, while Philadelphia, Baltimore and Washington, D.C. also experienced severe weather. (US-Storm)",
-            "MINSK -- Russia and Ukraine exchanged the bodies of fallen military personnel at the Nova Guta border crossing between Belarus and Ukraine on Thursday, BelTA news agency reported.",
-            "The Russian side handed over 250 bodies to Ukraine, while Ukraine transferred 22 bodies to Russia, according to the report. (Belarus-Russia-Ukraine-Bodies)",
-            "HELSINKI -- Finland will extend its Border Security Act through the end of 2028, and its land border crossings with Russia will remain closed until further notice, the Ministry of Interior said Thursday.",
-            "Finnish President Alexander Stubb is expected to approve the two-year extension on Friday after parliament passed it on Nov. 18. The extension will take effect on Dec. 1, with the law's provisions unchanged, according to a press release issued by the ministry. (Finland-Border)  ■"
-          ]
-        },
-        {
-          "title": "Roundup: Eurozone countries agree to nominate Spain's Hernandez de Cos as next ECB president",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBybFFMRm9tUkhQb1ZfOS1SbVduaHJITnZFX1FxT0d1eUVObENZeDhsUGJqd2d4QnJ1bjhyY2c2QTE3d1gtVmNHYzNyY2p6SGV0SWI2bzBGZ2ZMZ1lzaGR5d2x1Zktla3lPZUpQdnRKZEM2U0FyYWdhN0JiVEU?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 19:18:30 GMT",
-          "source": "Xinhua",
-          "text": [
-            "BRUSSELS, Nov. 26 (Xinhua) -- Eurozone member states have agreed to recommend Spain's Pablo Hernandez de Cos to succeed Christine Lagarde as president of the European Central Bank (ECB), European Council President Antonio Costa said Thursday.",
-            "The member states also agreed to recommend France's Laurence Boone and Germany's Markus Brunnermeier as members of the ECB's Executive Board, Costa said in a post on social media platform X.",
-            "Costa said he would propose that the European Council launch consultations with the European Parliament and the ECB's Governing Council.",
-            "\"This will pave the way for the formal appointment of the new ECB leadership by the European Council in December,\" he said.",
-            "French President Emmanuel Macron also welcomed the agreement on the three candidates in a post on X, describing them as a balanced team that would serve the stability and prosperity of the eurozone.",
-            "Spanish Prime Minister Pedro Sanchez welcomed the prospect of a Spaniard leading the ECB, saying that Spain was playing a greater leadership role in Europe than ever before, according to Spanish media reports.",
-            "Spain's Economy Ministry said Hernandez de Cos' experience, independence and ability to engage in dialogue would help the ECB navigate a complex economic environment marked by uncertainty and volatility, Spanish news agency EFE reported.",
-            "On Nov. 6, Eurogroup President Kyriakos Pierrakakis announced that Hernandez de Cos of Spain and Klaas Knot, former governor of the Dutch central bank had been nominated for the ECB presidency.",
-            "Hernandez de Cos has served as general manager of the Bank for International Settlements (BIS) since July 2025. He was governor of the Bank of Spain from 2018 to 2024.",
-            "Lagarde, who took office in November 2019, is due to step down on Feb. 7, 2027, nearly nine months before the scheduled end of her eight-year term.",
-            "The appointment process comes amid a broader leadership reshuffle at the ECB, with two other members of its six-member Executive Board, Isabel Schnabel and Philip Lane, also due to leave office in the first half of 2027.",
-            "Under EU rules, the ECB president is appointed by the European Council on a recommendation from the Council of the EU, following consultations with the European Parliament and the ECB's Governing Council. The president serves a non-renewable eight-year term.",
-            "The leadership transition comes at a challenging time for the eurozone economy, as rising energy prices fuel inflationary pressures and pose downside risks to economic growth.",
-            "In its autumn economic forecast released on Nov. 17, the European Commission projected eurozone economic growth of 1.2 percent in both 2026 and 2027, with inflation expected to reach 3.2 percent and 3.1 percent, respectively, well above the ECB's medium-term target of 2 percent.",
-            "The ECB kept its key interest rates unchanged on Oct. 29, following two rate increases in June and September, leaving its benchmark deposit facility rate at 2.5 percent.  ■"
           ]
         },
         {
@@ -113,9 +98,23 @@
           ]
         },
         {
-          "title": "Xinhua News | World's longest underwater shield-built highway tunnel reaches milestone in east China",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5veDZqVzhHZzJTSm1PbWEtelJxYzU2TEZfTV9pbGs3T3hEOE9XR1Z1VXphZWREcE9mOU1HX3hZRnFuQ3NMZWJwbFAxcHplMEFXejRialRKVkN3Y3ZCSmNPMk5hUGNEUDVpMGh2UWxTcXg0RXprOFREeGZaMEc?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 12:40:31 GMT",
+          "title": "Xinhua China news advisory -- Nov. 26",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HdTNlV1l6YTgyeXVFaklrUkJFcUk4TjdlZTZ2aFVuNzNRYVZhc0QxWjJKMGd0T3BsZzg5cnVheTBTeTdSenVZSGJmdmlzTmVaNE1STGJuekk2ZEVmRmh6TlktUVN0TzNyX1hvQkRWSW12QklpZTNpVVU4UW8?oc=5",
+          "pubDate": "Thu, 26 Nov 2026 02:45:30 GMT",
+          "source": "Xinhua",
+          "text": [
+            "BEIJING, Nov. 26 (Xinhua) -- The following are news items about China to be covered or pursued by Xinhua on Thursday.",
+            "-- Xinhua Headlines: China's high-standard opening up creates new opportunities for global cooperation",
+            "-- China Focus: From procurement to plates, digital oversight safeguards school meals in SW China",
+            "-- China Focus: Global delegates discuss water governance at millennia-old living heritage site",
+            "-- Economic Watch: Chinese enterprises carve lab-grown diamonds into cultural icons",
+            "http://www.youtube.com/user/ChinaViewTV  ■"
+          ]
+        },
+        {
+          "title": "Xinhua News | 30 killed, 25 injured in truck fire in Egypt's Giza, investigation underway",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xQmJzWWR5UEwwaWZjN0l0N2JDa21aYWthZllFQUE2Y1dwYURaUHd5eUlNVmZfVXNjYUh0VnVJbWRqQUR4aGJSMkV0SGx5WjFJZVJKVDgyaVZ4LUVJVXMteFFBU0pKQ2wxcjVlYWcxMHBseng1YW9Lay1jUUQ?oc=5",
+          "pubDate": "Thu, 26 Nov 2026 01:18:31 GMT",
           "source": "Xinhua",
           "text": null
         }
@@ -126,33 +125,29 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Apeople.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Wudang-Changshun expressway opens to traffic in China's Guizhou",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBCWkxQZVBmOVR4ejQ1ZEVxWUpjdzY1anFveEhmakplczRnWUtnMzdhcXpNUWNlM1N6WDRxWS1ZOGRoWnctYU5OX3ZROGVuZnVZTG9kZ0pwZHhPbHBsdDMtQzBKUQ?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 08:53:00 GMT",
+          "title": "Bangkok hosts seminar on \"Xi Jinping: On Respecting and Protecting Human Rights\"",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjOHE5VThvdm0wOTZzR0xvV2Q5Qkd0ZE5DUkpjMFA0ZDk5aVRmTGFqeHJJeFFMdGdzQ2REUFR4Z3ZUX0d3NjBGMVlSd3VONU10cUtGVHREMUpVd1R2N05RaEVUcWY?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 02:57:00 GMT",
           "source": "People's Daily Online",
           "text": [
-            "An aerial drone photo taken on Nov. 27, 2026 shows a car passing through the Jianpo toll station along the Wudang-Changshun expressway in southwest China's Guizhou Province. The Wudang-Changshun expressway, invested, constructed and operated by China Railway Construction Corporation, was officially completed and opened to traffic on Friday.",
-            "The 115-km long expressway, linking Wudang District of Guiyang City and Changshun County of Qiannan Bouyei and Miao Autonomous Prefecture in Guizhou, is a six-lane, bidirectional highway with a design speed of 100 kilometers per hour. It is expected to effectively boost the capacity of the urban expressway network in central Guizhou. (Xinhua/Yang Wenbin)",
-            "A drone photo taken on Nov. 27, 2026 shows the Jinqi grand bridge along the Wudang-Changshun expressway in southwest China's Guizhou Province.(Xinhua/Yang Wenbin)",
-            "A drone photo taken on Nov. 27, 2026 shows the Jinqi grand bridge along the Wudang-Changshun expressway in southwest China's Guizhou Province.(Xinhua/Yang Wenbin)",
-            "A drone photo taken on Nov. 27, 2026 shows the Jinqi grand bridge along the Wudang-Changshun expressway in southwest China's Guizhou Province. (Xinhua/Yang Wenbin)",
-            "An aerial drone photo taken on Nov. 27, 2026 shows a car traveling across a bridge along the Wudang-Changshun expressway in southwest China's Guizhou Province. (Xinhua/Yang Wenbin)",
-            "A panoramic drone photo taken on Nov. 27, 2026 shows the Wangjiazhai interchange along the Wudang-Changshun expressway in southwest China's Guizhou Province. (Xinhua/Yang Wenbin)",
-            "A drone photo taken on Nov. 27, 2026 shows the Jinqi grand bridge along the Wudang-Changshun expressway in southwest China's Guizhou Province. (Xinhua/Yang Wenbin)",
-            "An aerial drone photo taken on Nov. 27, 2026 shows vehicles traveling through the Wangjiazhai interchange along the Wudang-Changshun expressway in southwest China's Guizhou Province. (Xinhua/Yang Wenbin)"
+            "BANGKOK, Nov. 27 (Xinhua) -- An academic seminar on the book \"Xi Jinping: On Respecting and Protecting Human Rights\" was held in Bangkok on Thursday.",
+            "More than 50 experts and scholars from Thailand and China attended the event, which was co-hosted by the China Society for Human Rights Studies, the Chinese Embassy in Thailand, China International Communications Group, the Thai-Chinese Cultural Promotion Committee and the Asia-Pacific Think Tank.",
+            "The theme of the seminar was: \"The ultimate human right is that people can lead a happy life.\"",
+            "In his address, Phinij Jarusombat, former deputy prime minister of Thailand and chairman of the Thai-Chinese Cultural Promotion Committee, said that China has achieved remarkable progress in its human rights cause, and that the international community may study and learn from China's people-centered philosophy for advancing human rights.",
+            "He said that the publication of the Thai edition of the book will help Thai readers get a deeper understanding of China's governance wisdom, and further promote understanding between the peoples of Thailand and China.",
+            "Li Jijuan, counselor of the Chinese embassy in Thailand, said that every country has its unique history, culture, social system and stage of development, and the practices of and paths to safeguarding human rights would invariably differ.",
+            "In advancing human rights, Li said, China has always proceeded from its own national conditions, achieving a historic feat of eradicating absolute poverty, and putting in place the world's largest education, social security, and medical and healthcare systems.",
+            "Thailand, with its rich historical and cultural heritage, has also accumulated much experience in promoting development and safeguarding people's livelihoods, Li said, adding that improving people's well-being has always been a key driver behind China-Thailand cooperation.",
+            "Yu Yunquan, vice president of China International Communications Group, said that a happy life for the people represents the ultimate human right.",
+            "Putting the people first and consolidating the foundation of human rights by improving people's livelihoods, embracing harmony amid diversity and broadening pathways for human rights through mutual learning, and advocating a shared future and pooling strength for human rights through practical cooperation, all to jointly advance global human rights governance in a fairer, more just, reasonable and inclusive direction, reflect the broad consensus reached through human rights exchanges between China and Thailand, Yu said.",
+            "Zhang Yonghe, executive council member of the China Society for Human Rights Studies and executive dean of the Human Rights Institute at Southwest University of Political Science and Law, noted that the joint statement issued by the Chinese and Thai governments in February 2025 proposed a forward-looking, people-centered vision, which further strengthened the idea that China and Thailand are one family, and provided a good perspective for observing human rights exchanges between the two countries.",
+            "[continua sulla fonte originale]"
           ]
         },
         {
           "title": "Colorful crops air-dry at Huangling Village in E China's Jiangxi",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VdmQtOTRkT1VVaF9RbldkVlgxd1cxbW9tSDBDVVVjbF93eUZzSXhuR3lJSE04VzZkeTRwQldqSnIwUWZwbS1sZUROa2gxMEt1emhpck5SeFFBbmt0OWIxaUZTeGM?oc=5",
           "pubDate": "Fri, 27 Nov 2026 08:30:00 GMT",
-          "source": "People's Daily Online",
-          "text": null
-        },
-        {
-          "title": "How the financial \"life-giving rain\" seeps into the soil",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TSTYtYjktN3d2NzBfVmQ3QXNlR2YtZUl1SHZpbEVLWGFTVUlFSDRMZzZOdnBtZUZzWHI0Q3dUMEEwSVRTODhoVGxhbjdmTFdOSkRMMmlLMkVhS3c3UGR6eGFsVQ?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 07:17:00 GMT",
           "source": "People's Daily Online",
           "text": null
         },
@@ -166,6 +161,21 @@
             "Building on the achievements and outcomes of APEC 2026, Vietnam will promote regional cooperation when it hosts the forum in 2027, with priorities including digital trade, economic resilience, digital literacy, supply chain cooperation and food security, Vu said.",
             "He highlighted the APEC Trade Digitalization Cooperation Framework (2027-2030), adopted by APEC leaders in Shenzhen in November, saying Vietnam will prioritize applying digital technologies to trade to reduce transaction costs, modernize customs, expand e-documentation and improve interoperability among digital trade systems of APEC economies.",
             "Furthermore, Vietnam will build on the APEC Roadmap for Innovative, Competitive and Resilient Services (2026-2035), adopted during the 2026 leaders' week, to strengthen the competitiveness of the services sector and facilitate cross-border services trade, he added."
+          ]
+        },
+        {
+          "title": "Medical students from Americas explore China's healthcare in week-long program",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hQjVJTGNXRU5UTXZxTDJ0elR0WGcwaTN4cHdLbTktWm1tek4yanZjOHJnUjF3NE5oR25NVEdHYllQdTRCLUtIazhxSXJENHF4TVFRVHNBVzJBMHRrMG1OUEdvQQ?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 05:55:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "BEIJING, Nov. 26 (Xinhua) -- Twenty medical students and faculty members from Columbia University, the Massachusetts Institute of Technology, and leading medical schools in Latin America are traveling across China this week, as part of a program to gain in-depth understanding of healthcare cooperation and people-to-people exchanges.",
+            "The program, which runs from Nov. 22 to 29, takes the delegation through Beijing, Tianjin, Guangzhou and Shenzhen for academic visits and cultural immersion, according to the China Center for International People-to-People Exchange under the Ministry of Education.",
+            "In meetings with Chinese medical experts Zhong Nanshan and Zhang Boli, the visitors exchanged in-depth views on public health, traditional Chinese medicine (TCM) inheritance and innovation, and medical education, gaining first-hand insights into China's healthcare development and research achievements.",
+            "The group is scheduled to tour institutions including Peking Union Medical College Hospital, Capital Medical University, the National Modern TCM Innovation Center, Guangzhou Laboratory and the Shenzhen University Medical School, and will attend the 2026 World Life Science Conference in Guangzhou, south China's Guangdong Province.",
+            "The program is part of a broader initiative to invite 100,000 young Americans to China over five years for study, research and dialogue.",
+            "Such programs point to growing mutual enthusiasm for hands-on, grassroots engagement. Past exchanges, such as an August visit by a Harvard public health delegation researching aging and healthcare reform in China, highlight U.S. interest in China's relevant expertise.",
+            "The program, which turns political consensus into youth exchange practice, has further enhanced mutual understanding and friendship, an official with the center said, adding that China will build more platforms to support medical exchanges among young people and promote global health development."
           ]
         },
         {
@@ -183,24 +193,35 @@
           ]
         },
         {
-          "title": "Explainer: How is China exploring space together with the world?",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvZXpqaDBKanRQcUo5SEFqUkg3Y1EzYmxHeE1LT1lsZUpBVHRHRndXUlFhLVUzQlJjWUd0Q01pVFRHNThwQ1J0Vi1mMlBmM3JvWWhOZkdUUnBMQlhXMkRKeERsRQ?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 00:57:00 GMT",
+          "title": "Japan disrupts peace, tranquility in Asia-Pacific: Chinese spokesperson",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UVDRnNFByb1RLNFg5czNTbFhLSmRUdlJOOWNfNDNMUHBxS0V3eHdSa3VBMjhVZGpYMmNaX2FaUlBIc1FNYWcydjNDRTRyVlVyZ0UzT2k3bFdtOXpINmpEX01Edjk?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 01:37:00 GMT",
           "source": "People's Daily Online",
           "text": [
-            "This image captured at Beijing Aerospace Control Center on Nov. 25, 2026 shows a group picture of the crew of Shenzhou-23 and Shenzhou-24 spaceships. (Xinhua/Jin Liwang)",
-            "BEIJING, Nov. 26 (Xinhua) -- From welcoming foreign astronauts aboard its space station to sharing lunar samples with scientists worldwide and providing satellite services across borders, China is steadily expanding international cooperation in space.",
-            "As its space program advances, China is making international collaboration an increasingly integral part of its efforts, creating more opportunities for countries to participate in space missions, share scientific resources and benefit from the peaceful use of space.",
-            "This image captured at Beijing Aerospace Control Center on Nov. 25, 2026 shows the crew of Shenzhou-24 entering China's Tiangong space station. (Xinhua/Jin Liwang)",
-            "On Wednesday, Pakistani astronaut Muhammad Zeeshan Ali joined Chinese astronauts Tang Hongbo and Wu Yi aboard the Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center in northwest China's Gobi Desert.",
-            "The spacecraft docked with the Tiangong space station at 11:56 a.m. Beijing time (0356 GMT) on Wednesday, according to the China Manned Space Agency (CMSA). Ali thus became the first foreign astronaut to board the Chinese space station and the first Pakistani to travel into space.",
-            "His participation in the mission followed an agreement on astronaut selection and training signed by China and Pakistan in February 2025, marking a new stage in bilateral space cooperation that has evolved from satellite development to crewed spaceflight.",
-            "According to a CMSA spokesperson, four China-Pakistan cooperative projects in biotechnology and materials will be carried out during the mission. Ali will also conduct an in-orbit experiment involving photosynthetic cyanobacteria.",
-            "On the significance of the mission, Ali said, \"Now it is time to show this great achievement in orbit and send the world a message that we work hand in hand for the peaceful utilization of space.\"",
-            "Pakistani President Asif Ali Zardari said the historic cooperation demonstrated China's remarkable progress in space science and technology, its firm commitment to the peaceful use of outer space, and the significance of building a community with a shared future for humanity.",
-            "A man takes photo of a lunar sample collected from the far side of the Moon by China's Chang'e-6 mission, in Vienna, Austria, Sept. 14, 2026. (Xinhua/He Canling)",
-            "International cooperation in China's space program extends beyond crewed missions to lunar exploration, where foreign partners are increasingly involved in both scientific missions and research.",
-            "Chang'e-4 and Chang'e-6 each carried four international payloads. The Chang'e-7 mission is set to carry six international scientific instruments developed by six countries and one international organization, while Chang'e-8 is expected to carry payloads involving 11 countries and regions and one international organization.",
+            "BEIJING, Nov. 26 (Xinhua) -- Japan's moves to expand its military presence in the South China Sea and deepen military cooperation with regional countries are undermining regional peace and stability, a Chinese defense ministry spokesperson said Thursday.",
+            "The National Institute for Defense Studies under Japan's Ministry of Defense recently released the so-called China Security Report 2027, recommending that Japan maintain its presence in the South China Sea and strengthen minilateral cooperation with allies and partners. Japan has also announced plans to provide the Philippines with coastal surveillance radars and surveillance drones under its Official Security Assistance program.",
+            "The report, under the guise of academic research, seeks to justify Japan's interference in the South China Sea issue, fuel tensions in the Asia-Pacific and smear China's legitimate law-enforcement operations, said Chen Xi, spokesperson for China's Ministry of National Defense, at a regular press conference.",
+            "It also exposes the Japanese authorities' ambitions to expand their military capabilities and break free from the country's exclusively defense-oriented principle, Chen said, urging the international community to remain highly vigilant.",
+            "The South China Sea islands are China's inherent territory, and Japan, as a non-party to the South China Sea issue, has no right to make irresponsible remarks on the matter, Chen stressed.",
+            "During World War II, Japan committed numerous crimes in China, including the illegal occupation of China's islands and reefs in the South China Sea, which led to the immense suffering of the Chinese people, Chen said.",
+            "In recent years, Japan has used so-called external threats as a pretext to incite security concerns among neighboring countries, supply weapons and equipment to regional countries such as the Philippines, and form exclusive military groupings, he said.",
+            "By provoking confrontation in an attempt to expand its military presence in the South China Sea, Japan has harmed the common interests of regional countries and disrupted peace and tranquility in the Asia-Pacific, Chen said.",
+            "\"We require the Japanese side to stop fueling tensions over the South China Sea issue. Any attempt to challenge China's sovereign rights and interests and undermine regional peace and stability will not succeed,\" he said."
+          ]
+        },
+        {
+          "title": "28th China Hi-Tech Fair kicks off in Shenzhen",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNcm9xcHR6U2J4NFNBSmJ1WU9jMlFHdG12OF9LS1JOV1EwY2lJdUZUeXBEWmxkRGdHRUtULWhxQ3JWTWlzWXVMektuUHlQeHliNnFFRklJdHRRWEZrUnNmak1WenI?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 00:28:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "This photo taken on Nov. 26, 2026 shows a scene of the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Liang Xu)",
+            "Foreigners learn about a BYD new energy vehicle during the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province, Nov. 26, 2026. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Liang Xu)",
+            "People learn about a vehicle-mounted drone show system platform of Shenzhen DAMODA Intelligent Control Technology Co., Ltd. during the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province, Nov. 26, 2026. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Liang Xu)",
+            "People visit the booth of China National Offshore Oil Corporation (CNOOC) during the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province, Nov. 26, 2026. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Liang Xu)",
+            "People watch a robot folding clothes during the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province, Nov. 26, 2026. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Liang Xu)",
+            "People visit a booth showcasing Huawei's HarmonyOS during the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province, Nov. 26, 2026. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Liang Xu)",
+            "People visit the booth of CRRC during the 28th China Hi-Tech Fair (CHTF) in Shenzhen, south China's Guangdong Province, Nov. 26, 2026. The three-day event kicked off at the Shenzhen World Exhibition & Convention Center (Bao'an) on Thursday. This year's CHTF features a total exhibition area of 400,000 square meters and attracts approximately 5,000 companies and institutions from over 120 countries and regions. (Xinhua/Mao Siqian)",
             "[continua sulla fonte originale]"
           ]
         },
@@ -210,32 +231,6 @@
           "pubDate": "Thu, 26 Nov 2026 08:05:00 GMT",
           "source": "People's Daily Online",
           "text": null
-        },
-        {
-          "title": "What does \"China Haul\" reveal about China?",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxOEFzTFZqNEF2S0RpUG91RmlSc1QyN2ZLanh3ajdjalpJYUN4MDhHUDRwRlRkZUJuUXhZbmFxbXlSZ2lvaExFTHVqUUNZNWZJcmZQVnpRc2YxMk1laDMweG9CMWY?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 02:57:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "Foreign visitors learn about a pocket-sized gimbal camera at a retail store of Chinese drone maker DJI in Pudong New Area, east China's Shanghai. (Photo/Wang Chu)",
-            "A trend known as \"China Haul\" has recently been gaining momentum across global social media platforms.",
-            "Foreign social media users have been enthusiastically sharing their shopping experiences in China, with many saying they plan to bring larger or additional suitcases on their next trips, while others mention that they buy novel products every time they vacation in China.",
-            "Smart products made in China, from children's smartwatches to virtual reality (VR) headsets, have become popular topics of discussion.",
-            "As online buzz continues to grow, visitor numbers are also on the rise. The latest figures from China's National Immigration Administration show that China recorded more than 11.6 million inbound visits by foreign nationals in the third quarter this year, up 15.6 percent year on year. Of these, over 8.99 million were visa-free entries, accounting for 77.5 percent of the total, a year-on-year increase of 24.1 percent.",
-            "Behind the \"China Haul\" phenomenon lies a deeper shift in how the world views Chinese products.",
-            "Technology wins hearts through innovation",
-            "Foreign influencers' unboxing lists feature not only Guochao (China chic) garments and accessories from Chinese sportswear brands such as Li-Ning and Anta, but also what have become popular Chinese tech specialties, including DJI drones, Insta360 action cameras, and Huawei foldable smartphones.",
-            "Immersive experiences with cutting-edge technology are also emerging as a new draw for inbound tourists.",
-            "At a 3D-printing flagship store in Nanshan district, Shenzhen, south China's Guangdong province, visitors can scan a QR code to start a personalized 3D-printing experience. In Huaqiangbei, a major electronics hub in Shenzhen, they can browse an array of advanced products, including artificial intelligence (AI)-powered glasses and companion robots.",
-            "Tours of smart factories, meanwhile, are becoming increasingly popular, giving visitors a close-up look at China's advanced manufacturing capabilities.",
-            "The growing popularity of Chinese tech products reflects foreign visitors' growing recognition of China's innovation capabilities.",
-            "Insta360, a Chinese camera and imaging technology company headquartered in Shenzhen, has shipped more than 10 million cameras worldwide. Its first flagship store in New York City attracted more than 1,000 visitors on its first day of operation.",
-            "Chinese drone maker DJI has long maintained a leading position in the global consumer drone market with a market share of more than 70 percent, and continues to dominate major markets in North America, Europe, and the Asia-Pacific region.",
-            "Chinese tech giant Huawei's foldable smartphones have recorded cumulative global shipments of more than 20 million units, reflecting their continuously growing market acceptance.",
-            "Boasting technological prowess and rapid innovation, Chinese brands are reshaping long-held perceptions among consumers worldwide.",
-            "A foreign visitor tries out a stringless guitar at Yingyueli Block in Huishan Ancient Town, Wuxi, east China's Jiangsu province. (Photo/Pan Zhengguang)",
-            "[continua sulla fonte originale]"
-          ]
         }
       ]
     },
@@ -249,18 +244,99 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "AI innovation and testing center opens in Shenzhen",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MandKTGRncmhKeTMxZ0d4aGVubG5wNjZMTVZ5NGdPS2RJSWhnY09lSG5aRDBoaDlpV0xHU21vTFFlQWJUUEJPVHFGWk5PYTlHRy1KTlVQUzFBRTJyNC1ZM0tRY2VBQkZocGltc29QYXMzbUZZZHhxbF9GQ2NZUQ?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 09:15:23 GMT",
+          "title": "International guests explore green urban development in China's Xinjiang",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnSTlCRTBlc0JuVTlIby01enYwM3c5Y2xuQ1VhaE1Wd3gwSXJOUzJuRElZR2hpdm8yMjRmU1BPaEJXTlZKeFlGX053TlRIZ0pWNDZONDltNU55MGRBYXZkUEdzaWtSSmxJNU9KbG5TSFNLamNyR1I3dllrTFNGdw?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 13:08:46 GMT",
+          "source": "China Daily",
+          "text": null
+        },
+        {
+          "title": "Historical polluters owe a climate debt",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sSG1odVVoT0hyTGpGMHNHY2VZN0VxcFYydDAtcnliTjk5V19UNVNDVk1MNGRKd3laNktJbHpJS2lmSGxLUEYzUkQ2WklWY0cwcV9rQkgxVzkyOVVLRlJBMFQ1ZWhkblNzZlh4dkFCT2Z2NE1QMFhSU2FFal8xZw?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 01:24:28 GMT",
           "source": "China Daily",
           "text": [
-            "TUV Rheinland Greater China formally opened its InnoHub Shenzhen innovation center on Thursday as a dedicated AI-focused testing platform.",
-            "The facility features a full-chain \"AI+\" evaluation system that captures information about user experiences, software and hardware assessment, physical AI products and AIDC infrastructure, based on the demands of real-world users.",
-            "The center uses a three-tier evaluation framework. At the first layer, it verifies the performance, safety and reliability of artificial intelligence data center infrastructure. The middle layer assesses AI foundational models and software applications for functionality, security and long-term stability. The top tier accounts for human factors and performs multimodal tests for physical AI hardware including exoskeletons, robots and imaging devices.",
-            "The structure enables early-stage validation during product definition, prototyping and iteration, helping manufacturers spot risks and increase R&D efficiency, the company said.",
-            "Eight interconnected research zones form a closed-loop workflow from user research to a certification showcase. The Shenzhen hub complements the first InnoHub launched in Shanghai in July 2025. Shanghai focuses on smart cockpits and display and acoustic experiences, while Shenzhen specializes in AIDC infrastructure, large models and physical AI, forming a dual-city layout.",
-            "Jay Yang, global senior vice-president of TUV Rheinland Electrical, said as technology becomes smarter, evaluations must stay focused on people, real-world applications and user safety.",
-            "Jason Fu, vice-president of TUV Rheinland Greater China Electrical, said said that with InnoHub Shenzhen now open, the division will explore AI evaluation through its strong industrial ecosystem and real-world applications."
+            "From Nov 9 to 22, the world turned its gaze to Antalya, Turkiye, as it hosted the 31st United Nations Climate Change Conference, or COP31. Parties such as the European Union rejected the final draft of the Antalya Pact, saying it was too weak to advance the fight against global warming. Though the conference failed to reach consensus on the pact, it highlighted the fundamental question: Who is responsible for the climate burden, and who should pay for the transition?",
+            "Climate debt is a measurable obligation stemming from the carbon emissions of industrialized nations since 1850, compounded by their failure to fulfill financial pledges. Countries that built their wealth on coal, oil and colonial labor have no moral ground to tell developing countries to halt their growth. The principle of \"Common but Differentiated Responsibilities\" must remain the bedrock of climate justice.",
+            "However, the EU's Carbon Border Adjustment Mechanism, fully implemented in 2026, reverses this logic. By imposing new costs on developing nations for goods consumed in Western markets, historical polluters are effectively charging interest on their unpaid climate debt. Demanding that these historical polluters pay is not just a moral stance; it is an economic necessity for the survival of industries in the Global South.",
+            "While the West continues to rely on fossil fuels, China has executed the largest clean energy expansion in human history. According to China's 2026 climate report, its carbon emissions per unit of GDP fell by 17.7 percent in 2025 compared to 2020. The most telling comparison comes from the International Renewable Energy Agency: half the global photovoltaic solar capacity of 2,383 gigawatts is located in China. China's solar power capacity is roughly 2.4 times the combined total of the G7 nations.",
+            "China's example proves that developing nations can pursue industrialization while achieving clean production. Emissions are reduced through strategic planning, scaled manufacturing, and technological advancements. In China, climate policy is inseparable from industrial policy.",
+            "Turkiye's 2035 pledge to the UN aims to cut emissions relative to a business-as-usual scenario. However, with nearly three-fourths of its greenhouse gases coming from the energy sector, a comprehensive transformation is mandatory. A planned transition will lead to energy independence and new production sectors, while an unplanned one will impose carbon costs on workers and create new import dependencies. Turkiye must fulfill its pledges without shifting the burden to its workers, farmers and producers.",
+            "Turkiye is uniquely positioned to champion this cause. As a member of the EU Customs Union, while maintaining deep institutional ties with Asia, Africa and the Turkic world, Turkiye can bridge diverse economic and political spheres. Looking beyond Antalya and the rhetoric, the focus must be on securing concrete financing, technology transfers and joint production capacities.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Crucial role of capital market emphasized",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LQzZpWkdyQ0tWY0djSVdmRVBaNExkVFVENXlHVjAtLU5JcllZNVpiLTJpc1pWV3pXSzJhX3pLR1lpeHNTeFI5eVFUVVo5V1JPTnJPWVdGQWpaeF9naDg1UjE2SU84ckdxcEwwT1dBOE9jLW44OUhZajdQRnlVUQ?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 22:56:47 GMT",
+          "source": "China Daily",
+          "text": [
+            "An executive meeting of the State Council, China's Cabinet, underscored on Friday the importance of the capital market to the broader economy and called for a stronger role for State-backed funds in stabilizing it, sending Chinese shares soaring in a tech-led rally.",
+            "Chaired by Premier Li Qiang, the meeting stressed that the capital market is vital to overall economic development, calling for efforts to strengthen countercyclical adjustments and tackle critical reform tasks at the same time.",
+            "It was the first time that a statement from a State Council executive meeting had explicitly referred to the \"national team\", a term for State-backed investors that buy shares during periods of market stress.",
+            "The meeting said that efforts should be made to give greater play to the \"national team\" in steadying the market and to optimize the quasi-stabilization fund function of State-owned Central Huijin Investment — an arm of China's sovereign wealth fund and a key member of the group — to provide sufficient liquidity.",
+            "Analysts said the move has given unusual prominence to the capital market's role in economic development. In a rare move, the meeting statement was released during the midday trading break, highlighting the priority that policymakers have attached to shoring up investor confidence.",
+            "The market responded with a strong surge.",
+            "The Shanghai Composite Index soared 3.73 percent to close at 3,606.49 points, while the growth-oriented ChiNext Index jumped 11.61 percent, with both posting the biggest single-day gain since October 2024. More than 400 A-share stocks hit their daily upper limits.",
+            "Liu Chunsheng, an associate professor of economics at the Central University of Finance and Economics, said the capital market helps companies raise funds for industrial upgrading, while its performance affects household wealth and consumer confidence.",
+            "By describing the market as vital to the broader economy, the meeting gave it greater prominence than earlier statements that emphasized its role as a pivot within the financial system, Liu said, a shift that suggests the additional policy support under consideration could be more substantial.",
+            "\"Market stabilization is shifting from emergency policy reactions to a standing policy framework,\" said Tao Chuan, chief economist at Guolian Minsheng Securities, with the pledge of a bigger role for the \"national team\" giving investors a clearer sense of the support they could expect during bouts of volatility.",
+            "The meeting also stressed the need to improve market-stabilizing mechanisms, give full play to existing policies, and consider and introduce new measures to promote steady and sound development of the capital market.",
+            "Efforts should be made to encourage listed companies to pay more dividends and step up share repurchases, improve policies to support and guide medium- and long-term funds into the market, and take resolute action to investigate and deal with practices such as financial fraud and noncompliant share reductions, according to the meeting.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Nigeria ties engineering to industry",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZWDZoV2I1c04xSGhGNjJ6bU1peG8tTU5TNXhsZEpScEFVdUpNQnNTT2Jadk9kLXRjZjRsZzR6X3FvNEpnN2RmX3BNUkZEWG1ERVA3TktjMVlYX1haQlA0TnFrcml1Tmk3T2tXc1RkaG4xeHdLa0lRd3BTa25oQQ?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 22:39:39 GMT",
+          "source": "China Daily",
+          "text": [
+            "Inside engineering workshops at Kaduna Polytechnic in northern Nigeria, researchers are working on an unusual mix of projects — from biopolymers that could be used in automotive components to water desalination equipment and solar-powered machines.",
+            "The projects are part of a broader effort to transform Nigeria's engineering schools from institutions focused largely on qualifications and academic research into engines of industrial innovation.",
+            "Across 10 departments at the polytechnic, researchers are being encouraged to design and fabricate machinery and components using locally available resources, while working with manufacturers to identify industrial problems that can be solved on campus.",
+            "\"As a technological institution, we place very important emphasis on skills development,\" said Muhammed Lawal Abdullahi, director of advancement at Kaduna Polytechnic.",
+            "\"The approach is driven by outcome-based research, which focuses on developing practical solutions rather than traditional academic work.\"",
+            "The approach comes as Nigeria seeks to reduce its dependence on imported machinery and components by strengthening links among universities, engineers and manufacturers.",
+            "The polytechnic has become an early testing ground for Outcome-Driven Engineering Education, or ODEE, an initiative promoted by Engineers Without Borders Nigeria, or EWB Nigeria, a nonprofit organization that works with academic institutions, industry and other partners to use engineering education and innovation to address real-world challenges.",
+            "EWB Nigeria says the framework has received the endorsement of Nigeria's National Universities Commission and is now being promoted more widely among government agencies and educational institutions.",
+            "\"We have now moved to the Federal Ministry of Innovation, Science and Technology,\" said Oladimeji Olutimehin, executive director of EWB Nigeria.",
+            "At the heart of ODEE is an effort to measure engineering education not simply by examinations, degrees and academic papers, but by what graduates can design, build and solve.",
+            "Under the model, factories and communities would bring engineering challenges to universities and polytechnics, where students could tackle them through classroom projects, final-year research and industrial placements.",
+            "Engineering experts say the drive could also open new opportunities for cooperation with China in applied research, technology development and manufacturing, while helping Nigeria develop a model suited to its own industrial needs.",
+            "For Olutimehin, China provides a useful reference point — and a potential partner — because of the links it has developed between universities, research and manufacturing.",
+            "\"China has deliberately built strong links between universities and industry, with policies and technology-transfer platforms designed to turn academic research into commercially viable technologies and products,\" he said.",
+            "The approach, he said, has evolved over the years through initiatives that encourage universities to work more closely with industry, investors and government agencies, helping translate academic research into practical industrial and commercial applications.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "CCG expels Japanese vessel intruding into waters of Diaoyu Islands",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTRjRJc294ODZSR1cySjFmVDZQckJrcXlsNXNMRUFoZmhrT3RrWXlhZTJXenEzbUx2NDJxaDI3R1pPZFRoa1lHZjNhRkJTeUtWLWtSRDUtaEFqNDZBSGdJaDZSZHFHLWlzaHJ0ekdqMG9RckVKOWtqN0NnZUpmZw?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 11:40:23 GMT",
+          "source": "China Daily",
+          "text": [
+            "The China Coast Guard took measures against a Japanese fishing boat that illegally entered the territorial waters of China's Diaoyu Islands on Friday, a spokesman said.",
+            "China Coast Guard vessels took necessary control measures against the boat in accordance with the law and warned it to leave, spokesman Jiang Lue said.",
+            "The Diaoyu Island and its affiliated islets are an inherent part of China's territory, Jiang said, urging Japan to immediately stop all acts of infringement and provocation in the area.",
+            "The China Coast Guard will continue to carry out law enforcement activities in the territorial waters of the islands to safeguard China's territorial sovereignty and maritime rights and interests, he added."
+          ]
+        },
+        {
+          "title": "'Cyblock' explores love beyond the digital divide",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhWl9WcC1SdC1OOU0tTXBNSWVmeVdnTnBzckJjVGlHS185VUJTemdBNmx5SGphNDBMVk9XcE1nU19YODJYaXFNc2RrVjRnXzlsZFpmUWxfMkd4elMxSHNlSy00TGtHUU1DWnhkVDNiWDNrRE1GaWNBY0YzMU5Idw?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 11:34:10 GMT",
+          "source": "China Daily",
+          "text": [
+            "How can a computer genius save his wife when she is on the verge of death following an unsuccessful brain cancer operation?",
+            "In the suspense romance film Cyblock, the answer takes a sci-fi twist: Before his wife dies, the husband manages to upload her consciousness to the internet. But when a new threat emerges that puts her digital existence at risk, he realizes he must enter the virtual world himself to protect her.",
+            "The film, starring Deng Jiajia as the wife and Li Mufeng as the husband, was released nationwide on Friday.",
+            "At the film's Beijing premiere on Nov 25, director Zheng Lei revealed that the story was initially inspired by the picturesque scenery of Xixi National Wetland Park in Hangzhou, Zhejiang province.",
+            "Beyond its suspenseful plot, the film also explores a philosophical question: What if the world we regard as reality is merely a dream within a virtual world?",
+            "Zheng said the idea was inspired by the famous butterfly dream parable in Zhuangzi, a foundational text of Taoism in ancient China. In the story, the philosopher Zhuangzi dreams that he is a butterfly, then wonders upon waking whether he is a man who dreamed of being a butterfly or a butterfly dreaming of being a man — prompting reflection on the uncertain boundary between reality and illusion.",
+            "Actress Deng said the two sets of costumes she wore in the film reflect different emotions and also provide a hint in the form of a pearl necklace — a pivotal clue in the movie.",
+            "Deng, who won Best Supporting Actress at the 30th Golden Rooster Awards, also said she was quite excited when she first read the script. The movie marks the first time she has brought to life the complex sci-fi process in which a character transforms from \"a silicon-based life form into something infinitely close to a carbon-based life form\"."
           ]
         },
         {
@@ -293,78 +369,6 @@
             "The ancient city's scenic area has built a shadow-play art workshop that regularly stages plays and sells cultural products, attracting tourists from across the country. Some international visitors have also experienced the art firsthand.",
             "Other local heritage items, such as clay sculpture, are also being taught to enrich traditional culture classes for young people."
           ]
-        },
-        {
-          "title": "'Space kitchen' upgrades menu as China's Tiangong welcomes first foreign astronaut",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdGtoTzBxcWgwZUxPRXVYUGxMMFpGOWU0RF9pS2VER2l0UnJ5emdPTE9hbXVURjRJeVUzdlVBR2dmTENDX0VkQXBJcU1DT00tSkdQanM3VG5KcjlSVTVnTGVIZVVhN3RXb1pZaF9XaWp3V19lRTJJT2lSeFdQUQ?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 08:13:05 GMT",
-          "source": "China Daily",
-          "text": [
-            "BEIJING -- A plate of freshly baked cakes was waiting for Pakistani astronaut Muhammad Zeeshan Ali as he entered China's Tiangong space station, offering a warm welcome to its first foreign crew member while highlighting upgrades to the \"space kitchen,\" video released by the China Manned Space Agency (CMSA) shows.",
-            "Ali and his two Chinese crewmates entered the Tiangong station on Wednesday afternoon, hours after the Shenzhou XXIV spacecraft lifted off from the Jiuquan Satellite Launch Center at 8:18 am (Beijing Time).",
-            "Shenzhou XXIII crew member Lai Ka-ying, the first astronaut from China's Hong Kong Special Administrative Region, presented a plate of small cakes fresh from the station's oven. \"I just baked these space cupcakes to welcome you,\" she said with a smile.",
-            "Shenzhou XXIII mission commander Zhu Yangzhu added, \"Baked today.\" Ali held the plate with both hands, leaned in to smell the cakes, and declared in Mandarin, \"Very good!\"",
-            "The heartwarming exchange offered an early glimpse of life aboard Tiangong during a period of joint operations involving six astronauts. Ali and two members of the Shenzhou XXIII crew are scheduled to return to Earth after the period of overlap.",
-            "Food will be an important part of Ali's adjustment to life in orbit, and how well the specially prepared meals suit his tastes and nutritional needs will be watched closely.",
-            "Preparations began well before launch. Soon after Ali and his fellow countryman Khurram Daud were selected as the final candidates for China's space mission training in April, the Astronaut Center of China (ACC) began developing the space food menu.",
-            "It reviewed and adapted items from the existing space food library to build a dedicated Pakistani food reserve of more than 100 items, developing seven specialty dishes in Pakistani flavors, including nihari beef and lamb korma.",
-            "\"We designed the recipes on the basis of ensuring energy and nutrient standards are met, taking into account the need for light, easily digestible food during the early days in orbit, and then tailored them to their personal needs,\" said Chen Junli of the ACC.",
-            "\"Pakistani people favor spices such as turmeric and curry, so we developed space foods like curry chickpeas and butter chicken that suit local tastes,\" Chen said. \"The entire production line is a fully halal one.\"",
-            "Chen added the foods went through repeated tastings and iterative recipe optimization. \"During the tastings, their feedback was positive.\"",
-            "The team also adjusted the menu based on their feedback. \"In our initial design we wanted to include popular Pakistani spiced milk tea, but after they came to China, they found Chinese black tea and rice particularly tasty, and asked for more of both during the mission, so we took that into account in the menu design,\" Chen said.",
-            "The broader \"space kitchen\" upgrades are not tailored to any single crew member. Tiangong's food repertoire has expanded to nearly 200 varieties, and the rotating menu cycle has been extended to 10 days. With microwave ovens and baking equipment, crews can now enjoy hot meals within 20 minutes and fresh bread, vegetables and nuts prepared in orbit, according to the CMSA."
-          ]
-        },
-        {
-          "title": "Beijing expands access to surgical robots through leasing",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ga1h3aUtNTVF1RFhYckpLaHNQdWFQRU1BN3BLS2psRzZBTGtBbl9pTzNxSVlIajRidksxSU5GZkZHZTlyWFdXaURSTXYzbjFKMFVzbzhiRHR3TWJxaGRyM19mbHRlV05DdnRpLS1qNEEycU9nemxMRjNYSmZTZw?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 07:46:46 GMT",
-          "source": "China Daily",
-          "text": [
-            "Beijing is expanding the use of surgical robots in hospitals through a pioneering financial leasing platform, with 16 robots already leased to 10 medical institutions and another 13 in the pipeline, a municipal health official said on Thursday.",
-            "The platform, the first of its kind in China, aims to lower the financial barriers for hospitals to acquire high-end medical equipment through what officials describe as \"full life-cycle services\", including installment-based rental payments, maintenance and upgrades, replacement guarantees, and flexible disposal arrangements.",
-            "Chen Hang, deputy director of the Beijing Health Commission, made the remarks at a news conference on the city's efforts to promote drug safety and high-quality development during the 15th Five-Year Plan period (2026-30) on Thursday.",
-            "\"Medical surgical robots are an important example of innovative medical devices and a key strength of Beijing's high-end medical equipment sector,\" he said.",
-            "A total of 45 registration certificates for medical surgical robots have been approved in Beijing, the highest number among provincial-level regions nationwide, Chen said. The robots are used in a range of specialties, including orthopedics, neurosurgery, dentistry, laparoscopic surgery, and interventional procedures, with their applications gradually extending to ophthalmology, cardiovascular medicine, radiotherapy, and pediatrics.",
-            "By the end of the third quarter of 2026, municipal hospitals in Beijing had put 61 surgical robots into operation. Since 2024, the devices have assisted in more than 34,000 procedures, including over 13,700 in the first three quarters of this year, up 49 percent year-on-year, Chen said.",
-            "\"Beijing will leverage its strengths in medical resources and technological innovation and continue to improve services across the entire chain, from research and development to application, so that more innovative surgical robots can enter hospitals, be used in clinical practice, and benefit more patients,\" he said.",
-            "On the industrial front, Beijing-made orthopedic surgical robots have reached more than 200 tertiary Grade A hospitals across all 31 provincial-level regions in China, assisting in more than 150,000 procedures. A domestically developed single-port laparoscopic surgical robot has also entered markets in Europe and the United States, Chen added."
-          ]
-        },
-        {
-          "title": "24 injured in Hong Kong boat accident",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82cld4T1d1RTUxNHRiQ1doU0N0T0lJRV9Ocjlqd2Q2R1QtSHlBV1VlbFUtUDFRRTE1YVRvWEx1cVZody1BbENXb3RvNFZwNDU3MFowd3pfRk9iZmFwOGt5Uzl2bzdfdHJqZUJyOFRKZVM3UTdmcnZBSnoxSTZWUQ?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 05:28:10 GMT",
-          "source": "China Daily",
-          "text": [
-            "HONG KONG -- A boat hit hard objects in waters near Tsing Yi Oil Depot on Friday morning, injuring 24 people, the Hong Kong Police Force said on Friday.",
-            "Rescue has arrived at the scene, and the cause of the accident is under investigation."
-          ]
-        },
-        {
-          "title": "SK Hynix hosts annual employee gathering in Wuxi",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMlFGSFV3bmFNR0oyNXdKWHRVNnozWHgwX2NOd2VTbE00bHJjYXBFbEljYTJvWks4emdJY0paN2pLMTVYcFVEMHB0SDZBNEU4aHROeFJLN3dkZ0hNdml4TWpFand5Z2pUdURqdjJyMUszTGFrXzFmV2ZKVkVlZw?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 04:33:07 GMT",
-          "source": "China Daily",
-          "text": [
-            "More than 4,000 employees of SK Hynix Wuxi gathered on Nov 24 for the company's 10th annual Happy Party, a day of food, performances, games and community activities at its employee residential compound in Wuxi National Hi-Tech District.",
-            "With more than 90 percent of its workforce coming from outside Wuxi, the South Korean semiconductor company has developed a range of facilities and services to support employees living away from home. Its residential compound currently accommodates more than 900 employees, offering furnished apartments as well as dining halls, a gym, a cinema, an internet cafe, a library and reading rooms.",
-            "Other support measures include shuttle bus services, dining options featuring both Chinese and South Korean food, and an on-site clinic. The company also provides regular health checkups, mental health support, and travel subsidies for employees visiting their families.",
-            "For Elena Cha, a South Korean employee who has been living in Wuxi for a year, settling into the city proved easier than expected. Colleagues helped her get acquainted with local life, taking her to explore Nanchang Street and sample Wuxi's local cuisine on weekends.",
-            "The city's welcoming atmosphere and the company's strong employee support services have helped her build a comfortable life here. \"I now regard Wuxi as my second home,\" she said."
-          ]
-        },
-        {
-          "title": "Still flying high",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hM3pFX1V5emNFZXpUa3N5MUFDQXpfSGYtZlNkWHczdlZKVHJXajU1RmFldUxyWkhjdDF6SHBvbjhXeEVLTzJaakhGaHZxYmFMdnVDdjRNb25lZk5QN054OVkxYTBnMkVmdE83WW9qTFN2bE1nQmJIMlRTaW4xdw?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 03:01:37 GMT",
-          "source": "China Daily",
-          "text": [
-            "In 2023, Malaysian singer Vanessa Reynauld, born in the 2000s, came to public attention with her rendition of To Fly Away on The Voice of China. She later took part in the Chinese variety show Singer 2026 · Malaysia. Recently, she held her first solo concert at Blue Note in Beijing, once again performing the song that brought her to the spotlight.",
-            "Talking about her connection with China, the singer recalled how she grabbed a mic at a wedding and sang The Moon Represents My Heart when she was just 4.",
-            "Having been to China many times, she is impressed by Chinese singers' perfectionism and dedication. \"They are always practicing. Chinese singers can really serve as role models, and I feel I should work harder to match their level.\"",
-            "She said she has experienced the affection and warmth of people in China and hopes to return more often to explore new experiences."
-          ]
         }
       ]
     },
@@ -375,7 +379,7 @@
         {
           "title": "Tech, policy and investment leaders from 120-plus countries converge on Dubai to drive clarity on AI’s shifting priorities",
           "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzRGQTBabE0wdGowYVAwNDNXVFdjdXJaTS1YdjVFNDFSSkJ6VUwzbllzZGh0U3RuWGFpTGd2RFhFTnYtRThjVlU2YWtoZFBsT3VoMEN5WEI0RHdJSzlRVW5uNW1tSWRUQkZiN3R0cmp0VG1WVFR5MmoyV0FHcnN5OW1pRE5PVzZZek1CVUR5VnZLYXh5eHg3UEI0SXdaalNhTDIzaGlsREhsWFJHMDdTRkdIWXZOWHh5TjBrbUcydVRWc2xLeU1kaXdoM2N6WjZLTHNyaDdNQWZvSmIxXzNTd1hwbjl0YVlmdWpGNEwxQV9sU0dXYjdQWjFHeklrMEdUalFPdGdR?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 10:33:58 GMT",
+          "pubDate": "Fri, 27 Nov 2026 22:08:54 GMT",
           "source": "Caixin Global",
           "text": [
             "GITEX GLOBAL and Expand North Star both hosted at Dubai Exhibition Centre, Expo City Dubai",
@@ -386,13 +390,26 @@
         {
           "title": "Huawei Highlights Patent Licensing and Open Innovation at Seventh IP Forum",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSHEteTBJVl90Zm1NQTdjOS0teTZ3VEFPOW14ZTMxdW16VkVwRS1vZFdtMk5BTl9IMGoyaWlVYWhtWURIck04X2lhc2dhckFZY2JjdF9ORGMtQnNfbHZrMGVQTjJ2WHh5Qm54di1vWkNVNUYwNTVWT2pNdkktQ0hnb3RDSlZXUTFBamVKcjhCSlF0RDhWQXNpRXNjODZScUh0bWdFUldHanZpbnQwbEl0N2hwYS1ZOU1Ld18zWHZTaFd5SFlNckZmMA?oc=5",
-          "pubDate": "Fri, 27 Nov 2026 10:33:55 GMT",
+          "pubDate": "Fri, 27 Nov 2026 21:48:55 GMT",
           "source": "Caixin Global",
           "text": [
             "Huawei brought together global innovation and intellectual property (IP) experts and industry partners at its seventh Innovation and Intellectual Property Forum in Beijing on November 24, where it reported approximately US$800 million in patent licensing revenue for 2025 and agreements with 20 new licensees.",
             "Held under the theme “Invent to Excel, Open to Empower,” the forum reaffirmed the role of openness in driving industry innovation and of IP protection in safeguarding it. Participants explored how sustained innovation can accelerate technological progress and how open collaboration can support industry development as AI reshapes the global economy.",
             "“At Huawei, a patent represents more than a legal right. It represents an innovative achievement and a source of pride for the people behind it,” said Alan, Huawei’s vice president and chief intellectual property officer.",
             "Patent Licensing and IP Protection Enable Open Innovation"
+          ]
+        },
+        {
+          "title": "China Resources Land President Resigns Amid Official Scrutiny",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkIta1NnRngyYm1MczlaMFBHVXFnQjZ0WEhyZXNCYlB4MkNhMTBPQWlpQWswQVNxLXg0N0pWLWtLVi0za2xCQk1uR1NHUkVfUmtUWDZfaGd3MlNrZGVpeGxYTkR1Q1ViT0ZUdGRKTU5GQ0ZCa0YwRk5BUm4wMUx5bHFVS1FkSXlaMmhKMlNtbzg4ZzJNUWtmdFpaQ1JINFd3c2UzYW5FT3B3TEM4ekRuUzN1V2RuRGs?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 19:30:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "Xu Rong, president of Hong Kong-listed China Resources Land Ltd., has resigned after being taken away by authorities, multiple sources told Caixin.",
+            "The developer announced on Nov. 25 that Xu had resigned as president and executive director, citing personal arrangements. A source familiar with the matter said authorities had called him in for questioning as early as September.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "China Resources Executive Surrenders to Anti-Graft Authorities",
+            "China Sends Ex-Forestry Chief to Prosecutors in Bribery Case"
           ]
         },
         {
@@ -435,67 +452,35 @@
           ]
         },
         {
-          "title": "Vanke Seeks Second Extension on 1.2 Billion Yuan Bond",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcllRTFU0WXdhS3J6WnNYOWpCWGRDN1JKcDhwano4enVzNmxudEhYUC1CVlNSWHNYVmphTTdiU1FqYnNEVHgwNS1WNUhkSW0zT1U4V1VTVmNvLWtfeHMzWUJBMTVONkVmenQyOV9XYU4tR09wT0lMY0xrc1BtcXBwWjJNVEExSFB3cld6RzVqN1ZPYUpXRGFRdTMtWXB1VnBxRDd6Q0o2alVLaTQ?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 16:54:00 GMT",
-          "source": "Caixin Global",
-          "text": null
-        },
-        {
-          "title": "Hong Kong Data Breaches May Affect More Than 1.8 Million",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdkpyalJKLTFJeGVUMjJJWkxXbkxsY2tjZkdabEwwZnBmRG5hdjNYT1VRN2ExZzl5UjJtVGxBWTRmWHhRRVF2WUE1M05wWktqRFNRUmxvcnFEcFlPYU1BY3JJS214UGpxem4wM3JwTHg1eC1vTDFpX3lZT2dSY0xnTkRLaXVIekF3SlAxLUprZFpfekY4dGVodEVHb0U1aHBjVW56ZXFiQWJxbkxaWGdF?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 15:12:00 GMT",
+          "title": "Weekly Must-Read: Jensen Huang’s Exit Tests Nvidia — and the AI Boom",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSEJCcWFhejR0eXBpbVAtRERoaTVLb3l4RnNxNmctTHdhTFFLcTZFWk5xSTk2UEtqNk9naVhsRTc2RmFZWW9aQmVVdXhTbXNQMUlLQVRkWnRqZ29wUUgzaGd2SzlPX3FYMmRNWkhZeVZrNVl5WGRkc2ZBSzVtaXJ1UGZRSDlWN1l4TEhIZEtvVG1rYVNIQV80MHFwcXNDLVVScFZ0STZEWjFaOUhTQnRVNzN1NlZLUGR0X1pv?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 04:20:00 GMT",
           "source": "Caixin Global",
           "text": [
-            "A series of data breaches involving Hong Kong’s public ticketing platform, a private hospital and a digital insurer may have exposed personal information affecting more than 1.8 million users and patients, based on estimates for the three incidents.",
-            "The Leisure and Cultural Services Department said Wednesday that hackers had breached the Urban Ticketing System (URBTIX), potentially exposing usernames, names, phone numbers and email addresses of about 1.3 million users.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "China Proposes Strict Cybersecurity Rules for Banks, Insurers"
+            "The Caixin Must-Read newsletter brings you the best of our coverage from the past week. If you find it valuable, please share it and invite others to subscribe.",
+            "Get group discounts with a tailored institutional Caixin subscription.  Enjoy unlimited access to Caixin’s news website and app, plus premium benefits like event invites, custom services and dedicated support.",
+            "Cover Story: Jensen Huang’s Exit Tests Nvidia — and the AI Boom",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations."
           ]
         },
         {
-          "title": "In Depth: At the APEC Summit in China, a Push to Keep Globalization Moving",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZXNMU1ZKcy0wTDJwUmxhSGVnaV90WklMXzFUTE9BTHY2anFidjdCaHNoaXViWUlyU3JCTU9GRmdsQlZWVXZXbTVQaTloWVBIbGYxSnZWS0lyb2hYMmJKV2VpOTJEVzFmUjBMNWdiR0J2MHBpOGRWNW5Ta2hqa0JEZXNxc1dsVjF5emxuVGM1RkRLZnJvUWZEdGtLZlJpUjhoMXE2RWhiTEhTX01pNTViaktpOFVhT2hELXNLU2lhWjZfMjFreHc?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 08:03:00 GMT",
+          "title": "CX Daily: Why China’s Banks Struggle to Finance Low-Carbon Transition",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1ZDaGJZZm5ZZl9aSXpQMFdFd1FoMDBPT0hSRjRER3lxNTE4S3Y4cFg0VzdzT3lwdnJfQ040d1RmUVQxalNpaGRzQ01Xd1VBQ3NkMWVYOFlreE1fTVhOclBQUEVzQXRQeUdpbnF3OGtlaElJX2N1dGE0VktGSDhBaXU0c1duU3VDUDM2T25DWjhvLUZkWjFMXzVXak1ZYmlyUVZod0tDOEZUNEQtak13VEVCWG52cUZjeFk1QmhjWQ?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 01:00:00 GMT",
           "source": "Caixin Global",
           "text": [
-            "China hosted the first trilateral meeting of Chinese, Russian and U.S. leaders at an Asia-Pacific summit that paired calls for closer economic integration with pledges to address nuclear risks and energy security.",
-            "President Xi Jinping, U.S. President Trump and Russian President Vladimir Putin met on Nov. 19 and issued a joint peace declaration committing to dialogue on nuclear-risk reduction and nonproliferation. Separately, Asia-Pacific Economic Cooperation (APEC) leaders adopted a “Shenzhen Outlook” for regional cooperation and reaffirmed efforts to advance an Asia-Pacific free-trade area.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "Xi, Putin and Trump Pledge Nuclear Risk Dialogue in Shenzhen",
-            "Xi, Trump Agree to Draw Up Plan for Stable China-U.S. Ties"
+            "Analysis: Why China’s Banks Struggle to Finance Low-Carbon Transition",
+            "China’s push to steer financing toward a low-carbon economy has hit a hurdle in the lack of standardized emissions data. Lenders cannot reward companies for cutting emissions, or assess the climate risks of their own portfolios, without reliably knowing how much carbon is being produced in the first place.s",
+            "Hong Kong IPO Proceeds Set to Decline in 2027, EY Says",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations."
           ]
         }
       ]
     },
     "thepaper": {
-      "status": "ok",
-      "feedUrl": "https://news.google.com/rss/search?q=site%3Athepaper.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
-      "items": [
-        {
-          "title": "A Spanish Photographer in Shanghai: Capturing the Moments That Make a Family",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Zc0x5anJwR0FDbjdjdzY2WnEtVHAxdnRuWXBOTDJGR2VUSEhrWkRGMjRGNHFvbWg2el9MaENtekhKT2k4RC1iUGJxQ1ZUQXFPdnBfWXFGQmg0bkhfUDFJTw?oc=5",
-          "pubDate": "Mon, 23 Nov 2026 05:35:49 GMT",
-          "source": "ThePaper.cn",
-          "text": [
-            "For Spanish photographer Nuria Sánchez, family photography is about preserving the moments that matter most. Born in Málaga, on Spain's southern coast, she has made Shanghai her home for the past 11 years, building a practice focused on families, maternity and weddings.",
-            "Her path to photography began in childhood, led her through a career in human resources, and eventually brought her back to the work she loves. Today, she hopes to offer families in Shanghai a more natural, relaxed and spontaneous approach to photography – one that captures not just how a family looks, but the memories they make together.",
-            "Born in Málaga, on Spain's southern coast, Nuria Sánchez has made Shanghai her home for the past 11 years, building a practice focused on families, maternity and weddings. Andrea Martinez",
-            "Before we talk about business, would you please introduce yourself?",
-            "I don't remember exactly when my passion for photography began, but it must have been at a very young age. On the day of my First Communion, when I was nine, I received four cameras as gifts. It seems my relatives and friends had recognized my love of photography before I had fully realized it myself.",
-            "At 14, while still in secondary school, I began studying photography. I became the photographer for my friends, who enjoyed playing the role of models, and some of my pictures were even displayed in the school hallways. Later, I started accompanying other photographers to weddings, earning a little money while doing something I loved. I often preferred that to going out with my friends.",
-            "I eventually completed my studies in human resources and worked as a labor consultant. But I later changed the course of my life and pursued formal training as a higher technician in imaging. My first assignments were documentaries and exhibitions, followed by weddings.",
-            "It was after having my own children that I became interested in family photography. I wanted to keep them little forever and preserve those fleeting moments, because children grow up so quickly. Many of my wedding clients also had children or were expecting, and that's how I began working in maternity and family photography.",
-            "It was after having her own children that Nuria became interested in family photography. She wanted to keep them little forever and preserve those fleeting moments. Andrea Martinez",
-            "Why did you decide to strike out on your own to build up a business?",
-            "When I first arrived in China, I spent the first two years settling my family into our new life and getting to know the city, its culture and language. Once everything had fallen into place, however, my passion for photography drew me back to work, and I felt more eager than ever to pursue it in Shanghai.",
-            "Nuria captures an intimate moment of everyday family life on the streets of Shanghai. Courtesy of Nuria Sánchez",
-            "An expat family poses for a family portrait on the city's iconic riverfront. Courtesy of Nuria Sánchez",
-            "What makes Shanghai's business environment so remarkable?",
-            "[continua sulla fonte originale]"
-          ]
-        }
-      ]
+      "status": "unavailable",
+      "feedUrl": null,
+      "items": []
     },
     "sixthtone": {
       "status": "ok",
@@ -638,25 +623,6 @@
             "This shift coincided with a decisive transformation in China’s economic structure. The services sector, which is disproportionately concentrated in major cities, has grown, drawing women, especially those with degrees, out of agriculture and manufacturing. In 2000, college-educated women were 17 percentage points less likely than college-educated men to work in the services sector; by 2015, they were 21 points more likely to hold such positions.&nbsp;",
             "[continua sulla fonte originale]"
           ]
-        },
-        {
-          "title": "Chinese Archaeologists Announce Findings From Four Key Sites",
-          "link": "https://www.sixthtone.com/news/1019305/Chinese Archaeologists Announce Findings From Four Key Sites",
-          "pubDate": "Nov 23, 2026",
-          "source": null,
-          "text": [
-            "Chinese archaeologists have announced discoveries from four sites across the country, including Paleolithic campsite ruins and greater details of an aristocratic cemetery of the Neolithic Liangzhu culture.",
-            "The findings, announced at a Wednesday conference held by China’s National Cultural Heritage Administration, come from four years of work at four sites along the Yangtze River. They include Taohuahe in the southwestern Sichuan province; Fanshan in Hangzhou, capital of the eastern Zhejiang province; Lingtoushang in the eastern Jiangxi province; and Laohudun in the central Hubei province.&nbsp;",
-            "The discoveries were presented by Archaeology China, a government program launched in 2018 to fund long-term excavations investigating the origins of farming and civilization.",
-            "Taohuahe, discovered in 2022, has yielded over 13,000 Paleolithic-age stone artifacts, including large stone choppers, and 179 animal fossils dating from 300,000 to 50,000 years ago, researchers at the conference announced. Excavations have also revealed stone-working and storage areas, cobblestone surfaces, and a semicircular refuse pit.&nbsp;",
-            "Wang Youping, an archaeologist at Peking University, told domestic media that, unlike in other archaeological digs in southern China, numerous animal bones have been recovered at Taohuahe.&nbsp;",
-            "“Southern China’s acidic soil usually destroys bone,” Wang said. “Researchers had assumed that people in the lush south relied mainly on plants. The (presence of animal) bones suggests that meat was equally important to their work, daily lives, and evolution.”",
-            "The second site discussed at the meeting, Fanshan, was discovered 40 years ago and is the highest-ranking aristocratic cemetery of the Neolithic Liangzhu culture ever found, researchers said. The Liangzhu culture, located in northern present-day Hangzhou, flourished about 5,000 years ago. UNESCO added the ruins of its walled city and system of dams and reservoirs to its World Heritage List in 2019.&nbsp;",
-            "Excavations that began in 2024 indicate that a walled compound enclosed the site’s cemetery mound. At least three buildings stood at its center, including a large oval structure raised on stilts, likely used for ceremonies. The compound lies on a ridge that formed part of the surrounding area’s water system, leading researchers to hypothesize that the tombs, ritual spaces, and dams were planned as a single complex.",
-            "After last year’s discovery of a courtyard wall at the Fanshan site, archaeologists uncovered a group of three related buildings this year. Wang said the wall may have formed the cemetery’s outer boundary, while the buildings may have served as sacrificial halls. He added that the culture may already have had a mausoleum system.",
-            "Researchers also announced at the conference that they have discovered Neolithic and Shang dynasty (c.1600–1046 BC) settlements at a third site, Lingtoushang. The settlements contained evidence of smelting and large quantities of copper, shedding light on close cultural exchange and how the societies exploited and controlled metal resources.&nbsp;",
-            "[continua sulla fonte originale]"
-          ]
         }
       ]
     },
@@ -664,6 +630,71 @@
       "status": "ok",
       "feedUrl": "https://news.google.com/rss/search?q=site%3Aglobaltimes.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
+        {
+          "title": "US entrepreneurs flocking to Shenzhen does not mean Silicon Valley has 'lost': Global Times editorial",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mX3pIc0tlVXNLc3dGQzNCM2VMd2NudFlLeGtjdU90dzVDbXlfRkZ1bXFiZllFb2h4dDJLMFJmUmhqMXpKNzhlRXVyZy1KazFndEFUYzF5Nk03UHA3Z0Jydm5n?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 15:44:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "Skyline of Qianhai area in Shenzhen, South China's Guangdong Province Photo: VCG",
+            "Those who are eager to label China as a “developed country” are not truly seeking China’s “graduation,” but ...",
+            "The cross-border journey of a single pickup truck breaks the long-standing inertia of technology flowing “from West to ...",
+            "The message emerging from Summer Davos is clear: \"Innovative China\" is not a closed technological island, but a ..."
+          ]
+        },
+        {
+          "title": "Chinese chipmakers, AI model companies urged to join hands from the very beginning to overcome development hurdles",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hNFpPQ2pxcnB5ajJjUl9BcDdUQjF3dDhRLVFjZnBIVm5BQkN5R1pkN1ZuNzdsNDFCU0stMkx0dHhKTzMxUFl6UXRBS3pjcEdUQXQybWFSdG93WDFCM3B3ZGdR?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 15:20:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "A dexterous robotic hand is on display at the 23rd China International Semiconductor Expo in Beijing, on November 12, 2026. The exhibition showcases core segments across the entire semiconductor industrial chain, including equipment, materials, design, manufacturing, and packaging and testing. Photo: VCG",
+            "Chinese tech company iFlytek released and open-sourced its general-purpose large-language model (LLM), Spark-X2.6, at an industry event in ...",
+            "Chinese AI startup Zhipu AI said that its newly launched GLM-5.3-Flash, the first native multimodal model in its ...",
+            "Alibaba Cloud on Tuesday officially launched its Lingjun Zhenwu M890 supernode instance in Ulanqab, North China's Inner Mongolia ..."
+          ]
+        },
+        {
+          "title": "PLA Army to showcase Type 100 tank, debut Z-20T helicopter at Airshow China",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UeDNYYk1qMlc4QUpnenE5RTFDakxndGhEZFFLdm9iY2lFZkYxNkRJQW5PNVZKNWZTdE9LWXlfSmZhNmw5UFhfWHpBR09RQUZNY2lXRTRKLVhzWDRvRjMtSEJB?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 07:37:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "Liu Xin co-leads the Global Times China desk. She covers topics on China’s Xinjiang region, religious fields, border areas and ...",
+            "The Type 100 new-generation tanks participate in China's V-Day military parade in Beijing on September 3, 2025. Photo: VCG",
+            "China's state broadcaster on Saturday released footage showcasing the expanding Z-20 helicopter family and its service across the ...",
+            "Having just made its official debut in September, the Chinese People’s Liberation Army’s (PLA) Z-20T helicopter recently participated ...",
+            "The Z-20, China’s latest domestically developed tactical utility helicopter, is now in service with the Chinese People’s Armed ..."
+          ]
+        },
+        {
+          "title": "China stocks surge most in 2 years as State Council executive meeting urges state-backed funds to play greater role in steadying markets",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hYTlTb3I2Q0FTT1BNM202LTVnSmhYWENvcXQ0TWZvdU1rZ0NsSHU0Rk1Sa21BT3RvOXI0Ymp1czUtRERBU25Ja2Y4RzUxcVJqZ05VaXREUDFSOXFHSnZPVlln?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 07:32:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "China's three stock exchanges announced on Sunday that they will cut the minimum requirement for margin financing from ...",
+            "China will roll out a slew of measures to stabilize the stock market."
+          ]
+        },
+        {
+          "title": "Dutch pushback over proposed US curbs on ASML exposes ‘America First’ tech hegemony at allies' expense: experts",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWMDc4VG0wQXVaN29QUzBZS3d3eklQX1ctYXY2Q1FhTkx3c2dscUZQWEhWTFZQYWxJb2VCRkhqc1JpOWhwLUkyVmxLblBvLWtWcXM1c245aHVfYzJ4TGFOWHRR?oc=5",
+          "pubDate": "Fri, 27 Nov 2026 05:35:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "Dutch semiconductor equipment giant ASML has pushed back against a US Congress proposal seeking to further restrict its ...",
+            "According to Dutch media reports, Washington is preparing to force the Netherlands to ban the lithography giant ASML ...",
+            "The evaporation of massive market value due to an industrial report shows that Western investors' blind faith in ..."
+          ]
+        },
+        {
+          "title": "When ‘overcapacity’ bites back, European Commission starts crying foul: Global Times editorial",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE92X1NabUJiYy15U3NwT1ZqOE9JUWlnb25WaEhCTVI0dmdkZzJDM1pFYjNHeW1nbG1faFlBb3FGM0wzVnEwODRxTHJmZDZocVduRlhwWS1uNnAyekJINzJ4NGF3?oc=5",
+          "pubDate": "Thu, 26 Nov 2026 16:23:00 GMT",
+          "source": "Global Times",
+          "text": null
+        },
         {
           "title": "China’s J-20A stealth fighter to make first airshow performance, Y-20B transport aircraft to go on static display",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BaTdZdk9hWHdUVHk0SjBsOWRobDA2ekFkcnlfY3lwejZhQm9MejRaNmw1V1FpOU5VWnBLelktdXB3ZmhoaEVyYUx4dlRQQ2xJSWY3ZzVCSmxtNTN2UXY2WWp3?oc=5",
@@ -686,77 +717,6 @@
             "India is poised to celebrate its inaugural National Space Day on Friday, commemorating the one-year anniversary of the ...",
             "It was a routine spacecraft experiment to test the technology of spacecraft reusability, China’s Foreign Ministry spokesperson Zhao ..."
           ]
-        },
-        {
-          "title": "China completes world’s first 600-MW compressed air energy storage expander",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnS3doVDVfUTQwZ2NQR2xWeGN2VUpOT2JSa1RMOWFkcXZBR0ZZZEJuc2l2ZDRnZkZERkNTUFJMUTA4Vlg3SVg4N2dJTW5ZV21OSE1BM3FJY3VHN05hUjQ5eWZn?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 14:31:00 GMT",
-          "source": "Global Times",
-          "text": [
-            "The world's first 600-MW-class expander for a compressed air energy storage system Photo: Courtesy of the Institute of Engineering Thermophysics, Chinese Academy of Sciences",
-            "A massive, nearly five-hour shutdown of the US aviation system that has disrupted more than 20,000 flights since ...",
-            "During a new weapons verification mission, a Chinese ground-based air defense unit demonstrated its ability to intercept new-type ...",
-            "A 60-megawatt (MW) liquid air energy storage project in Northwest China was connected to the grid and started ..."
-          ]
-        },
-        {
-          "title": "US urged to fully implement consensus reached by two countries’ leaders as China stresses firm opposition to Section 301 tariffs",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xdEE3bjZHNDVpMUUwd0hwenJZVHVnRklsR3FNVGtOREFfT1JzSVVQdjk0QV9nQVFhZWRnOFFTMDh5UjdxbGFuVEZqdXVqVEphMjFXX2ZaOUxXS0xxOWFHaDNn?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 14:04:00 GMT",
-          "source": "Global Times",
-          "text": [
-            "China believes that using multilateral mechanisms such as the G20 to hype claims of so-called economic imbalances and ...",
-            "The reported effort of the US to rally G20 members behind tougher trade measures targeting China is facing ...",
-            "Chinese Commerce Minister Wang Wentao met with representatives of EU and Malaysia - the rotating chair of ASEAN ..."
-          ]
-        },
-        {
-          "title": "China's 2030 roadmap targets 6G, computing networks, 'paving way for new industries and growth models'",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pLW40clBXQlhsMXIzVXJPeVJ6N1o3Wk10bHBCaWZKLTJyUWhzcU93ZTlGQ0dTOFVDTjMzS3lwci05dkFhZUZZLUZweXNBUmlEcWUxY3dnS1pOMGpOb3c2WHdB?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 12:41:00 GMT",
-          "source": "Global Times",
-          "text": [
-            "In 2023, commissioned by the Ministry of Economy and Finance of Cambodia, my team took part in the ...",
-            "More than 80 city leaders and representatives from over 20 countries, along with heads of international organizations, have ...",
-            "With a medley of songs performed by the Xizang Mount Everest Youth Choir such as “The Tibetan Youth” ..."
-          ]
-        },
-        {
-          "title": "China's super-large tunnel boring machine 'Jianghai' completes 7.46-km underwater crossing under Yangtze River",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HYzlOQU5YaHBicFY3WmdTWmZoU214SVZJS2ZXQVhQdVRWeGZBVWhCUHJ1dkRldEVtZVhTN005cUd4TWZGakZsSnlwTHdjcFNIVWx6RnRodUlIZmhzVWhDMnBB?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 08:41:00 GMT",
-          "source": "Global Times",
-          "text": [
-            "The section of the Haitai Yangtze River Tunnel that needs to be excavated using a tunnel boring machine in Suzhou, East China's Jiangsu Province. File photo: VCG",
-            "An aerial view of the entrance of the Haitai Yangtze River Tunnel, in Nantong's Haimen District, East China's Jiangsu Province, on November 26, 2026 Photo: VCG",
-            "A super-large-diameter slurry balance shield machine, developed by China for high-speed railway projects, rolled off the production line ...",
-            "The world’s largest-diameter high-speed railway shield tunneling machine independently developed by China, “Linghang,” for the Chongming-Taizhou tunnel under ...",
-            "China's largest tunnel boring machine (TBM) cutter head, with a record-breaking diameter of 16.64 meters, descended at the ..."
-          ]
-        },
-        {
-          "title": "New evidence of Denisovans and unknown ancient humans found in southern China",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZNGNFRFN3aTRQWUpiQUpWUzhJbFh2THIzam5EZW9XTy1scHcxU05TZnowYVhiNy1WeXF6S2ZEUHVMVU12Yk5PZy1rRVBSM0tJcFhPTDJjSE5VeUlKV1NBZGRR?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 02:23:00 GMT",
-          "source": "Global Times",
-          "text": [
-            "Geographic distribution of Chuanshan Cave, Longchuan Cave and other Denisovan sites in East Asia (left), and human teeth (right)",
-            "Scientists from China and abroad have confirmed that eight of nine fossils of ancient human teeth discovered from ...",
-            "Chinese scientists have identified the Xujiayao hominins, whose fossils were unearthed in North China’s Hebei Province, as Denisovans, ...",
-            "As the 21st century discovery of ancient human fossils across China has increased international attention on the origin ..."
-          ]
-        },
-        {
-          "title": "China unveils 2030 roadmap for next-generation networks, eyes 6G rollout and computing power expansion",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OQ2hKQkdONVZfWG1IUTFDbU10Z1ZLdFl1cktVT055d2lYY2JMTVRROEdVQTVxcml1YmdLZS1EYl82QmR1aTUyMURmSGV0VUtMeXFZQlBNcm1QTUY5QnlwMk9n?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 02:05:00 GMT",
-          "source": "Global Times",
-          "text": [
-            "A declaration outlining a shared vision for global 6G development was unveiled in Shanghai on Tuesday, calling for ...",
-            "China’s Ministry of Industry and Information Technology (MIIT) on Tuesday approved eight provincial-level regions including Beijing, Shanghai and ...",
-            "German automaker BMW on Thursday began mass production of its sixth-generation high-voltage batteries at its 10-billion-yuan ($1.4 billion) ...",
-            "An excavator in Changsha, but its control station in Beijing? A 6G remote driving system for construction machinery ..."
-          ]
         }
       ]
     }
@@ -766,145 +726,146 @@
     "feedUrl": "https://news.google.com/rss/search?q=China%20-site%3Anews.cn%20-site%3Aenglish.news.cn%20-site%3Apeople.com.cn%20-site%3Apeople.cn%20-site%3Anews.cctv.com%20-site%3Achinadaily.com.cn%20-site%3Acaixin.com%20-site%3Acaixinglobal.com%20-site%3Athepaper.cn%20-site%3Asixthtone.com%20-site%3Ahuanqiu.com%20-site%3Aglobaltimes.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
     "items": [
       {
-        "title": "Yang Hansen knows China expects another Yao Ming. He just wants to show he belongs in the NBA",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTF9uMzBzN0VERVV1dl9PWmlWZ0dMRDJYeXpfWHpCYmdCQmc4SGFyeldsNTNWcFdrNWpjekphRDk4VUkyUnFrT3JGRm5LQzNFYmJTblBhU3B5TmswUHlKYTF1dVRiTWZ5M25HVVZKZGpiR2tjQy1GV2pSbmNGaF84cE9rUERJSW9C?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 13:53:55 GMT",
+        "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmYxX1NoYkZUb0wzQjNfMXdKUWo4Sy1wZ2w5TjVIOXl0YUJ0OEx2dnFvb3JRclVmaFE4Tk9iRW9UY2tWLTdsemNPUkZTdjV5bWRCcGJldmV2VlVGdWJSNHQwUVp2MUo3QWxuR0RuU3Nob1NaV0Q5VGp2SURJWTExRlhCZHk?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 05:19:36 GMT",
         "source": "The New York Times",
         "text": null
       },
       {
-        "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnFxdV9MMUIycUNVOUxFcXBSMkRpRW9XeDhaYmxEbFFXMWpTZmNzdVgtaU5faDV2bUFMcnFlUERSak9pVm15Z3BRRmJxUUcxNFhMRmZ4eGNTMTNBMU5HOWp6YXNvSExreUtLOVJMMzRwNktLd2RRVldfcGhUQ2xJcmUwSGZQdmhLekE?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 13:33:49 GMT",
-        "source": "The New York Times",
-        "text": null
-      },
-      {
-        "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wZU5abXRFUmg1YTA3V3pDdVFESnJQVUZvWUU5eXFHbWk2YXFUZkVJVTRESldEU1I0em81UnlfT0Y3QmZJNGg0Y1QxY3dVUkRleU1LQmFn?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 12:44:26 GMT",
-        "source": "YouTube",
-        "text": null
-      },
-      {
-        "title": "Nvidia Chips Turn Up at China Site Linked to Alice Huang",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sdkEtdGx3ak9xekdVbEg0NVNVY3lQOVhKUndMUHVCS3FmLTBxQkxTay1obDJHX1NNNnBJak1HNFN2QUc1MU9Id0U5TmNiaTFIM010VHpn?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 12:43:44 GMT",
-        "source": "YouTube",
-        "text": null
-      },
-      {
-        "title": "PODCAST: China boost lifts tech",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxDcmFlaWNUU0dyU1hBUHdKX1BNV1QwUGxaSVlOTmNaNTQ3Rmd4WHpCMHRCbFBteFVTS1pyN2VMWjZsOXE1REg5cGcza213R21MbDJtWGxjTzE5VHBEYUU5eHpyVkZkZThSS203R3lteFVZOUJEc01XdUhocUxBOEN0aFVRdlZtQ0JjYXpZdlM?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 12:41:50 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "Russian domestic natural gas price may complicate talks with China, analyst says",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNHJSUDNXTTVWWEpBdmZJMEhFc2V2THkwZm5aYm1WLXhKRG9kYkl0V1g4V0oxeHNTZkVIQnZiX0sxOWM5ME85Q2RMUDlHSDZMQVM3dTB4MFZQa1VPbkEyOUI5b2VnV0EyXzRlUldCYl9MV2JiUzJPcHc1cnF4OXBPZHBIVjVxdU5TUnByaGdidjZwUGFPdFZJNUJjUkZUcTNHT0otNlVDZklOTmRxc3NHM2w2aHIyTnJPeTgxaGRJamI4X0tkcV93c0ZFUQ?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 12:21:45 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "China’s Cabinet Stresses Market Support in Rare Midday Statement",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 11:50:48 GMT",
+        "title": "China Import Logistics Fell 0.6% in January-October, Xinhua Says",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDBPYk1GRjZ5QWs1NUo1X0JPVGNtc0o4cEdaSVRWYVc1UHlrXzRHLVZ3aHR2cWg1eVZJSGNENUtRblo4QnBlTlpJVXFyVlZoT3dOcHROcVBtaWJHX1pPbktybXdwcHZEeEhKSGNjWURUU3Bla1VHS282aWc3UWIweXZobzc2Um5sa1Q1d0xMcnNCajBLWlRVSXN4U2pMcnZZcDhrV1hoTTF1cGxha3d6cW1rWQ?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 03:01:00 GMT",
         "source": "Bloomberg.com",
         "text": null
       },
       {
-        "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3pxZ1JQb19TUl83aU9NZDBDQlV3M2ZPOFg3bVlSVXgxZHlMWTVObzlmNTBWa0w4YXB0M1VoemRXYTg5cEtITl9jMzJQLVZuWEQyM005alFFYzB0bDNtSW1SS1V1cjF6MlhYSmNJWEZUeFpfOGR4bWJlc0M3Y2tjbWExUUwyekhoWV9EM0JNd2dRVFdJMEY2Q3h3?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 11:45:46 GMT",
-        "source": "Yahoo Finance",
-        "text": [
-          "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang       Andy Lin, Mackenzie Hawkins and Kari Lindberg   Fri, November 27, 2026 at 4:45 AM MST 8 min read                                    NVDA                                (Bloomberg) -- A pair of Chinese firms installed Nvidia Corp.'s powerful Blackwell semiconductors in a Shanghai data center linked to Alice Huang, the woman at the heart of a controversy surrounding the US chipmaker.",
-          "SAP Weighs Cutting at Least 10,000 Roles in AI Restructure",
-          "Trump Calls GDP Numbers 'Fake,' Demands Probe After Revision",
-          "South Africa Sentences Russia Army Recruit as Ukraine Urges Action",
-          "Nvidia Rehires Huang in Stunning Reversal After Trump Push",
-          "Billions in Data Center Deals Grind to Halt After Chip Curbs",
-          "The gear installed at the Yangtze River Delta Project included a GB300 NVL72 rack, among Nvidia's most powerful products, according to a serial number specified in documents submitted to Chinese regulators in November. Shanghai Shuoyao offered the hardware as collateral to obtain a 96 million yuan ($14 million) loan from Shanghai Innovation Bank, according to filings from the lender that were reviewed by Bloomberg News.",
-          "A second firm Shanghai Kezhan, controlled by a Tokyo-based parent, described a GB200 server — which also relies on Blackwell chips — at the facility. That description was provided in documents when it obtained a 90 million yuan loan in late 2025 from a finance-leasing firm wholly owned by a local Shanghai government agency.",
-          "The submissions reveal for the first time that Nvidia's Blackwell processors found their way into a Chinese data center that has ties to Alice Huang and Megaspeed. These processors were until recently Nvidia's most powerful data center products, and they've always been illegal to ship to China without a US license.",
-          "President Donald Trump has explicitly said he doesn't want these chips — which OpenAI and Anthropic PBC use to train their most cutting-edge models — going to the Asian country, at least for now. Nvidia Chief Executive Officer Jensen Huang, meanwhile, once claimed they were too big to smuggle: a standard two-meter-tall GB300 NVL72 server rack, which contains 72 Blackwell Ultra chips and 36 Grace processors, can weigh more than 1,500 kilograms (3,300 pounds) and is about the size of a gigantic fridge.",
-          "Nvidia and its just-reinstated CEO have come under intense scrutiny in recent weeks for their failure to stop diversion of the company's products to China, a shadow trade that US officials believe is worth billions of dollars.",
-          "It's unclear how the GB300 rack made its way to the country, to Shanghai Shuoyao or to this specific site — described in local media as designed to house as many as 800,000 servers. By inputting the serial number for the product into a public warranty database, Bloomberg found that it was manufactured by Taiwan's Gigabyte Technology Co., which assembles Nvidia chips into servers and racks. The database also provided a model name for the serial number, which matches a GB300 NVL72 server rack manufactured by the Taiwanese company.",
-          "[continua sulla fonte originale]"
-        ]
+        "title": "DeepSeek is China’s latest developer to worry about losing control of AI",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 02:00:11 GMT",
+        "source": "South China Morning Post",
+        "text": null
       },
       {
-        "title": "Japanese carmakers’ sales collapse amid China market plunge",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkpMc3l2cncwaEc5YzJBVmlxQmo2RTF2NEF1SUpfZWxXNzlGMXF2VnBxd2djY3dsMGJpdkd5OXVybUFmZlIwYzJmY09QS0poRzhBREhrVTQ4b29ob2x5WlRHd1RtNnB1NXZUMEhXUG01QzBBVlhZaHpTT1l4WG9HcUlBb3o?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 11:31:30 GMT",
+        "title": "China's premium puffer jacket push meets consumer resistance",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlExbWltNnJEdUNzdzVrMGN1M29qbkc5d3l4MnVFd01fOXBiZFAwS2dVRHB1NmdHb3FLLWVwOV9BUEpwWndDc2lwdGt5T05HdDYwVC1pRllMMk93cGRyM3ZMSUxHM2owcUFRRjZmVzhVdWp3NEJmbFNoQndxNWhJQmdVYk03SkwtN29vT2dMekY5SjBVNlZibWFtVkkyUHBqdXBNd09WQnJiQnRBQTVLQWNRR1FNUUNvdUd4UQ?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 01:05:00 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Ruling party makes gains in Taiwan local elections watched by China",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 00:01:00 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Candidate dubbed ‘diehard separatist’ by China shakes up Taipei election",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVkdKUEVMOE9rUGE2TDc4NEpzUUN4dkZNaW1VTVkxc2xZZktiTXBvZ1NrQ1JrTlpLcmFnNUZlQzV1VXd3YWtMU09zYV9QNjFtcU42TUJ1WTJqbHRfenk5cmpvSWJLRkdybjJZNHFuSE9LNnUtbU5FNkFVY2JJbDY4RnJYTUU?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 23:50:03 GMT",
         "source": "Financial Times",
         "text": null
       },
       {
-        "title": "Threat from China looms large over Taiwan’s local elections",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmpMbTBibDY1WlNqR0Y0Y0hwVWczVDdHWVl4YU9WTTBUMDRTNHVXLUdHTWJLcEdveW8yNm5nZmMwSVhjMkdaX2V5U1NVc3NjMXduRzA3V0txbjlmWjFhcktSTG9KUldVb0tuX0IxdWlpQVhra01LQWIzSGVqS3B1S1VvSEIwa2gyM1pQYjF4VElDMjNLa21SOFpFbkFxRTV2cWV3T3VR?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 10:58:00 GMT",
-        "source": "The Guardian",
+        "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01QXFsMTVfU2NUc09lOFYtOHkteW9LX1NURWRBNkhYMmJXY1l6SmZzRGlwT3VUNHFwYTJwVTVNWjllNXdJYzZxdVdfQ0t2Y29ac1M2VldNM09HbTA?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 23:02:35 GMT",
+        "source": "BBC",
         "text": [
-          "Taiwanese officials raise alarm over interference by China in elections that will shape fortunes of ruling party",
-          "Taiwanese voters go to the polls on Saturday in closely watched local elections that will shape the fortunes of the ruling Democratic Progressive party (DPP) as it navigates an increasingly precarious set of relationships on the global stage.",
-          "Saturday’s vote will choose mayors, council members and other local leaders across 22 districts. Unlike the presidential elections, in which foreign policy is often a key issue, the local elections, held every four years, are largely focused on bread-and-butter issues such as housing affordability and wealth distribution.",
-          "Nevertheless, China looms large over the vote, which takes place against the background of intense military pressure from Beijing. China claims Taiwan as part of its territory despite never having ruled the self-governing island. Taiwanese officials have raised the alarm over thousands of incidents of suspected misinformation or election interference, and certain candidates have been subjected to harassment from the Chinese authorities. There have also been reports of hundreds of China-linked AI-generated videos spreading disinformation about Taiwanese politicians disliked by Beijing.",
-          "Beijing calls the allegations of election interference “completely fabricated”. Zhu Fenglian, a spokesperson for China’s Taiwan affairs office, said the allegations “stir up anti-China sentiment to win votes”.",
-          "Wei-Ting Yen, a political scientist at Academia Sinica, Taiwan’s national research academy, said: “Even though local elections are not about China, the outcome of local elections will have huge implications for cross-strait relations.”",
-          "Most races are a tight competition between a candidate from the ruling DPP and the main opposition party, the Kuomintang (KMT). The KMT promotes closer ties with Beijing, and its chair, Cheng Li-wun, travelled to China this year to meet Xi Jinping, China’s leader. Xi has vowed to unify China with Taiwan, and has not ruled out using military action to achieve that aim.",
-          "Yen said if the KMT loses some of its traditional strongholds, Beijing “may need to reconsider what is the most effective strategy for influencing Taiwanese people”.",
-          "One of the most contentious votes is the race for Taipei mayor, an office that the DPP has not held for nearly three decades. The DPP has selected as its challenger Puma Shen, a national legislator whom Beijing declared a “diehard separatist” in 2024. It is the first time a candidate under sanctions by Beijing has run to be mayor of Taiwan’s capital city. In the neighbouring New Tapei City race, the DPP’s Su Chiao-hui is also proving to be a ferocious challenger to the incumbent KMT.",
-          "Shen said in a recent interview that even if he didn’t win, the capital’s mayoral race was “a slap to China” because it proved that “democracy works here in Taiwan”.",
+          "For Uyghur activist Dolkun Isa, who has lived in exile in Germany for nearly three decades, the thinning of the crowds is the clearest measure of how much his cause is slipping off the world's radar.",
+          "\"Back in 2018, we could easily get thousands of people out in the streets to protest against China's human rights violations. Nowadays, we have trouble finding even 500.\"",
+          "It was in 2018 that reports emerged that China had detained up to a million Uyghurs and other Muslims in mass internment camps in its north-western province of Xinjiang. Beijing, which said the camps were for \"re-education\" to counter separatist violence, denied the allegations detailing alarming rights abuses.",
+          "But an international outcry, including protests, followed. Western governments rolled out trade bans and sanctions against senior Chinese officials, and froze their assets, and at least nine countries issued parliamentary resolutions condemning the detentions.",
+          "It was a time \"when we felt the world was finally listening\", says Dolkun, 59, who served as president of the Munich-based World Uyghur Congress from 2017-2024 .",
+          "But today, \"we find ourselves competing against economic interests and geopolitical calculations to capture the world's attention. For me, this is one of the most painful aspects of our struggle\".",
+          "Few corners of the world remain untouched by China's rise. Its electric vehicles pack highways from Brazil to Belgium, made-in-China batteries, solar panels, AI models and microdramas fuel daily consumption in so many places, and Labubu dolls, Pop Mart's furry gap-toothed plush, dangle from backpacks almost everywhere.",
+          "China's immense economic clout now also has the flex of soft power, drowning out voices that say their fight against the Communist Party cannot compete with the country's gleaming skylines, advanced exports or futuristic ambitions.",
+          "Buoyed by its successes, Beijing is also swapping the \"stick\" for the \"carrot\", says Uyghur journalist Arslan Hidayat, who was born and raised in Australia, where he runs Kashgar Times.",
+          "Activists tell the BBC Beijing has been offering family reunions, money and the promise of safety - in return, they are asked for information about their networks and to promote pro-party narratives. The result, activists say, is a movement with fewer voices and less trust.",
+          "The Chinese embassy in the UK dismissed the activists' claims that they would be asked to spy on or disclose information about fellow exiles.",
+          "China's \"economic muscle\" has earned it respect abroad and reshaped foreign policy, says Ian Johnson, a Pulitzer Prize-winning journalist who has long reported on Chinese civil society.",
+          "\"At the same time, Western governments have become much more inwardly focused and populist, pushing human rights down their lists of priorities.\"",
+          "China's human rights record has not earned a mention in any of the three summits Xi Jinping and US President Donald Trump held this year, including the one in Shenzhen last week. As Beijing's leverage on the global stage has grown, so has the cost of confrontation or condemnation.",
           "[continua sulla fonte originale]"
         ]
       },
       {
-        "title": "I followed Putin to China for a historic summit | BBC News",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wTVNUZHlJd0NHejhVdGZRa0VwX0xSMUlNdmRHN3VhSmhYald1Ri1RTzdQajJrZkRoeXRYVnNIRHFHUWlBSzAzSmk3WWxCckQzSndEeTZB?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 10:32:58 GMT",
+        "title": "Colombian chiefs reassure Beijing as envoy berates lawmakers in Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSWxZQV8xQjVFdXFkamhSc3hlcHozVjcwSWNrQ1BKbnBXSEpBdHFldVo2SVZtOXlZZmpYRjVsX3lYMXpZbWtrZVFfRzdiY0VmUGtJS3cxODFuc1NTSkt4TDJjZTFLaUhySURScEZPRjhSVU16cXBZQnZJcjJfY1V4R05DeUlXbzNkdlhzeWtoc1BJOW9xcTg4U3JjUzB0ak9JbEpyMnFiajRVMXZYWVVEQzVfTjdJaV9zQnNqdnM5MU1JdmNIdzZmaE1qNTI4RnPSAc8BQVVfeXFMTXFsN3NpX05DcDJreW5aV3l0MVRCRXdNX2oxd0pvVGloT1FhdlhGbUFXQW5vRGdvalkybnFyMTdSRF96Q2FBNWV2ZzA3MUktQnBZREw3blJ4cGNsYnRrSExaaUxua05ubUVVeHNyMVlfOHBKdXliT1g1TXBGYndsMm0zQWloWjJHMlNvUmtZbW9ZTkhsSFhRcm0wTDExZjRTRGJuSFlvbFFXMGdIT0JzYjFHX1d6aUVNZlpIQzhEOFgtVHFmcHFBa08zakFoR1NN?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 22:27:36 GMT",
+        "source": "South China Morning Post",
+        "text": null
+      },
+      {
+        "title": "Opinion | Treasury Aims at China, Hits American Cancer Patients",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXZNZUdTZ1pJQlVGRS1EcERVOFoyNTlWMmVsOHIxN1ZzMlp3a2ExU0hwVWZJME1OLWEwY3cwSXRuZWdJSGo3LU9GZkUwaklyVVBjSER6QTFMZTJxaUlvXzJ1SnV6Z1p0U0RfNXQwc3Y1bU9BYjlhNTFpWmZIRWJxRnFtVUFydkZRUnNMTXpNYks0SnM?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 21:46:00 GMT",
+        "source": "WSJ",
+        "text": null
+      },
+      {
+        "title": "Denisovan remains and an unknown archaic human lineage discovered in southern China",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wNXRETFFpOW03VllpNVhzdkNldXVLeWZDaFNpbXJ3RXVFVDd3RnNUejJCSTVyUkZTSlNKOFdUdUR6Uk94SXktOFhFX2c0Zmhua3lZWjg5cHVkS0F5X2tyRWxEMi1zbDNGR2dMUGpsUDg4WVhpQ096dDVUTW00Qlk?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 21:20:01 GMT",
+        "source": "Phys.org",
+        "text": [
+          "by Spanish National Research Centre for Human Evolution",
+          "edited by \n\t\t\t\t\t\t\t\t\t\t\t\t\tLisa Lock, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\treviewed by Robert Egan",
+          "This article has been reviewed according to Science&nbsp;X's \n\t\t\t\t\t\t\t\t\t\t\t\t\t\teditorial process\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tand policies.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tEditors have highlighted\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tthe following attributes while ensuring the content's credibility:",
+          "An international team of researchers, including first author Song Xing, a researcher affiliated with the Centro Nacional de Investigación sobre la Evolución Humana (CENIEH), has just published a study in the journal Nature that analyzed four fossil teeth recovered from two caves in southern China. The team has identified two possible human lineages dating to the Middle and Late Pleistocene: one with Denisovan affinities and another more primitive lineage whose evolutionary identity remains unclear.",
+          "The fossils come from Chuanshandong and Longchuandong caves, located in Long'an and Luzhai counties, within the cities of Nanning and Liuzhou, respectively, in Guangxi. This region forms part of Lingnan, a transitional zone between the subtropical and tropical regions of southern China, characterized by its karst landscape and rich Pleistocene mammalian fossil record, but where hominin remains from this period are scarce.",
+          "Surveys launched in 2015 by the Institute of Vertebrate Paleontology and Paleoanthropology (IVPP) of the Chinese Academy of Sciences and the Guangxi Institute of Cultural Relics Protection and Archaeology led to the recovery in 2021 of two premolars at Chuanshandong that may have belonged to a single individual who lived at least 100,800 years ago, and a premolar and a molar at Longchuandong, dated to 104,500 and 42,600 years ago, respectively. To determine the evolutionary affinities of these fossils, the team, led by Qiaomei Fu of the IVPP, combined morphological and paleoproteomic analyses.",
+          "The warm and humid climatic conditions of southern China hinder the preservation of ancient DNA. However, through paleoproteomics, the researchers successfully recovered enamel proteins from three of the four fossil teeth. Their analysis also revealed that all three teeth belonged to male individuals.",
+          "The Longchuandong teeth display morphological and molecular characteristics that support their attribution to a population with Denisovan affinities. The molar bears a striking resemblance to one of the fossils recovered from Denisova Cave in the Altai Mountains (Siberia), while the enamel proteins contain an amino acid variant previously identified in other remains attributed to this human lineage.",
+          "This is the first evidence of the presence of Denisovans in the Lingnan region. The discovery extends their known geographical distribution and supports the hypothesis that Denisovans were capable of adapting to a wide range of environments, from the cold regions of Siberia and the high altitudes of the Tibetan Plateau to the tropical and subtropical regions of Asia.",
+          "[continua sulla fonte originale]"
+        ]
+      },
+      {
+        "title": "China’s Luxury Megastores: So Big, They Look Like Warehouses | WSJ",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kbkJnZlRmNnRPUVl3eG52aHZGVjZzSms1eGFhUXN2N3R1QklXaGh3UlRpUE1iY1EzM1poSnc5TjZ1bmtneDV2ZzA4ajNFUVh2RjdjTWtn?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 17:59:46 GMT",
         "source": "YouTube",
         "text": null
       },
       {
-        "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 10:07:47 GMT",
-        "source": "CNBC",
+        "title": "China tests landing tactics in drills",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NLWctVklLTkpVeWY2akRXZ0VjUExCYjNTUnF2eDdXTjFvZ3pwZS0way14WkRURlV5ZVY3Wi1LdnZEdzcxREdLSmpLd1h6Z3JPaGVud21tLWt3UEp4N2gwZW5TaHY3Z2hoZFQ5ZDN0bUN0U0VQUUlnbDlB?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 16:00:00 GMT",
+        "source": "Taipei Times",
         "text": [
-          "Chinese stocks rebounded sharply on Friday after a rare intraday state media readout cheered investors as top policymakers pledged to expand the role of state-backed funds in supporting the market.",
-          "The STAR index surged 14%, led by Chinese chipmakers such as CXMT, Cambricon and SMIC. The CSI Semiconductor index of 40 chip stocks climbed by 17.6% in its biggest single-day gain on record, surpassing the prior record of nearly 17% in late 2024, according to Wind Information.",
-          "The gains were widespread across mainland and Hong Kong stock indexes. The Hang Seng index rose 2%, while the CSI 300 index climbed 4%, its biggest jump since October 2024, according to Wind data.",
-          "The rally comes as governments pour support into domestic chip industries while tightening controls on sensitive technology in the global race for artificial intelligence.",
-          "The U.S. unveiled a new rule last week to further restrict Chinese companies’ access to advanced AI chips, including through overseas data centers, adding pressure on Beijing to accelerate its push for semiconductor self-sufficiency.",
-          "Friday's rally comes after the CSI 300 on Thursday sank to its lowest level since the escalation of the U.S.-China tariff war in the spring of 2025, according to Wind data.",
-          "In recent months, investors have weighed the commercial feasibility of Chinese artificial intelligence developers and tighter U.S. restrictions on advanced chips.",
-          "Chinese Premier Li Qiang oversaw a meeting Friday morning of the State Council, the country's top governing body, which saw officials pledge to strengthen the role of \"National Team\" — referring to state-backed funds — to stabilize markets and ensure ample liquidity, according to a readout released by state media Xinhua News.",
-          "The explicit reference to the \"national team\" is a first for a State Council meeting, said Bob Chen, a Shanghai-based venture capitalist and economist.",
-          "Authorities also stressed that \"capital markets are crucial to the broader economy,\" according to the readout, a rare comment from a government that has not always looked favorably on the financial sector.",
-          "\"Stock market performance is now prioritized at the highest level for the Chinese government,\" which is boosting investor confidence, Chen said.",
-          "\"That's very strong language from the top officials,\" said Zong Ke, a portfolio manager at a Shanghai-based quantitative fund.",
-          "By Ke's calculations, stock trading volumes surged rapidly after the readout was released around 1:00 p.m. local time (12:00 a.m. ET). Full-day turnover across the Shanghai, Shenzhen and Beijing exchanges was 52% higher than the previous session.",
-          "Policymakers also vowed to strengthen the role of \"stabilization funds\" like Central Huijin Investment, a state-owned investment firm that holds equity stakes on behalf of the State Council.",
-          "That message \"effectively institutionalized Central Huijin's role as a state stabilization fund,\" said Hong Hao, managing partner of Lotus Asset Management. \"And it's significantly positive news for the market.\"",
-          "Hao expects this market rally to prove more durable than the \"fleeting bounce\" triggered by Beijing's stimulus talks in the past, which wore off in days. \"This time it's for real.\"",
+          "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+          "The exercise, in Dacheng Bay in China’s southeastern province of Fujian, was first spotted on Nov. 1, satellite images and a report by geospatial data company ingeniSPACE showed.",
+          "“The [Chinese] People’s Liberation Army [PLA] appeared to be rehearsing low-signature methods to provide logistical support to forces that could be involved in a First Island Chain invasion scenario,” said the company’s chief operating officer, Jason Wang. “Using civilian ships to enable bridging of heavy equipment and materiel from deeper waters creates additional locations they can use along the Taiwan coastline.”",
+          "A senior security official briefed on the drill in Dacheng Bay, just 280km from Taiwan proper, confirmed it was still in progress yesterday, but made no direct link to local elections set for today.",
+          "Analysis of the images from Nov. 1 to 16 showed the vessels maneuvered around the bay, forming and dismantling a floating bridge about 800m long, in activity also seen in images from commercial providers Vantor and Planet Labs.",
+          "Eight civilian vessels participated, made up of four barges, two semi-submersible and two powered, along with four landing craft, as well as smaller support vessels and Chinese navy ships nearby, ingeniSPACE’s analysis and tracking data showed.",
+          "No purpose-built bridging equipment was observed, suggesting China’s military might be honing its use of civilian maritime resources to improvise landing infrastructure in a combat scenario, ingeniSPACE said.",
+          "The senior security official confirmed the reports details.",
+          "The drill was designed to “practice the swift seizure of small islands” and was “very targeted” at contingencies along the First Island Chain, the official said.",
+          "It appeared to be part of this year’s “All-Military Strategic Exercise” by the Chinese military, and was routine, but held later than in previous years, added the official, who sought anonymity due to the sensitivity of the matter.",
+          "The Chinese Ministry of National Defense did not respond to a request for comment.",
+          "Its training was “entirely legitimate and reasonable,” it said on Thursday, when asked about recent PLA drills in the region.",
+          "In Taipei, the Ministry of National Defense said it was aware of Chinese military activity in Dacheng Bay, including the use of civilian vessels in exercises, and was weighing the implications for security in the Taiwan Strait and peace in the region.",
+          "China appears to be constantly refining coastal drills, said military attaches based in Asia, reflecting the immense task of attempting an amphibious landing across waters as wide as the Taiwan Strait.",
+          "Rival militaries, including that of Taiwan, are known to scrutinize such efforts, they said.",
+          "The drills are being held near Dongshan Island, visited by Chinese President Xi Jinping (習近平) in 2024 and the site of a famous Cold War-era victory for the PLA.",
           "[continua sulla fonte originale]"
         ]
       },
       {
-        "title": "Former government chief of China's Guangxi sentenced to death with reprieve over graft",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXpEaENJRlIwSHl4dEZuT0pwQTVreDduek1JSVNKVTB4UkJFMDZUZFBtQUYtYVlHYVZSdklGNXNsbU1vWHc3cS02NkFGSnlSa3Z4a0dybGlwWHpXYW9TUGwyLTJjSmFNNDIzOE5iRlRCS3JBYUpFcVhxOUQwR1dNem5EZm15akU4YV9uc21tYUVwa0tXRmRkdmFuZ2FmeGlScEd6MTljM0RrSXhpazNJSVV4WVVJRDhXc1l1RHdyUWZpVEdmQkE?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 10:01:23 GMT",
-        "source": "Reuters",
+        "title": "Why China is watching Taiwan's elections so closely | DW News",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXSXZVSWJ3M3I3V1FHeDlVakpXTWljTUdZSmtTREtqN2JZUEZpelBTVVotNHFjQ1dvUmRycHlESEs1SU8yXzZpWE04allQdGhjVGJja3B3?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 15:35:37 GMT",
+        "source": "YouTube",
         "text": null
       },
       {
-        "title": "The US Is Squandering Its Lead Over China in Aerospace",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenc3M2hzMkpNMDdnbGs4UXNtak9EX09SbFRSTDN5XzU5OEM4MVlQMnRObnhDanVvR013WDVzNUl4b0x0TV91TV9peDI0aUgzdmZGN1BQQUJfZjRuU2tGRFhkTTczcE4tT0VYeUdIMFNic0RpYUI5YTlPb0pPMDUtTE1oUk93c1RJaHZYbThvQVB2anhtaE0tdmh1MW50NDZjYU5TVUV0US1VNlAy?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 10:00:24 GMT",
-        "source": "Bloomberg.com",
+        "title": "Is China becoming the next Japan after all?",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZF9SRTFJWnYwcUt6OVYtazBYOGpxM3hhbnc4RnVUWWp1R1MtNTVqV0F1VDJaZ0hyb3lOVzBKNnUyVHl2NHdMZEhiWDZac2ZLaUQyOEV3?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 15:15:07 GMT",
+        "source": "YouTube",
         "text": null
       }
     ]
