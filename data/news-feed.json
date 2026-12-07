@@ -1,15 +1,228 @@
 {
-  "generatedAt": "2026-12-06T14:15:50.235Z",
+  "generatedAt": "2026-12-07T16:46:37.204Z",
   "sources": {
     "xinhua": {
-      "status": "unavailable",
-      "feedUrl": null,
-      "items": []
+      "status": "ok",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Anews.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "items": [
+        {
+          "title": "Xinhua News | Fireworks plant blast injures 2 in east China",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ybHdrdUQ5Z3dRWVlSV1FMaFVKQ0kwaG8zNm52TDlBSDh4bl9jNVl3VjQwSzB2QjZIVEVTeHlKQkZ3Y3ZWX0oyZlIyd1ZfUVJNSi1sa0MwX2U1X1JQZWFUcDRRUTJvSlc5Vnp3c1JzZ2xvNURQdTJDb3JEMlE?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 03:49:15 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "Xinhua News | Airshow China opens in south China's Zhuhai",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBtOHU5LTYyOGpETGc2dUhiUHJaaEpPajhKUlczeHNBTmJ1TFVGS3JKXzNPLW5KYzdQOTVyU1pCVXVLT0Q1eG9KRFh3YUZLbS1oNVBkSWIwdkdvZzJERFk4SnRqTE15VllQMFNCWFNtdHNVSjFGUnY2c0xVNzQ?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 02:29:17 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "Xinhua Middle East news summary at 2200 GMT, Dec. 6",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RTVlpVFlXNXU5M2laV0pudDJFRG9Bdl9JbTNaWFh2bEttWFN3WHBrdFZFZ3ByTklQNUM3VThidmU4c1B6VU5UNl90em04bzFSZ0VXOEtjNGFNa3pBZTYxNTZDa1BVV2gxTWFJVThwNFFqTVpoSTQxbmlfNEk?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 22:07:45 GMT",
+          "source": "Xinhua",
+          "text": [
+            "JERUSALEM -- Israeli opposition leader Gadi Eisenkot told President Isaac Herzog on Sunday that he had succeeded in assembling a government to replace Prime Minister Benjamin Netanyahu's far-right coalition, though he has yet to secure the votes needed to take office.",
+            "\"I have decided to bring Israel's 38th government before the Knesset for approval,\" Eisenkot told Herzog, according to a statement from his Yashar party. (Israel-Government-Parliament Vote)",
+            "SANAA/RIYADH -- Yemen's Houthi group said Sunday that it had carried out an attack on Al Faisaliah Tower in the Saudi capital Riyadh, claiming a direct hit that caused significant damage to the landmark building.",
+            "In a statement posted on Telegram, Houthi military spokesperson Yahya Sarea said the operation had resulted in a \"direct hit\" and was carried out in retaliation for Saudi airstrikes on the Yemeni capital Sanaa on Saturday. (Saudi Arabia-Houthis-Attack)",
+            "TEHRAN -- Iran's Foreign Minister Seyed Abbas Araghchi has said the country has never abandoned the negotiation table and is ready to negotiate if it sees the U.S. sincere intention in that regard, or perceives talks to be in its interest.",
+            "The Iranian foreign minister made the remarks in an interview with Qatar's Al Araby TV, which was quoted by Iran's official news agency IRNA on Sunday. (Iran-US-Remarks)",
+            "BAGHDAD/RIYADH -- Iraqi Interior Minister Yasir Sakhil al-Maliki has called for a conference of the interior ministers of Iraq, Iran and Türkiye in Baghdad to discuss tightening border control and combating organized crime and smuggling networks, the Iraqi Interior Ministry said in a statement on Sunday.",
+            "Al-Maliki made the proposal during a phone call with his Iranian counterpart Eskandar Momeni, the statement said, adding that this proposal, which seeks to establish practical security understandings, was welcomed by the other side. (Iraq-Interior Ministers-Conference)  ■"
+          ]
+        },
+        {
+          "title": "Xinhua Asia-Pacific news summary at 1600 GMT, Dec. 6",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dndaNldaZmFNQjdaQjA5YnBnY3Y4VUlXZnp4dEF3Z0FISGVTaXY3VGV4RkJZMG1rb3NlUWVPREVxa3ZaSEJoZGJDMUtLVWxpTGlQaEVUalVVLVpIcFJGMTFFclctZlIydkhOSmsxTmFoMUx4akg1RWNJc0U?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 16:01:30 GMT",
+          "source": "Xinhua",
+          "text": [
+            "SEOUL -- South Korean President Lee Jae Myung and his wife, Kim Hea Kyung, moved into the presidential residence at Cheong Wa Dae (the Blue House) on Sunday, ending their stay at the presidential residence in Hannam-dong, Yongsan District, Seoul, the presidential office said.",
+            "The move marked the return of the presidential residence to Cheong Wa Dae, 1,672 days after former President Moon Jae-in left office on May 9, 2022. (South Korea-Politics)",
+            "ISLAMABAD -- Eight people, including three foreign employees, were killed in a terrorist attack on the Reko Diq mining project camp in Pakistan's southwestern Balochistan province, the government of Pakistan said in a statement on Saturday.",
+            "According to the statement, terrorists attempted to enter the mining camp with the intention of taking employees hostage, particularly foreign nationals. (Pakistan-Mining-Attack)",
+            "TOKYO -- A U.S. Marine stationed in Okinawa Prefecture, southwestern Japan, was arrested by local police on Sunday on suspicion of driving under the influence of alcohol, Kyodo News reported.",
+            "The serviceman allegedly drove a vehicle while intoxicated in the town of Chatan at around 11:40 p.m. local time Saturday. (Japan-U.S.-Arrest)",
+            "JAKARTA -- At least three people were killed after a market building collapsed early Sunday in Indonesia's East Java province, local media reported.",
+            "The two-story building collapsed at around 3:30 a.m. local time. Rescue workers have deployed heavy equipment to clear the debris and search for trapped victims. (Indonesia-Collapse)  ■"
+          ]
+        },
+        {
+          "title": "Xinhua world news summary at 1530 GMT, Dec. 6",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OcXpzUVJjUjd4dXNQOENnaEc4WHplWjdrSWc3WXowUnIySkRHWmJaVTVYbnFFeUtOM3U2d3VGd1BYZk9FV21KMTdVY0wzalRqS0NlSmZLajcwaV9FUUlZNEtzbzFnUnlUbk8tM0oxdDBiQmdxZzZrSFJoOWw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 15:30:16 GMT",
+          "source": "Xinhua",
+          "text": [
+            "MOSCOW -- Russian Security Council Deputy Chairman Dmitry Medvedev was re-elected chairman of the country's ruling United Russia party at its 24th congress in Moscow on Sunday.",
+            "Boris Gryzlov, chairman of the Supreme Council of the United Russia party, nominated Medvedev for the position. Delegates approved his candidacy in a vote, according to TASS. (Russia-Ruling Party-Election,1ST LD WRITETHRU)",
+            "JERUSALEM -- Israel's military and the Shin Bet domestic security agency said Sunday they had killed Nafiz Sobaih, whom they identified as the head of Hamas' armed wing in the Gaza Strip, in an overnight airstrike on Gaza City.",
+            "Sobaih took over the armed wing after Israel killed two of its previous commanders, Mohammed Odeh and Izz al-Din al-Haddad, in recent months, they said, adding that he had previously headed Hamas' military intelligence and served as deputy commander of its Gaza City Brigade. (Israel-Hamas-Strike)",
+            "GAZA -- Six Palestinians, including two senior commanders of the al-Qassam Brigades, the armed wing of the Islamic Resistance Movement (Hamas), and two children, were killed in an Israeli airstrike targeting a residential apartment in central Gaza City early Sunday, Palestinian sources said.",
+            "Medical sources at al-Shifa Hospital told Xinhua that the strike killed six Palestinians and injured five others, some of whom were in critical condition. (Israel-Gaza-Death)",
+            "BEIRUT -- Lebanese President Joseph Aoun on Sunday urged all parties to exercise restraint and resolve disputes through dialogue and legal channels amid ongoing protests.",
+            "\"What Lebanon has been witnessing since last Tuesday in terms of demonstrations and incidents requires everyone, without exception, to assume their national responsibilities and act with reason, logic and the supreme interests of the state in mind,\" Aoun said. (Lebanon-Protest)  ■"
+          ]
+        },
+        {
+          "title": "Chinese Air Force calls for peaceful development of unmanned intelligence",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tcmJwdS1mZFVGaU9XNG9saV9CVnZzc0FHMzFHS1FIeFdpX3NxMHJDcmxJVkxTVXgzS2EtOTU4NU0tMHhvaG9YN2otWFRtUXpaeW1mVXJtM1J1Vjg0cm56dHVYeFZWdzRlUngwWk9TdHNoRTFfSE9VV25IbVA?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 13:13:30 GMT",
+          "source": "Xinhua",
+          "text": [
+            "GUANGZHOU, Dec. 6 (Xinhua) -- The Chinese People's Liberation Army (PLA) Air Force is willing to deepen mutual trust and cooperation, strengthen coordination and innovation, and promote the sustained, sound and peaceful development of unmanned intelligent technologies, according to a seminar held Sunday.",
+            "The seminar, focusing on the development and innovation of unmanned intelligent technologies, was held by the PLA Air Force in Zhuhai, south China's Guangdong Province, and brought together air force officials and representatives from over 30 countries.",
+            "Participants, including foreign air force representatives and Chinese experts in the field, held in-depth discussions on unmanned intelligent systems and technologies, international cooperation and security governance.",
+            "\"The development of unmanned intelligent technologies requires joint efforts by the international community to address governance issues and challenges,\" a Chinese air force official said at the seminar.",
+            "The official called for stronger policy communication, coordination on rules and exchanges of experience, as well as the establishment of an open, inclusive and multilateral platform for shared cooperation.",
+            "A showcase of outstanding unmanned intelligent products was also held, offering participants an opportunity to share experience in areas such as intelligent perception, modular design and low-cost development.",
+            "The event aimed to promote mutual understanding and foster a global ecosystem in the field based on extensive consultation, joint contribution and shared benefits, according to the organizers.",
+            "The seminar was held on the eve of the 16th China International Aviation and Aerospace Exhibition, also known as Airshow China, which is scheduled to take place in Zhuhai from Dec. 7 to 13. The Air Force's displays at the exhibition will feature a range of capabilities, including unmanned applications and intelligent equipment.  ■"
+          ]
+        },
+        {
+          "title": "China installs key part of 500 MW impulse hydropower unit in Xizang-Xinhua",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTzZMUUx2NXZlQ3VfMVUwR0lGNnRqSkNVOWpJdFluX01JbFhiX2VyYm1MVHd2QkVJZFBuRnBmMXBUSVYtSm5XZ3hwOC1qRUxjOFJBQ3dsMGtqY0YtV2RkUjlBa1RtMWFKUy1hMHppUFV4bThLaUZqWFg0aTNHLWdXZEZIRQ?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 12:55:30 GMT",
+          "source": "新华网",
+          "text": [
+            "This photo taken on Dec. 6, 2026 shows a turbine runner of a 500-megawatt impulse hydropower unit at the Datang Zala Hydropower Station in southwest China's Xizang Autonomous Region. A key component of China's self-developed 500-megawatt impulse hydropower unit was installed on Sunday at the Datang Zala Hydropower Station in southwest China's Xizang Autonomous Region, a key step forward in the country's push to build high-head, large-capacity impulse hydropower units. With the turbine runner in place, the station's first generating unit is now ready for commissioning. The power station is a major project under China's initiative to transmit electricity from Xizang to other regions. It will serve as a major power source for an integrated clean energy base in southeastern Xizang that combines hydropower, wind and solar power. (Xinhua/Ji Yu)",
+            "LHASA, Dec. 6 (Xinhua) -- A key component of China's self-developed 500-megawatt impulse hydropower unit was installed on Sunday at the Datang Zala Hydropower Station in southwest China's Xizang Autonomous Region, a key step forward in the country's push to build high-head, large-capacity impulse hydropower units.",
+            "With the turbine runner in place, the station's first generating unit is now ready for commissioning.",
+            "Located on the lower reaches of the Yuqu River on the border of the cities of Qamdo and Nyingchi, the hydropower station is designed to house two 500 MW impulse hydropower units.",
+            "The turbine runner measures about 6.2 meters in outer diameter and weighs approximately 80 tonnes. Once operational, the turbine will withstand the powerful impact of high-speed water jets generated by a vertical water drop of about 700 meters. The impact is equivalent to that of a 7.5-tonne truck crashing at 100 kilometers per hour.",
+            "The installation demonstrates China's independent capabilities in designing, manufacturing and installing 500 MW high-head impulse hydropower units, according to the project developer.",
+            "\"China holds the core technologies across the entire chain, from design and manufacturing to on-site installation,\" said Chen Zhi, chairman of Xizang Zangdongnan Clean Energy Development Co., Ltd.",
+            "The power station is a major project under China's initiative to transmit electricity from Xizang to other regions. It will serve as a major power source for an integrated clean energy base in southeastern Xizang that combines hydropower, wind and solar power.",
+            "The project is expected to help balance fluctuations in wind and solar power generation and boost the clean electricity supply.",
+            "Once fully operational, the station is expected to generate about 3.95 billion kWh of electricity annually, equivalent to saving 1.3 million tonnes of standard coal and reducing carbon dioxide emissions by 3.42 million tonnes a year. ■",
+            "This photo taken on Dec. 6, 2026 shows a turbine runner being installed on a 500-megawatt impulse hydropower unit at the Datang Zala Hydropower Station in southwest China's Xizang Autonomous Region.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Xinhua News | China's cumulative offshore wind capacity exceeds half of global total",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zTWxwTDdKUFJFbHZ3NDRXOEllUGJSdTI1R2RnWHM1dVdJTWpyUmxnODEzWTU2NnZOMFVPOE5tWXNmZnhQVFFtNHp2a0NPWU1VdDNlcV9hVzRTYnRXNHh6SGtOTEZKVmhCcmd0SldmNmIyMVlKcm9YMTFFc2w?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 11:36:16 GMT",
+          "source": "Xinhua",
+          "text": null
+        }
+      ]
     },
     "peoplesdaily": {
-      "status": "unavailable",
-      "feedUrl": null,
-      "items": []
+      "status": "ok",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Apeople.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "items": [
+        {
+          "title": "Airshow China kicks off in Zhuhai",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wRk1faDctaWNXaF9WLXVVLVh4NnJPSVI4TzhkZnNFZml0ZzA3T0lnem9xeDhocm91eFo3ZGVvX3RhYUtlLXlPUHh0QjZTaVFfSVF5YlQ1UlVFMU52Rkh1bE9JdEc?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 08:13:00 GMT",
+          "source": "People's Daily Online",
+          "text": null
+        },
+        {
+          "title": "Snow scenery of Summer Palace in Beijing",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sOWpPVFdxT0x2eUc3a01QMGU2WXFGYldDWC1SQ2JEM1QzNTVzZEhQV3NYVjZiclRFellIcnVkZC1kbWZaajhvbGQ2MWg0ejczWXNNeThrVGR6MXE4UHBNZGg2S3g?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 07:41:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "This photo taken on Dec. 7, 2026 shows the snow scenery of the Suzhou Street at the Summer Palace in Beijing, capital of China. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "This photo taken on Dec. 7, 2026 shows the snow scenery of the Summer Palace in Beijing, capital of China. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "A tourist takes photos after a snowfall at the Summer Palace in Beijing, capital of China, Dec. 7, 2026. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "This photo taken on Dec. 7, 2026 shows the snow scenery of the Summer Palace in Beijing, capital of China. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "Tourists take photos after a snowfall at the Summer Palace in Beijing, capital of China, Dec. 7, 2026. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "This photo taken on Dec. 7, 2026 shows the snow scenery of the Summer Palace in Beijing, capital of China. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "A tourist poses for a photo after a snowfall at the Summer Palace in Beijing, capital of China, Dec. 7, 2026. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "This photo taken on Dec. 7, 2026 shows the snow scenery of the Suzhou Street at the Summer Palace in Beijing, capital of China. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "This photo taken on Dec. 7, 2026 shows the snow scenery in Xicheng District of Beijing, capital of China. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)",
+            "People visit the Summer Palace after a snowfall in Beijing, capital of China, Dec. 7, 2026. Beijing witnessed a snowfall on Sunday. (Xinhua/Chen Yehua)"
+          ]
+        },
+        {
+          "title": "Xi chairs symposium to solicit advice on economic work",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDaDNlbmpWc0VJZTl4dGkwRGo2dkFOR0FXVkRyUGZFdF96MjBEb0Y5UUxCNERSYjdwQWh6cDRvakMwbFNNeVNyRWFIWV9lVHZyZ2FnVDdkcjliVWVzVzM1UHp0TWU?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 07:03:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "BEIJING, Dec. 7 (Xinhua) -- The Central Committee of the Communist Party of China (CPC) held a symposium with non-CPC personages on Dec. 4 in Beijing to solicit their opinions and suggestions on this year's economic situation and economic work of 2027.",
+            "Xi Jinping, general secretary of the CPC Central Committee, presided over the symposium and delivered an important speech.",
+            "In the first year of the 15th Five-Year Plan period (2026-2030), the Chinese economy has posted generally stable performance, made progress while ensuring stability, and advanced toward innovation-driven, high-quality development, Xi said, noting that the major targets for economic and social development will be successfully accomplished."
+          ]
+        },
+        {
+          "title": "Feature: Argentine yerba mate producers see opportunities in Chinese market",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IZ2xzS1BjMVA2UVpsY3dWOWF6T2FoMFhNTS02dFZpRXkta2NseVhMV2xFcm9KUU42TnpFY05WcTZzU0c5aE5IVGhUd1ZWbER0QmIxM3FHaTZpdDZ3Mkw1YVp0WFg?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 06:25:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "BUENOS AIRES, Dec. 7 (Xinhua) -- Argentine yerba mate producers are exploring new ways to sell the traditional South American infusion in China, a market where they see strong growth potential.",
+            "At the ninth China International Import Expo (CIIE), held in Shanghai on Nov. 5-10, Argentine firms showcased products that combine tradition and innovation, saying they value both the business contacts and the chance to gain firsthand insights into Chinese consumers' preferences.",
+            "Among the first-time exhibitors was Cooperativa Yerbatera Andresito, an enterprise made up of 128 producer families from the northeastern province of Misiones. Located about 60 km from the emblematic Iguazu Falls, the cooperative has been in business for more than 40 years.",
+            "Juan Carlos Theas, the cooperative's representative, welcomed the chance to gauge the potential of the Chinese market for Argentina's yerba mate industry.",
+            "\"The contacts we made in the Chinese market fully met our expectations,\" Theas told Xinhua, adding that they helped the cooperative \"assess the potential demand for infusions, particularly for Argentine yerba mate.\"",
+            "Theas said that beyond the traditional way of drinking mate in Argentina, there was potential to develop the product in China in the form of cup infusions and ready-to-drink beverages. He noted that Chinese consumers had responded well to its flavor.",
+            "\"You can drink yerba mate with sweeteners, sugar, honey, milk and many other things that we believe can also be developed in the Chinese market,\" he added. \"It is a very interesting market, given its large population and high consumption of infusions.\"",
+            "Yerba Mate Castiello, another company from Misiones with five decades of experience in the Argentine market, attended the expo for the second time, seeking to learn more about Chinese consumers' preferences.",
+            "After presenting a yerba mate-based soft drink last year, the firm brought a soluble mate drink to this year's expo, along with other products adapted to local tastes, including mate cocido in tea bags and flavored infusions such as mango and passion fruit.",
+            "\"The CIIE gives us a great opportunity to bring our products closer to such a large market,\" said owner Nicolas Bronenberg. \"We value that China buys from the world and makes such an effort to help us participate. Everything is impeccable, from the entry and exit arrangements to the service,\" he added.",
+            "Present in the daily life of Argentines and deeply rooted in River Plate culture, mate is also a symbol of gathering and social exchange. For local producers, introducing it to new markets represents both a business opportunity and a chance to share their culture.",
+            "\"As an Argentine, I feel that exporting something so unique is like exporting a piece of our identity. It is an immense opportunity because mate is more than just a product. It's part of our culture,\" Bronenberg added.",
+            "For other Argentine companies already doing business in China, the focus at the expo was on deepening their understanding of the market and exploring ways to expand their presence.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Airshow China opens with advanced Chinese military equipment making public debuts",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YSmdGckMzcGVTTkRfanJWY2hPWEJRR0dGSTlOeDREaUxIT2N4c0ZkZDJtRzBfR0xYR1poaElqTldzN29Jc252VHR3c0lEdlY1MG04ckNzdjhFd3FUblBMVnoyUQ?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 05:20:00 GMT",
+          "source": "People's Daily Online",
+          "text": null
+        },
+        {
+          "title": "China's snow gun sales surge amid El Nino",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iMnlFemZzZXAtUHg2OU0xRFZJSmZMa0VnaWJaeU84bExTSU56OEFtZ1ppNUE1b3loeV9SU0IxN085ekNxMHRlMHJxREV3a3FxemZ1b0NhT0l3U1lnM1hTMkNBU3g?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 01:47:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "A warm start to China's ski season has fueled a surge in demand for snowmaking equipment, with a record-breaking El Nino expected to bring a warmer-than-usual winter. As ski resorts upgrade equipment to extend their operating seasons, domestic manufacturers are securing bulk orders from major resorts that once relied heavily on imports.",
+            "Henan Jin'an Machinery Technology Co, the maker of NORTEC snow guns, has seen orders double year-on-year, a company representative surnamed Wu told the Global Times on Sunday. The manufacturer, based in Central China's Henan Province, attributed the growth to warmer weather and the launch of a fully automated model this year. Large ski resorts that previously bought mainly imported equipment have started buying its machines in bulk, the representative said.",
+            "\"You can control it remotely from a phone or computer. It switches itself on and off as the temperature and humidity change,\" Wu said about the new model. With 16 operating settings, the new model can make snow more efficiently as temperatures fall. The company also uses patented technology to improve the efficiency of snowmaking in milder weather, Wu said.",
+            "One resort using NORTEC snow guns this season is Wanlong Ski Resort in Chongli district of Zhangjiakou, North China's Hebei Province, a host city of the Beijing 2022 Winter Olympics. The resort added more than 20 machines that can start making snow at temperatures close to freezing, Liu Yu, the resort's director of events and publicity, told the Global Times on Sunday.",
+            "Wanlong used to import most of its high-end snowmaking equipment. The NORTEC machines it put to work this season cost about half as much as their imported counterparts, Liu said。",
+            "For Liu, the return on that investment comes down to how many days the resort can stay open. \"The length of the season is our lifeline. The earlier we open and the later we close, the more revenue we earn,\" he said. Even an imported snow gun, at several hundred thousand yuan, is a relatively modest investment compared with a new ski lift, which can cost tens of millions of yuan or even exceed 100 million yuan ($14.99 million), Liu said.",
+            "At Beijing's Nanshan Ski Resort, the need for more snowmaking capacity continued well past opening day. The resort added six machines designed to operate in warmer weather this season. When temperatures rebounded after the first skiers had taken to the slopes, all six ran day and night to replenish the snow, general manager Hu Wei told the Global Times.",
+            "During an earlier cold spell, crews ran 51 snow guns alongside the six new machines to prepare the slopes, Hu said. Nanshan opened on November 28, six days earlier than last year.",
+            "Such swings in temperature are likely to recur this winter. China's average temperature this November was 4.1 C, which was 0.8 degrees above normal, the China Meteorological Administration (CMA) said on Thursday.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Chinese researchers turn bamboo residues into high-value industrial materials",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qU0VyU1U2X2JuZ1pMRmtDM3ByWnN3MjB0cXd1VmpGQnNGd0Ewa1ZPN1hkM1g2TTVURnczYksxRlVzSlRjaUZmY0ZFS0ZDMFI2aFVtOV82ZEJ4N2o4TWpKNVJyWQ?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 01:10:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "BEIJING, Dec. 6 (Xinhua) -- Chinese researchers have found a way to turn bamboo waste into industrial pallets strong enough to carry heavy loads, offering a renewable substitute for imported timber.",
+            "Bamboo is abundant in China, fast-growing and renewable, and is thus an ideal alternative for timber. Meanwhile, bamboo processing generates massive residues, and traditional disposal methods deliver low added value and cause pollution, according to the researchers from the Ningbo Institute of Materials Technology and Engineering (NIMTE) of the Chinese Academy of Sciences.",
+            "The researchers have turned the residues into a high-value material. They kept the native bamboo fibers intact to create a Herb-Plastic Composite (HPC), a high-fiber material.",
+            "Using self-developed integrated equipment, they directly convert bamboo waste into high-load-bearing and low-temperature-resistant \"super pallets.\"",
+            "\"The pallets can bear a static load of 4 tonnes and a dynamic load of 2 tonnes, while costing around 70 percent of conventional plastic pallets,\" said Zhu Jin, a professor at NIMTE, adding that this new material can be used stably across a wide temperature range from minus 30 degrees Celsius to 80 degrees Celsius.",
+            "The industrial pallets address many drawbacks of traditional wooden and plastic pallets and have already been industrialized, with 20 production lines planned in east China's Zhejiang Province.",
+            "According to NIMTE, the products are expected to see broader application in sectors such as automobiles and construction materials.",
+            "At present, China boasts nearly 8 million hectares of bamboo forest, producing an average of 150 million tonnes of bamboo annually, according to the National Forestry and Grassland Administration."
+          ]
+        },
+        {
+          "title": "Israel says it killed Hamas military chief in Gaza City",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SWXZIZ2xyU2F1M2g5b0xBV0JLbmpGNEpDZFI0N2lXVXB4UzdYNmdkRmRyNUFKYktHVmVKRTZsdVhMY3doMGRPQ3R3d0RCbXFKNUtmRG9CNmZTZmhQNkhxNWFiYw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 08:04:00 GMT",
+          "source": "People's Daily Online",
+          "text": null
+        }
+      ]
     },
     "cctv": {
       "status": "unavailable",
@@ -17,14 +230,287 @@
       "items": []
     },
     "chinadaily": {
-      "status": "unavailable",
-      "feedUrl": null,
-      "items": []
+      "status": "ok",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "items": [
+        {
+          "title": "Harbin rings in ice and snow season with ice harvest",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbEhQQ1haalRkMFRYc1JUa1ZvLUFWbElhemNfdFZjZzdndjkwQUtWWjg0ZFpTOHVyV3FoMzVVU3dqNXVHUFBrbFJiQy1yVGVub1lIZG1sYnlRbDA4Rm1sWXlNalJteVAzeWZWN3hmN0MtNElDdGE0TGh3U2k4RkI2MEdR?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 14:25:54 GMT",
+          "source": "China Daily Global Edition",
+          "text": [
+            "The 7th Harbin Ice Harvesting Festival opened on Dec 7 on the frozen Songhua River in Harbin, Northeast China's Heilongjiang province.",
+            "Taking place on Major Snow, the 21st solar term of the year, the festival also marks the upcoming opening of the 28th Harbin Ice and Snow World and the 39th Sun Island International Snow Sculpture Art Expo.",
+            "This winter season, Harbin will focus on six major sectors: ice and snow culture, tourism, sports, art, economy and trade, and exchange, and host more than 100 ice and snow events and launch 10 premium tourism routes."
+          ]
+        },
+        {
+          "title": "Li Qing Film Salon focuses on foundational capabilities in an intelligent society",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORjdSdHoyYjh2WG1SSEUtcjRlNDNqZXA5bHQ2V2pWLXYwWTJiU20wbGlRX3NGMkRLMkZaU3NQaE9aSFJhVzBtQ1ptRnJUaXRlWmpsTklkMDlNNDVBdU1vZ2lRbFR3d1gxWDkxWGZlSTVmSjJWWGlkR1NQVmstY0lldFRn?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 10:10:26 GMT",
+          "source": "China Daily Global Edition",
+          "text": [
+            "The fourth session of the Li Qing Film Salon was held on the morning of Dec 5 at Li Qing's Narrative in Beijing, initiated by the \"Real Lives, Real Voices\" and Xiaolanghua Milestones and moderated by Yan Kai, a PhD candidate in the Department of Chinese Language and Literature at Peking University.",
+            "Themed \"How to cultivate foundational capabilities in an intelligent society,\" the session used three films as a springboard for discussion:&nbsp;Once Upon a Time in Jinan, DN Gifted Study Methods, and The Kindest Hope.",
+            "The three films focus on an educational training institution in Shandong province. Since 2022, New Mass Literature and Art creator Li Qing has followed the organization with his camera, documenting the choices made by ordinary people navigating its transformation.",
+            "Featured in the films, DN Gifted Study Methods was founded in Jinan in 2007 by Lu Yonghua and has expanded gradually from English-language education into comprehensive learning services. It now operates four research centers—in Beijing, Shanghai, Jinan and Xi'an—and runs multiple directly operated campuses across Shandong.",
+            "Students from Peking University Health Science Center and various academic disciplines, including international politics, art theory, sociology, history and education, drew on their viewing experiences and personal practices to discuss what foundational capabilities in an intelligent society are and how to cultivate them. Topics ranged from AI reliance, academic evaluation standards, educational equity and the role of educational institutions, and self-reflection in everyday AI use.",
+            "Zhang Le, a master's student in higher education at the Graduate School of Education, noted that what an intelligent society lacks most is not the ability to execute and supply answers along a given path like AI, but the thinking capacity to discern what is important and valuable when no path is set.",
+            "Shi Boyu, a master's student in educational technology at the Graduate School of Education, summarized foundational capabilities into three categories: AI literacy—understanding what AI can do and where its boundaries lie; metacognition—planning, monitoring, and regulating one's cognition; and critical judgment, especially maintaining skepticism toward AI outputs.&nbsp;",
+            "Yang Ruijia, a PhD student in pharmacology at the School of Basic Medical Sciences, broke down \"the ability to choose\" into three elements: curiosity, asking genuine scientific questions, and intrinsic drive. \"The seemingly imaginative questions AI poses are not necessarily what humans really need. Questions sparked by our own interests, however, may matter greatly to ourselves and society. That kind of inner drive is key for humans to keep contributing.\"",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "CNS Sichuan to join Navy's combat fleet",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yQWlpMmtHVHFDS0NjeHpHaXhsWnkxQ3o2U2JyenE0M0V5a29IWVcyZ0QxcTJLVmRNRnNndUd2TjhlQWRtYm80aXRnc0Q4emNvc0Q2VjFBbzFmakV3Q3FJU1VjeE8ySlZhSnJvZEgwcWtDOTE1amk0eDhlelJadw?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 01:25:55 GMT",
+          "source": "China Daily",
+          "text": [
+            "The People's Liberation Army Navy revealed that it plans to commission the CNS Sichuan, the first in the Type 076 class of amphibious assault ships, according to a Navy spokesman.",
+            "Addressing a news conference on Sunday at Gaolan Port in Zhuhai, Guangdong province, Senior Captain Dong Yajie said that the Sichuan's construction and pre-delivery work \"are proceeding very well\", and the vessel will join the Navy's combat fleet in the very near future.",
+            "\"You won't be waiting long. Military fans in Sichuan province could start 'warming up' (for the event). Let us wait for this exciting moment,\" he said.",
+            "Bearing hull number 51, the Sichuan is the lead ship of the domestically designed and built Type 076 class.",
+            "The vessel was developed by the Marine Design and Research Institute of China, a Shanghai-based subsidiary of China State Shipbuilding Corp, and constructed at Hudong-Zhonghua Shipbuilding, another CSSC subsidiary in Shanghai. It was officially unveiled and named in December 2024.",
+            "As China's largest amphibious assault ship, the vessel integrates a suite of innovative technologies, including an automatic landing guidance system, a new integrated electric power system, and electromagnetic catapults and arresting gear, according to the PLA Navy.",
+            "It is designed to carry a mixed fleet of fixed-wing drones, helicopters and amphibious assault equipment.",
+            "Shipbuilding industry observers said it is probably the world's most powerful amphibious assault ship as it can rapidly deploy large combat drones due to its electromagnetic launch and recovery system.",
+            "In October, the Navy announced that the GJ-21 — China's first carrier-borne stealth combat drone — had conducted its first takeoffs and arrested recoveries aboard the Sichuan.",
+            "With this test, China has become the first nation in the world to achieve catapult-assisted takeoff and arrested recovery of a fixed-wing aircraft from an amphibious assault vessel.",
+            "In another development, Captain Cai Yongtao announced, at the same conference, the commissioning of a new Type 055 guided-missile destroyer, named after the southern coastal city of Zhuhai.",
+            "He did not elaborate on the CNS Zhuhai's deployment information such as which fleet owns the new ship.",
+            "The Type 055 is China's biggest and most advanced class of guided-missile destroyers.",
+            "It has a displacement of more than 12,000 metric tons and is equipped with multiple types of air-defense, missile-interception, anti-ship, anti-submarine and land-attack weapons.",
+            "Each Type 055 has a total of 112 vertical launching cells capable of firing various kinds of missiles including the country's long-range cruise missiles with a maximum range of about 1,000 kilometers.",
+            "The Type 055 is often deemed a class of cruiser outside China due to its large size — Western analysts have said it is around 180 meters long and 21 meters wide, based on satellite images — and heavy displacement.",
+            "The Zhuhai will be open to the public with confirmed reservations from Monday to Friday at Gaolan Port during the 16th China International Aviation and Aerospace Exhibition. The exhibition will mark the first time the public is provided with an opportunity to board a Type 055 and tour the world-class warship.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "UCL head calls for cooperation over division",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50ZGpTM1hEejlzdWZ6dGFZYXphdUoyWGJzM2JDLWJVZFFqTGpFVmtBaUFJXy1lcmtzcmFBYlBMd1FCMWVMRFVjbUN1STg5MjRDZzRtX2hkcXA0WlpONFVaMlFJOWs5RjBmLUhORmdtMzVjU3dobUM4Z2dHTUN0UQ?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 01:12:27 GMT",
+          "source": "China Daily",
+          "text": [
+            "More than 30,000 Chinese alumni, some 15,000 current Chinese students, at least 10,000 co-authored papers, and around 30 formal links with Chinese universities — the numbers offer a glimpse of the breadth and depth of University College London's, or UCL's, connections with China.",
+            "\"Smart people see the development of the Chinese research system and understand something of the long contribution of China to human culture, and they want to get engaged,\" said UCL President and Provost Michael Spence in a recent exclusive interview with China Daily. \"Engagement with China, we think, is important for the future of the world, both in terms of developing our understanding of how the world works, but also making sure that we in Britain and we in Europe are working well with that remarkable country.\"",
+            "UCL was founded in 1826 in London, England as the first entirely secular university to admit students regardless of their religion. Today, it is widely regarded as a world-class institution, having ranked among the world's top 10 in the QS World University Rankings for 15 consecutive years.",
+            "Cooperation between researchers from Chinese institutions and UCL has led the world in curing disease, tackling the challenges of climate change and artificial intelligence, and mapping the unexplored; from tracking microplastics in the oceans to determining conditions on the far side of the moon, Spence said.",
+            "Broader educational ties between the two countries were reinforced at the China-UK Education Summit in Beijing late last month, which was the first ministerial-level education summit for nine years.",
+            "A 49-member United Kingdom delegation, led by UK Secretary of State for Education Lucy Powell, traveled to China to strengthen existing links and explore opportunities in areas including higher education, technical and vocational education, schools, English language teaching, and more.",
+            "While stressing the importance of cross-border cooperation, Spence also noted the rhetoric coming from some quarters surrounding UK universities' ties with China, and claims they rely too heavily on Chinese students. He cautioned against allowing such debates to fuel division.",
+            "Spence said the politicization of the issue carries a \"particular danger\" because it undermines efforts to tackle shared global challenges, from inequality and geopolitical tensions to climate change.",
+            "\"These are global problems, and they are only going to be solved with global solutions,\" he said. \"An international experience will enable you to engage with the values of others and understand the world through other people's eyes. It gives you more flexibility and ability to have a meaningful conversation about what we ought to do and what we ought to do together. So, we think (that) international education, at the moment — with this intersection of the AI revolution and geopolitical tensions — is more crucial than ever.\"",
+            "While working quietly during increasingly turbulent times could be a reasonable choice, Spence has spoken publicly about why universities should advance engagement with China.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Conditions improve for 10 injured in China's deadly tunnel fire",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RN1ljRkRGam8wX0g1RDdLTU92OXR3Wng3R3VRbElwM2s4bVQ2NUJPYnUybGNsM1NxLTB5amZXNGVGRGxYY2xabzczcXdxNERUUElVNlRwTlR6UURydml0VXBkdVA2WGhOSE1rcWV6eW5nVTBDMGc3RVFOMmlndw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 12:22:43 GMT",
+          "source": "China Daily",
+          "text": [
+            "FUZHOU -- Three people seriously injured in a deadly fire inside an expressway tunnel in East China's Fujian province are showing signs of stabilization, while the conditions of seven others who sustained minor injuries are also improving, doctors said Sunday.",
+            "The fire broke out around midnight between Friday and Saturday on the Fuding section of the Shenyang-Haikou Expressway, when a heavy-duty semi-trailer tractor caught fire, producing thick smoke and trapping 58 vehicles, including a bus, inside the tunnel.",
+            "The blaze left 26 people dead and 10 injured, according to the local emergency response headquarters. All the deceased were passengers on the bus, which had stopped directly behind the semi-trailer.",
+            "Fuding Hospital has established a multidisciplinary treatment mechanism, with doctors from respiratory, critical care, anesthesiology, burns and other departments holding two major joint consultations each day, said Wu Zhengcong, head of the hospital's department of respiratory and critical care medicine.",
+            "Medical experts from national, provincial and municipal institutions have also arrived at the hospital to assist with treatment, Wu said.",
+            "Psychological support is also being provided to the injured.",
+            "Since Saturday afternoon, psychologists have been working in three shifts to provide psychological rehabilitation to aid patients' recovery.",
+            "The tunnel is about 2.4 kilometers long. Initial investigations showed the fire broke out on the tractor when it was approximately 600 meters away from the tunnel's exit. The driver detached the vehicle's cab from the trailer loaded with plastic products, mainly woven bags, and drove away, leaving the burning trailer inside the tunnel.",
+            "Survivors from the bus, which was traveling from Shandong province to Fujian, said the bus driver did not open the doors in time to allow passengers to escape. The two bus drivers and a bus attendant later fled the vehicle without organizing an evacuation.",
+            "Five people, including the drivers of the bus and the truck, have been taken into police custody.",
+            "The blaze generated huge amounts of smoke. With the burning trailer blocking one direction of the tunnel, people inside had to flee in the opposite direction to travel up to 1.8 kilometers to reach safety.",
+            "Local authorities have set up eight working groups to handle medical treatment, accident investigation and other follow-up matters.",
+            "The Office of the Work Safety Commission under the State Council will oversee the investigation into the accident. The Fujian provincial government has set up an investigation team to determine the cause of the fire and hold those responsible accountable in accordance with the law."
+          ]
+        },
+        {
+          "title": "'Xiangchao 2.0' wraps up with youth talent in the spotlight",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd1ZxRTI0dGdwem9ySnR4M0NUQ25oYlJHLUU2UlA0N2tYdE5KVGlWcUJGOXBnaDNrVU9ZQjJ3TUI2RjJKOEFXak01RXNrVlIzaXdQYXFsUWpsNXVkYmlrR1hYVnpiQTZBSFNaNkoyeWdncGJTbFpGVkJ0VVIxZjZHdw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 09:19:22 GMT",
+          "source": "China Daily",
+          "text": [
+            "A major highlight of the season was the emergence of young talent. According to the official league data, 76 student players appeared on the scoring chart before the final, collectively scoring 141 goals, which accounted for nearly 60 percent of all goals in the league. Among them, 30 middle school students scored 60 goals, while 46 university students contributed 81 goals.",
+            "Off the field, the atmosphere surrounding the sport grew more vibrant. The home-and-away format allowed each knockout team to host a decisive match in front of its own fans. Supporters became accustomed to traveling between cities to cheer for their teams, with many bringing local products to share with home supporters both inside and outside the stadiums.",
+            "By Nov 30, the league had attracted over 2.32 million spectators, with host cities welcoming 72.57 million visitors throughout the season."
+          ]
+        },
+        {
+          "title": "Beijing honors 15 foreigners for their outstanding contributions",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81bXlvZnlsb3BBQUVfbS0zOTM0eG5CaFlpS3VCc2tieXdtRlhxdjAxbXpWX0E3OWwtdUVaX3ZUWFNoVHM5YV9zWWdlcmI5ODM3S3I5TmZqTmpMN01JZDV4VUQ3eGtsNkc4dlZrQ3RCZnItRWJpbUpvVjQ0TWs4Zw?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 09:02:37 GMT",
+          "source": "China Daily",
+          "text": [
+            "Fifteen foreign nationals were honored with the 17th Beijing Great Wall Friendship Award, the highest honor Beijing bestows upon foreign nationals for their outstanding contributions to Beijing's economic and social development, as well as international exchange and cooperation, on Friday.",
+            "The ceremony took place at the newly reopened China Great Wall Museum in Yanqing district, which reopened in late October after four years of renovation and upgrades.",
+            "This year's recipients bring the total number of awardees to 236 individuals from 32 countries since the award's inception in 1999.",
+            "Before the ceremony, the recipients visited the museum's permanent exhibition, \"The Endless Wall\".",
+            "Beijing Party Chief Yin Li extended his congratulations to the award recipients, expressing gratitude \"for their wisdom and dedication to Beijing's development\". He acknowledged their role \"in building bridges of friendship and understanding between China and the rest of the world\".",
+            "Yin emphasized that \"both now and in the future, Beijing is committed to leading the nation in achieving socialist modernization in China. I hope that everyone will leverage their unique strengths and actively engage in areas such as technological innovation, industrial development, urban governance, and public services. By bringing cutting-edge technologies, advanced experiences, and proven models, they are expected to become active participants in Beijing's modernization journey.\"",
+            "Yin also highlighted the importance of serving as bridges to foster exchanges and dialogue in the fields of culture, education, healthcare, and youth.",
+            "\"By sharing authentic and compelling stories of China and Beijing, they can enhance mutual understanding between people from different nations,\" Yin said.",
+            "He reiterated that \"Beijing will continue to uphold the principles of openness and inclusivity, striving to enhance its level of internationalization and improve support services for foreign nationals. This will create better conditions for living and working in Beijing, paving the way for a shared bright future.\"",
+            "Award winners shared their heartfelt experiences in Beijing and their vision for the city's future development as it strives to become an international hub for science and high-tech industries while remaining open to foreign companies.",
+            "Adnane Boukamel, the French dean of the Sino-French Engineer School at Beihang University, noted, \"In Beijing, not many people are involved in finding solutions in science and high-tech research, but the implementation force is particularly strong.\"",
+            "Huzur Devletsah, president and general manager of Lilly China, noted that since 2024, the company has significantly advanced cooperation with Beijing's researchers, healthcare practitioners, and business partners.",
+            "A China medical innovation center of Lilly was established to enhance the quality and efficiency of clinical research, marking the first such initiative outside the United States.",
+            "She praised the Beijing government, city research, healthcare institutions, and industry for supporting reforms and the city's innovation policy and business environment.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "China's Tianwen 2 probe retrieves samples from asteroid",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fUTBUUHBTRVZNYXA2a291U1dxdV9pbkQwbF9weDUwcC1VRldUdnh4UVh3TjZhOV9Yd3FhX1RJN2JZSVNKVFViaUNvcmhySGt0Uk9RXzFValRscG9fZWJOaXVJS1dyalB6YkRPb2NZdDRDVl94UFFlZ2FfOW9Mdw?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 08:24:20 GMT",
+          "source": "China Daily",
+          "text": [
+            "China's Tianwen 2 robotic probe carried out its first sampling operation on asteroid 2016 HO3 on Saturday, successfully retrieving samples from the asteroid.",
+            "The move marks the first-ever asteroid sampling by China and also the third time that the nation has collected extraterrestrial substances, following two successful lunar sampling missions in December 2020 and June 2024. It has also made China the third country that has successfully sampled an asteroid, after Japan and the United States.",
+            "According to the China National Space Administration, the sampling operation began on Saturday morning at an altitude of 30 meters above the asteroid. The spacecraft synchronized its velocity and attitude with the asteroid's rotation and aligned with the target sampling site through autonomous navigation and control.",
+            "It then descended vertically, made high-precision contact at 11:59 am with the designated area on the 2016 HO3, and soon collected samples via its brush/gas-excitation sample acquisition mechanism, and lifted off smoothly after completing the maneuvers.",
+            "Video data from the sampling-process monitoring camera onboard the spacecraft confirmed the successful completion of the sampling procedures, the administration said.",
+            "The Tianwen 2 mission, which represents China's first attempt to bring pristine asteroid samples back to Earth, was launched on May 29, 2025, when a Long March 3B rocket carrying the probe blasted off from the Xichang Satellite Launch Center in Sichuan province.",
+            "En route to the asteroid, the probe carried out a series of operations, including deep-space maneuvers and mid-course corrections.",
+            "In early July, it rendezvoused with 2016 HO3 after traveling around 1 billion kilometers in a 400-day interplanetary journey.",
+            "After that, Tianwen 2 carried out scientific observations at varying altitudes above the asteroid, collecting high-resolution imagery, spectral readings, thermal radiation and other key data.",
+            "By analyzing these datasets, the mission team derived the asteroid's orbit, rotational properties, dimensions, morphology and surface characteristics.",
+            "This marks the world's first close-range investigation of 2016 HO3. The findings have helped to advance scientific understanding of near-Earth asteroids, according to the administration.",
+            "The 2016 HO3, which is also known as 469219 Kamo'oalewa, orbits the sun and, therefore, is a constant companion of Earth. It is too distant to be considered a true satellite of Earth, but is the best and most stable example to date of a quasi-satellite.",
+            "The administration explained that the asteroid exhibits complex rotational behavior and is the smallest celestial body ever targeted for sample return, posing extreme technical challenges and risks.",
+            "\"To address this, the mission team adopted an approach of 'flying, surveying, designing and deciding in parallel'. Researchers maintained continuous monitoring and analysis of the asteroid's rotation patterns, refined sampling strategies, and ran ground simulation and validation tests, and performed trials of flight control maneuvers... and sampling methods, laying the technical groundwork for the first sample collection attempt,\" it said in a statement.",
+            "[continua sulla fonte originale]"
+          ]
+        }
+      ]
     },
     "caixin": {
-      "status": "unavailable",
-      "feedUrl": null,
-      "items": []
+      "status": "ok",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "items": [
+        {
+          "title": "Geely Sees Brighter Future for Hybrid EVs",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWJRQXQ2cHhvd1NNZWlNTXRNWlY3aFJsSEJpOHR2UkFva185MGFfTEtjWEN5VGxlQklITDNHODFxb0REZ1RUVUI5QTc3WHRueHRUT0tMLThnOGlUaTNJLTYtNExzbEZkaS1hQk5aZXo3MW81M3o3cjFGY0t6U25SSTI2anJZMk9Kblc3VGdtRDVmeEMxUW5Wd1FCOTk?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 09:55:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "A Geely Automobile Holdings Ltd. executive expects hybrid electric vehicles (HEVs) to capture 20% of China&rsquo;s car market by 2030, as rising fuel costs and range anxiety revive demand.",
+            "Wang Bo, deputy general manager of the automaker&rsquo;s sales unit, said on Sunday that sales of HEVs have grown rapidly since the start of 2026, lifting their share of the Chinese auto market to 7%.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "In Depth: China’s Hybrid Export Boom Faces New EU Limits",
+            "Analysis: Toyota Shifts Gears to Fend Off China’s EV Upstarts"
+          ]
+        },
+        {
+          "title": "GAC to Sell Logistics Subsidiary as Losses Mount",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2cwUzFOXzNwSGRFRlVHaTh3a0lxZlVCMTVEdHZ0N0hMdkdRYUJzM2c2QWIyUlB4Q25nNklfRW1rV240YUZlOXhRLVMzZjRGTHNQTzJwU01hNlBzd203Wkl1VWZyRmZVVzEwNE50dUlVeENQTF9fSHpjanNEZi1VXzZDUHFUT0NWcUZmZ2hWNE5QaXJOUWZRSkVkc1RTVnpPb2hwS25R?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 08:13:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "Guangzhou Automobile Group Co. Ltd. (GAC) plans to sell a controlling stake in its logistics subsidiary for about 2.2 billion yuan ($330 million) as the Chinese state-owned automaker grapples with widening losses.",
+            "The Shanghai- and Hong Kong-listed carmaker said in an exchange filing dated Friday that it will sell 51% of Guangzhou GAC Commercial Logistics Co. Ltd. to China Logistics Group Co. Ltd. The deal still requires approval from state-owned assets regulators and antitrust review authorities.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Cover Story: FAW-GAC Deal Tests a New Path for China’s Auto Consolidation",
+            "Automaker FAW to Take Stake in GAC in Government Consolidation Push"
+          ]
+        },
+        {
+          "title": "Moore Threads Faces Major Share Unlock as State Investors Hold Firm",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQXzFJX2xacm1uRkZwdXFEV3FmaFF0ZUxmaWhXd3gxbkIyeUYxSWdzcl8wRTJDYmptdVAwSXMyQ3dsYzNTQ18zbUhSb0FlMlZvU3cwLUhPX1ZObEFab0JpdnBxTU5yTUUwbzJaR2R5dDBQTk5HWDB6VGxtYnFXdmJ5UkdibGJKN0R1a3ByMms0cXBvNzBOdXdHc1E1NUpTLVV1cllBd2Q5SS1WaXU1Y1oxQ214eGNfSHd3LWFlcFY3WQ?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 04:48:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "Nearly 40% of Moore Threads Technology Co. Ltd.&rsquo;s shares will become tradable on Monday, but several state-backed investors said that they intend to hold their stakes, signaling confidence in the Chinese GPU-maker&rsquo;s growth prospects.",
+            "About 186 million shares will be released from lockup, increasing its freely tradable share count roughly 4.4-fold to 241 million, or 51.3% of its total share capital, the Shanghai-listed company said in an exchange filing dated Nov. 30, adding that the release covers 47 shareholders whose holdings were locked up for 12 months after its IPO.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Moore Threads Plans Hong Kong Listing to Fuel AI Chip Push",
+            "Chinese GPU-Maker Moore Threads Unveils AI Chip to Rival Nvidia"
+          ]
+        },
+        {
+          "title": "Indonesia’s Danantara Weighs Panda Bond in Push for Chinese Capital",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSUdnWG01OGI0T2laR1o3M2NfN2piaFpGeDlSVUxRYzhUQkEtMVpvSmw0RDVjZjRYMGszUDRqWENybHlid0htQkJVZUlPcnZ6Z0YtSG9heW16RWpZWkJDa3lvV1VkanJreVJCODItSGhvMHZ1RlhUTzJ3MUI0VHhKVTFpZ2l0NHpJek0yQXBQZEJRU0ZYMk1sMnBuX1pQTkgyclRsVmZ3bXluYWRGTlduYWdWVy1kbC1rV282TlJB?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 04:13:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "(Bali, Indonesia) &mdash; Indonesia&rsquo;s sovereign investment fund Danantara is contemplating issuing yuan-denominated bonds in China for the first time, as it seeks to tap Chinese capital markets.",
+            "Pahala Nugraha Mansury, managing director for global relations and communications, told Caixin on the sidelines of the New Asia Forum that panda bonds &mdash; yuan-denominated debt issued by overseas borrowers in China &mdash; could provide long-term financing for the agency.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Indonesia’s Danantara Looks to Invest in China, and Hopes the Favor Will Be Returned",
+            "Danantara Indonesia and Stonepeak Sign MoU to Expand Infrastructure Investment in Indonesia"
+          ]
+        },
+        {
+          "title": "Cover Story: When Tech-Enabled Scammers Drain Accounts, Who Pays?",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWndha1IxNzBPQmJ2eWRVV21iQU1PYVNNaVJBQXVnMDIxV21DQzVhS01yRHNNTVJyYkJGcWxqLU5XTUdDOGVaYWtvWVJMU3I0b0RuQm4wY0Q2R0lUOVFZSXkzWlgzQko1cmRmRWxBUWR6eXBDTEY0bVotMzAtQ3FxZmswaGtBT3c5RVZyTDgxd0dLNHU3Ml9LYURFZ3E3U0hCU2ZDc2diU1ctb1hRTnJhY0J3ekVNSlBX?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 18:53:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "Five years after scammers posing as police drained her savings, Qu Xiuyun recovered most of the money — from her bank.",
+            "The 69-year-old retiree in Shenyang, northeastern China, received about 621,700 yuan ($93,300) in compensation and interest on Oct. 14, 2026, after a court ordered China Everbright Bank’s Tiexi branch to cover 70% of her roughly 859,900-yuan loss. The court found that the bank had failed to adequately safeguard her account, while holding Qu responsible for the remaining 30% of the loss.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Hong Kong Police Bust ‘Suicide Script’ Scam Ring That Swindled Millions",
+            "In Depth: Digital Scammers Find Analog Opportunity Exploiting Delivery Rules"
+          ]
+        },
+        {
+          "title": "In Depth: The Rise and Unraveling of Megaspeed’s AI Computing Business",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdHlWbGNKX0RRNVFCNVhIZHdZbzFqR0JRN3g0aUd2TmdoZE5OY1VCVVJDdVVBeEF2UjB6akRGTzAtdVB2NV90QS1RSlQwemV4REZSbEdQelBEX2lod2xlYTFJNndoa3pUaFI3OXVpVnZURzRkZ2tPLUxWWTA5QlBJT0hHelhlTFQ4VUhXYzhubms3ektQYzBVZmFGdTVJNG5nSmZyTF9oempMbDVwQzBlbXByVjEtcDZObTBkTTBwZUM?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 21:39:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "Nvidia chief executive Jensen Huang told U.S. lawmakers on Dec. 1 that the company had complied with American export controls and had not sold restricted chips to customers it believed would divert them to China. His testimony followed a forced resignation and reinstatement within 12 days, amid a controversy involving a little-known Singapore company that supplied computing power to Chinese technology giants.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Cover Story: Huang Is Back at Nvidia, but China’s AI Chip Crunch Deepens",
+            "In Depth: How Alice Huang Built Megaspeed Into a Major Nvidia Customer"
+          ]
+        },
+        {
+          "title": "Caixin Global – Latest China News & Headlines",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmam45anlXRlhmbFcxQmFkWjRxX2NFVmdZOXJRS2phRzQ5SC1Pc2hTbXF4QlNIXzhZRWN5b1NIcHItTm8?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 21:35:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "Chinese courts are weighing banks’ responsibility when scammers use stolen credentials and remote-access tools to move customers’ money",
+            "Hong Kong Police Bust ‘Suicide Script’ Scam Ring That Swindled Millions",
+            "In Depth: Digital Scammers Find Analog Opportunity Exploiting Delivery Rules",
+            "The once-highflying developer is struggling to revive its business after completing a 147 billion yuan debt restructuring, as infighting among its rescue investors deepens",
+            "China Regulators Scrutinize Offshore Debt-Swap Bonds Used by Distressed Developers",
+            "In Depth: Huafa’s Debt Crisis Tests the Limits of Local Government Support",
+            "Brandon Craig says the red metal will anchor the world’s most valuable mining company for the next few decades. To make that happen, he wants Chinese engineering and technology to help control costs and keep projects on track",
+            "In Depth: China’s Green Steel Ambitions Hit a Red Light",
+            "In Depth: Inside the Unlikely Alliance That Cracked Simandou",
+            "Deutsche Bank forecasts slower export growth, putting greater weight on fiscal spending and investment to support the economy",
+            "Goldman Sees Greater Uncertainty for China’s 2027 Economic Outlook",
+            "IMF Cuts China Growth Forecasts for 2026 and 2027",
+            "The 69-year-old former Ministry of Public Security official had led economic-crime investigations and helped oversee a 2015 market-crash probe",
+            "China Opens 800,000 Anticorruption Cases in Nine Months",
+            "China Adopts Cross-Border Anti-Corruption Law, Mandates Corporate Compliance",
+            "The startup is seeking to squeeze more performance from scarce computing resources through architectural innovations and optimization of homegrown chips, CEO says",
+            "Rising fuel costs and range anxiety are driving a comeback of the niche models, which will capture 20% of China’s car market by 2030, company executive says",
+            "Legal experts say the new tax regime risks conflicting with existing trust laws and imposing excessive financial burdens on taxpayers",
+            "The planned sale of GAC Commercial Logistics could raise 2.2 billion yuan in the carmaker’s latest move to shed noncore assets",
+            "Nearly 40% of the GPU-maker’s outstanding stock will become tradable on Monday. Several state-backed shareholders are signaling confidence with no plans to sell",
+            "Market access alone is not enough: Beijing must embrace behind-the-border reforms and help shape the rules governing global services commerce",
+            "The sovereign investment fund is considering panda bonds alongside co-investment with Chinese funds and project-level partnerships",
+            "Zhang Shiping, the 60th centrally managed official prosecuted after a corruption probe this year, will stand trial in Shanghai",
+            "Money flooded into AI robotics firms on the expectation they would soon go public. Now that IPOs have stalled, investors have pulled back",
+            "The Singapore-based company built a business supplying AI computing power to Chinese customers, but an investigation into its controlling shareholder exposed a complex ownership web and a struggle for control",
+            "The company is offering version 14 to some FSD customers under the name Tesla Assisted Driving, with access limited to vehicles equipped with AI4 chips",
+            "China to issue 9 billion yuan in bonds in Hong Kong, IMF to weigh $1.2 billion for Pakistan",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Danantara Indonesia and Stonepeak Sign MoU to Expand Infrastructure Investment in Indonesia",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORk9tTFFPQWRZWlpVTmhwZWFKYzN5Z1RLcWx6NnBSTjNrRG1JZjJZVVdnaDR1TmZjV2xwRXV2SGRhNXpWQ2syNTFoTWlZQXdxZTRfWW9DMFVwV2xhQUJqa3JtcnJNNDM5WVl3c0ppWFVIX0pMRHR6cmp1X1BteUZBaUhHX204SlZvTWtzejh4eEp1X2Nkd2JVVUl1b2cyd0xLR0FLTVU5aTFQeHY1YVhsUVJLQ0djaUJhZXd3Q1l4T2J1eWRHb3VTY1lwdk9uX1pZNFdiUGJhbW1iQ3pCODNz?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 21:28:13 GMT",
+          "source": "Caixin Global",
+          "text": null
+        }
+      ]
     },
     "thepaper": {
       "status": "unavailable",
@@ -35,6 +521,26 @@
       "status": "ok",
       "feedUrl": "https://www.sixthtone.com/rss",
       "items": [
+        {
+          "title": "Gansu Builds Burrows for Wild Cats a Wind Farm Report Overlooked",
+          "link": "https://www.sixthtone.com/news/1019362/Gansu Builds Burrows for Wild Cats a Wind Farm Report Overlooked",
+          "pubDate": "Dec 07, 2026",
+          "source": null,
+          "text": [
+            "Chinese authorities have built 50 artificial burrows, installed 14 water stations, and erected 37 wildlife protection signs following public concerns over the ecological impact of a wind power project in the northwestern Gansu province — particularly its impact on the area’s Pallas’s cats, a protected species in China.",
+            "In a Dec. 2 statement, the Ganzhou District government in Gansu’s Zhangye City also pledged to expand and continue monitoring of the wild cats, as well as other desert wildlife, in the area over the long term.",
+            "The statement comes in response to a controversy over whether the felines were present in the area surrounding a 447-million-yuan ($67 million), 100-megawatt wind power project, composed of 16 turbines capable of meeting the annual electricity needs of 100,000 Zhangye residents. A March 2025 environmental impact assessment — a legal requirement in the country for construction projects with potential environmental repercussions — concluded that the area was home to “no large wild animals or wildlife under special state protection.”",
+            "According to the report, the assessment relied on satellite imagery and existing records, with no dedicated field observations.&nbsp;",
+            "Construction of the wind power project began in July. The Chinese Felid Conservation Alliance (CFCA), a nonprofit dedicated to protecting China’s wild cats, discovered construction activity in late August. In September it suggested local authorities reassess the project’s environmental impact and suspend construction, but the developer refused to halt work.&nbsp;",
+            "In October, the CFCA challenged the assessment in an online article, saying its infrared cameras had recorded thousands of sightings of the cats in the area since 2021, some less than 200 meters from wind turbines under construction.",
+            "The CFCA and previous media reports also documented other protected species in the area, including red foxes, goitered gazelles, and saker falcons.",
+            "Data collected by nongovernmental organizations like the CFCA is generally not considered in China’s environmental impact assessments, domestic media explained. In an October commentary, state-run media outlet Guangming Daily said the controversy exposed gaps in wildlife data and urged authorities to improve data sharing with nongovernmental organizations.",
+            "On Nov. 3, Beijing-based environmental nonprofit Friends of Nature filed a public interest lawsuit over ecological damage caused by the project. A Gansu court formally accepted the case on Nov. 13.",
+            "Following on-site investigations by several domestic media outlets and widespread public scrutiny, the Ganzhou District government conducted a monthlong wildlife survey. It released the findings in its Dec. 2 statement, confirming the presence of Pallas’s cats in the area.",
+            "The district government also said the project site borders three protected areas and connects to vast stretches of desert habitat extending to the neighboring Inner Mongolia Autonomous Region in northern China, providing sufficient space for Pallas’s cats and other wildlife to roam.",
+            "[continua sulla fonte originale]"
+          ]
+        },
         {
           "title": "China Tightens Short Drama Rules, Removing Thousands of Videos",
           "link": "https://www.sixthtone.com/news/1019355/China Tightens Short Drama Rules, Removing Thousands of Videos",
@@ -108,72 +614,236 @@
             "Arrive in China with an empty suitcase, fill it with purchases, and film yourself unpacking it back home. That’s the idea behind the “China haul,” a trend that gained popularity on overseas social media this fall. Asked about it in October, foreign ministry spokesperson Mao Ning said she was glad more foreigners considered China worth visiting and Chinese brands worth buying.",
             "[continua sulla fonte originale]"
           ]
-        },
-        {
-          "title": "China’s ‘984.5’ Upstarts Give Elite Schools a Run for Their Students",
-          "link": "https://www.sixthtone.com/news/1019352/China’s ‘984.5’ Upstarts Give Elite Schools a Run for Their Students",
-          "pubDate": "Dec 02, 2026",
-          "source": null,
-          "text": [
-            "Meng Pengfei could have spent the next four years at one of China’s oldest universities, ranked among the world’s top 40. Instead, he enrolled at one that had awarded its first undergraduate degrees this summer.",
-            "“My college entrance exam score was high enough to get into Shanghai Jiao Tong University, but not high enough to choose any major I wanted,” the Shanghai student tells Sixth Tone. And after three years of high school, Meng says he still “didn’t really understand any of the majors or know how to choose.”",
-            "At Westlake University, founded in 2018 in the eastern city of Hangzhou, students don’t choose their majors until their second year. Meng could spend his first year exploring different disciplines, visiting laboratories, and speaking to researchers about their work.",
-            "For decades, a degree from one of China’s 39 elite universities has been seen as a route to a successful career and a more secure future. Known as the “985s” after a government initiative announced in May 1998, these universities require exceptional scores on the gaokao, the grueling national college entrance exam for which students spend years preparing.",
-            "But in recent years, eight newer universities, five of them established since 2024, have been attracting students who might otherwise have attended a 985. They offer greater academic flexibility, early access to research, and more direct pathways to doctoral study.",
-            "With their focus on strategic fields such as AI, semiconductors, and biomedicine, these universities have gained the backing of the central government, which in October called for more institutions of this kind. With admission scores rivaling those of the 985s despite lacking the designation, they have been dubbed the “984.5s” on social media.",
-            "“There’s far less competition for resources here than at other universities,” Meng says of Westlake. “You don’t have to spend all your time worrying about your grades. You can pursue your own interests and even join a research lab.”",
-            "Still, with China expected to produce a record 13 million college graduates next year, Meng, like others considering these newer universities, spent days weighing the academic opportunities on offer against the security of an established university name.",
-            "On his first visit to Westlake’s 100-hectare campus on the outskirts of Hangzhou, Meng found the road leading to the university almost empty. Accustomed to the crowded streets around Jiao Tong’s campus in Shanghai, he was surprised to find plenty of vacant seats even in the library.",
-            "That was last winter, when Meng attended a camp at Westlake. He had first come across the university in a video in middle school, when it had just 60 undergraduates. “When my teacher asked if anyone wanted to attend the camp, I signed up almost immediately,” he recalls.",
-            "Yet Jiao Tong, with nearly 30 times as many undergraduates as Westlake, has remained Meng’s first choice, and his high school teachers encouraged him to prepare for its admissions interview.&nbsp;",
-            "[continua sulla fonte originale]"
-          ]
-        },
-        {
-          "title": "Speaking Like a Sailor: How Three Everyday Words Traveled From Canton Docks to Dictionaries",
-          "link": "https://www.sixthtone.com/news/1019340/Speaking Like a Sailor: How Three Everyday Words Traveled From Canton Docks to Dictionaries",
-          "pubDate": "Dec 02, 2026",
-          "source": null,
-          "text": [
-            "Some English words carry China’s fingerprints. I’m not talking about the obvious ones like feng shui, kung fu, and dim sum — words that announce their origins as loudly as a traveler announces a destination, with a certain pride in their provenance. The words I mean are quieter and more subtle, ones that slipped into English so completely that even devoted users have forgotten their origins.&nbsp;",
-            "I’m talking about words like “chop-chop,” “chin-chin,” and “chow-chow.”",
-            "Say “chop-chop” to an executive rushing through Midtown Manhattan or a commuter navigating the crowds at London’s King’s Cross, and they will quicken their pace without a second thought. Raise a glass with “chin-chin” at a Mayfair dinner party, and no one will question why you are using what sounds like “cin cin,” the Italian toast. Mention “chow-chow” in the American South, and you are far more likely to get a jar of spiced relish than a fluffy dog with a blue-black tongue.",
-            "These three words, each ordinary enough to pass unnoticed in conversation, share a common ancestry in the port cities of early modern China. Their journey into English makes for a small artifact of communication forged between crossed wires and clashing cultures.",
-            "Tracing their etymologies is to watch a process linguists call semantic drift: The slow erosion of meaning that occurs when words cross borders.&nbsp;",
-            "“Chin-chin,” for example, has a long, storied history of integration. Some trace the phrase’s first attestation to a 1625 passage in English cleric Samuel Purchas’ “Purchas His Pilgrimes,” a tome summarizing Western European voyages around the world, including China, though its use is ambiguous. By 1704, however, evidence shows it being used as an oversimplified variation on Chinese courtesy — delivered with folded hands and a low bow. And by 1795, British representatives were recorded as repeating “Chin Chin, Chin Chin,” described as “the Chinese term of salutation,” in the corridors of imperial diplomacy.",
-            "It certainly evokes the Chinese word qing, a polite, everyday term meaning “please” or “I cordially invite you” that foreign travelers likely heard at Canton’s dockside. Repeating a single syllable helped to make unfamiliar, tonal words easier for the English tongue to pronounce. When you cannot quite hear a word, repeat it. When you cannot quite say it, repeat it too.",
-            "The fluid, improvised vocabulary of the docks preserved overlapping layers of meaning, so that “chin-chin” could mean “to worship,” “to entreat,” or simply “to say hello,” with each nuance bleeding into the next depending on who was paying for the cargo. Finally, in 1888, the British satirical magazine Fun ran a piece of light verse that featured a drinking scene and a toast of “chin-chin.” The term had completed its migration from the humid Pearl River Delta to Victorian drawing rooms.",
-            "[continua sulla fonte originale]"
-          ]
-        },
-        {
-          "title": "China Issues AI Literacy Requirements for K-12 Students",
-          "link": "https://www.sixthtone.com/news/1019341/China Issues AI Literacy Requirements for K-12 Students",
-          "pubDate": "Dec 02, 2026",
-          "source": null,
-          "text": [
-            "China has issued an AI literacy framework for K-12 students, establishing age-based requirements on student’s AI knowledge, as well as on their ability to critically think about, and evaluate the accuracy of, AI-generated responses.",
-            "The framework, announced by the Ministry of Education on Monday, evaluates students’ use of AI across four categories: values, knowledge, skills, and thinking. These are further broken down into 12 assessment areas, including basic AI principles, AI and social development, the ability to collaborate and interact with AI systems, and innovation.",
-            "The move comes as China steps up efforts to integrate AI into education. This April, the country rolled out guidelines to offer courses and training on AI in all levels of schooling, including universities and vocational schools. The guidelines state the country will extend AI education to the broader public by 2030.&nbsp;",
-            "Learning requirements will vary by primary, middle, and high school. Primary school students are required to acquire a basic understanding of how AI works through hands-on activities, that the technology relies on data to operate, and that it can make mistakes. They should also be able to ask the models clear questions and recognize “obvious” errors in AI-generated answers.&nbsp;At the junior high level, students are expected to apply AI to more complex tasks, learn AI’s potential environmental and social impacts, and build simple AI agents. They must also grasp AI-related issues such as data privacy and intellectual property violations.&nbsp;Senior high students, meanwhile, are encouraged to use AI in “comprehensive and innovative” ways and examine the technology’s wider social implications, including algorithmic bias, information bubbles, and deepfakes.&nbsp;The framework also calls for incorporating AI literacy into assessments of education quality and students’ overall development, but warns against it becoming another subject to be examined through rote learning.",
-            "Instead, it encourages schools to use project-based and problem-based instruction, assessing students on how they formulate questions, identify mistakes in AI-generated results, and reflect on their work.",
-            "The framework asks schools to make greater use of national and provincial online educational resources — such as the Smart Education of China website, which provides digital learning and teaching resources, though not limited to AI — as well as resources from science museums and universities, among other institutions, to support AI learning.",
-            "Schools and education authorities are also encouraged to provide specialized AI training for teachers at different levels and hire AI education specialists.",
-            "In recent years, regional AI literacy pilot programs have spread across the country as local governments move to implement the central government’s push for AI education.",
-            "[continua sulla fonte originale]"
-          ]
         }
       ]
     },
     "globaltimes": {
-      "status": "unavailable",
-      "feedUrl": null,
-      "items": []
+      "status": "ok",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Ahuanqiu.com%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "items": [
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UMXRTU2lTWFNsc2xHQmZDV2dlVW5iRHpheXZfQUFieExsSVU0eV9HWVN2blViME5INWd2RnUyaG41TFQ1ZDMtbm5KclVsUHowbHRCRzBrUG8?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 15:01:05 GMT",
+          "source": "Huanqiu.com",
+          "text": null
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0TVNXc2xaY2owbkk2ZUlJNnB6ckw1QlZtcndubFhPWWFuY0d1X1ZLUnVnZ21XWTEtc1F6Yk1KRGNMU2VGYlVjc1N2RFU2ZXBHakNRdlRjYVI?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 13:50:31 GMT",
+          "source": "Huanqiu.com",
+          "text": null
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zR2JiczBwM1FGanRXU2FEUFY2QUlyWmNJUEk3cS1uMXFob19RMXFad2hUYl9ycEJzcXljT3ViamVOWWhma25kYWVPU01SZlM1YnJOQkdKd28?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 13:04:26 GMT",
+          "source": "Huanqiu.com",
+          "text": null
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ENXpGMlh4MFd5WGxRZlB2TEZiWnVpNW1QOEZmQ2c5aWdSUE9XUkNoa2Y4dlRNVmd3X2UwQ0V4WTlnTUd3TFJSX21JRHdVcWdnT19tN0NTRnE?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 13:04:26 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "因降雪天气影响，道路结冰，为切实保障广大游客人身安全，景区决定于12月8日起临时闭园，恢复开放时间另行通知。已在网上预约购票的游客，可通过原购票渠道申请退款或调整游览日期。",
+            "景区临时闭园期间，山下度假区正常开放，各式温泉泡汤业态均可体验，多家汤泉民宿酒店竭诚待客，欢迎游客前来惬意泡汤、休闲度假。感谢您对太白山的关注与支持。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81bzRlVWItVzVvZmNWaEhDYTQwNlhrNGxjMWtEZjlLalpUQXBsQkUtUWJkQ1JHVU1DYVN3WlBmTFBVN1dYRTRjMXRicjVURGlUa3JXWHA0cTc?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 11:07:47 GMT",
+          "source": "Huanqiu.com",
+          "text": null
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03aFZENUNscENEWTZBXzZzdUdUWVlydjV6TWw2TU9hN2l2RmkyYUhLaGwxYWRDR1JhZ1AyRW9WQnp4Y2ZDZFBtb2g5ZWx2Ni1MLVBxY0J5d3M?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 11:07:43 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "环境社会治理（ESG）是一种关注环境、社会和治理等非财务因素的发展理念和实践框架，是国际通行的可持续发展工具，广泛应用于企业经营、投融资决策、全球供应链管理等领域。",
+            "据悉，该标委会将统筹推进ESG领域国家标准制修订，围绕基础通用、管理、披露实施、评价鉴证、投融资应用等重点方向，加快急需标准研制，搭建一套统一协调、务实管用的ESG标准体系，进一步降低经营主体信息采集与合规负担、提升企业风险管理和可持续经营能力，提高ESG信息可比性和可信度，帮助投资者识别投资价值和潜在风险，引导资金支持绿色低碳发展。同时，推动我国ESG标准与国际规则衔接，降低企业跨境合规成本，提升企业全球产业链参与能力，助力产业转型升级和经济社会可持续发展。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9odUhoWnNBQmlxSVNPYVRrM2RVZksySEdtVVVFNlFIcFFEcDE4dTIyZ1hZdXhoNFFnVUZUNU5OVnpnS0FWbjl3V01MUWdIQTduZzB1Q25vUms?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 11:07:43 GMT",
+          "source": "Huanqiu.com",
+          "text": null
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzZDNOWGhYRmJueUVycEJPLUc4RnNGVmVZWk1HbjBHMmZxaFZlYjZPaWlWZjVKQ053X3QtUzU4VWNjWkVaUlhWWmRVU0JzZ2dMdVpRcXdDTXY?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 10:57:41 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "新华社耶路撒冷/加沙12月7日电　以色列国防军和以色列国家安全总局（辛贝特）7日发表联合声明，确认以方6日在加沙城发动空袭，除打死哈马斯军事部门负责人纳菲兹·萨比赫外，还打死该部门另外两名主管。",
+            "声明说，另外两名被打死的人员分别是哈马斯军事部门负责财务工作的穆斯塔法·阿马尔和负责监察工作的马利克·舒贝尔，舒贝尔同时担任萨比赫的顾问。声明说，3人近期参与策划袭击，并试图恢复加沙地带武装组织的行动能力，“违反了停火协议”。",
+            "巴勒斯坦伊斯兰抵抗运动（哈马斯）6日晚发表声明，确认萨比赫、阿马尔、舒贝尔和另外1名高级成员当天在以色列空袭中丧生。声明称，4人在针对加沙城一处住宅公寓的“暗杀行动”中死亡。",
+            "哈马斯在声明中表示，以色列政府应对其持续罪行“负全部责任”，并称以色列数十年来推行的暗杀政策未能削弱巴勒斯坦人民的意志。"
+          ]
+        }
+      ]
     }
   },
   "international": {
-    "status": "unavailable",
-    "feedUrl": null,
-    "items": []
+    "status": "ok",
+    "feedUrl": "https://news.google.com/rss/search?q=China%20-site%3Anews.cn%20-site%3Aenglish.news.cn%20-site%3Apeople.com.cn%20-site%3Apeople.cn%20-site%3Anews.cctv.com%20-site%3Achinadaily.com.cn%20-site%3Acaixin.com%20-site%3Acaixinglobal.com%20-site%3Athepaper.cn%20-site%3Asixthtone.com%20-site%3Ahuanqiu.com%20-site%3Aglobaltimes.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+    "items": [
+      {
+        "title": "The Paranoid Style in Chinese Politics",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGVOSm1YWFlPSjZpcXBCeW5xaWkyNE9TbDlBel9Jc2RldVFxS3dHNV9SWWdhQnRKaDRfdHVzLUliWHZEdnhNZ2U2d3F4NzJXeFptZzJRV19EaFI5dE5XRzl1cmQ1Tmt6N3psYXU3eUt2eDZoQ3BPOXBETUttOUZ3bTln?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 15:19:57 GMT",
+        "source": "Foreign Affairs",
+        "text": [
+          "JOSEPH TORIGIAN is a Senior Fellow at the Council on Foreign Relations and an Associate Professor in the School of International Service at American University and the author of The Party’s Interests Come First: The Life of Xi Zhongxun, Father of Xi Jinping.",
+          "On November 24, the Chinese government announced that it was purging Chen Jining, the party secretary of Shanghai, from power. The move was both banal and shocking. Purges are nothing new under Chinese leader Xi Jinping, and Chen is the fourth member of the current Politburo to face severe punishment. But on paper, Chen looked like exactly the kind of person Xi would appreciate. Chen was a self-made man from a humble family, a well-educated cadre who took risks to reform the tenure system at one of the country’s preeminent institutions of higher education, and a competent bureaucrat who drove down air pollution as minister of environmental protection. He even thrived during his time as mayor of Beijing, a politically dangerous post in which he successfully managed the sensitive hosting of the Winter Olympics, in 2022.",
+          "Nobody saw Chen’s downfall coming. But in the aftermath, China watchers immediately provided a variety of explanations. Rumored to be a candidate for a higher position, perhaps he mismanaged the succession politics surrounding next year’s Party Congress, when Xi is expected to start yet another term. Some wondered whether it was factional ties that doomed him, or the perennial tensions between the central authorities and Shanghai. Or maybe it was that Chen, a consummate technocrat who received his Ph.D. from a British university, failed to adapt to the political demands of the Chinese Communist Party, or that there was something wrong with his performance as Shanghai’s boss. Then, there was the official pronouncement, which said he was corrupt. Conceivably, he, a family member, or an associate had made illicit gains.",
+          "These theories echo the explanations analysts have offered for purges since the births of Kremlinology and Pekingology, and all seem to have some purchase. But none is obviously the right answer. It is difficult, for example, to see how Chen or any alleged faction presented a real threat to Xi. Chen joined the party at a very young age and was involved in politics even as a university student; it is hard to imagine that he was not socialized into the rules of the game. And corruption in China is widespread. If graft is the answer, then why was he, in particular, targeted—and why at this moment?",
+          "Xi has a remarkably consistent explanation for the rolling purges. He worries about Western infiltration and sees any corruption, or even any mistake, as evidence of poor ideological commitment. The temptation to put oneself ahead of the party’s interests can never be fully overcome, so the party must continuously cleanse its ranks.",
+          "[continua sulla fonte originale]"
+        ]
+      },
+      {
+        "title": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnd6cUFoQXlvYUpfcWhYZkRmLXVVLTdQd1dqZVNSSHBzd0hUT0xBLS1pMFVDZ2pmYjM5UTZpMFV2NWtSZnVUQ3ZHWEp6czR5T1liMTZjWWEtN09lVTFQc3BvamR6UTZtSWF4N3NkWWpVcUgxeVJ0WEJ1QlBiU1BJaERvbGhwdHh5dGNpZE8yRERBTU5QaFhObVg0dEl6MEN3Sl9HbjFvQ0k0Q0ZVRUpsbDNXVjY?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 14:23:56 GMT",
+        "source": "NBC News",
+        "text": [
+          "HONG KONG — Outrage over the killing of a Chinese immigrant in New York City has spread to his home country, where authorities condemned “discriminatory acts of violence” and village officials are struggling with how to break the news to his mother.",
+          "Liang Jie Cai, a 42-year-old chef at a Cantonese restaurant, died from his injuries Friday, more than a week after he was brutally beaten Nov. 25 while on a D train in Brooklyn. Three minors, ages 12 to 17, have been arrested on charges including assault and attempted murder in the case, which drew thousands of protesters to New York streets over the weekend.",
+          "An official in Liang’s home village of Jinzhi, in the southern Chinese province of Guangdong, told NBC News that he was “cheerful and outgoing.”",
+          "“When we held the village committee election last year to elect the village head, he actually came back,” the official, who is not related to Liang but like many people in the village shares the same surname, said by phone Monday.",
+          "The official said Liang was believed to be the sole source of income for his family, including his 75-year-old mother and 11-year-old son.",
+          "While Liang’s mother is in good health, village residents are waiting to tell her about her son’s death, the official said.",
+          "“She doesn’t have a smartphone at home,” otherwise she probably would have seen the news, he said.",
+          "Liang came to the U.S. in 2022, his cousin Jiming Wu, who also goes by Jimmy Wu, told reporters last week. Though he did not speak English, Liang was studying to become a U.S. citizen, Wu said.",
+          "The killing, which was caught on video, has prompted outcry in New York, where thousands marched Saturday demanding justice for Liang, who also went by Jacky.",
+          "The suspects’ names have not been released. The two boys have been charged with attempted murder and assault, while the girl is charged with assault after the attempted murder charge was dropped.",
+          "Brooklyn District Attorney Eric Gonzalez said Friday that he planned to seek a second-degree murder charge against the 17-year-old once medical examiners complete their report. No hate crime charges have been filed in the case.",
+          "A Chinese Foreign Ministry spokesperson said Monday that the government hoped that “those responsible will be severely punished.”",
+          "“We hope the U.S. side will take seriously the issues reflected in this case and adopt concrete and effective measures to prevent discriminatory acts of violence and provide a safe and welcoming environment for Chinese citizens living in the United States,” spokesperson Mao Ning said at a regular briefing in Beijing.",
+          "[continua sulla fonte originale]"
+        ]
+      },
+      {
+        "title": "China set to become third-largest country holder of official gold reserves",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaHppYXBjc2llVkt4aURRbkI3RXBHdkFEYkVGR25wdmhfeFB6cEtvN29RMnVMeEtsR3VNX1lFdkZtZERadVZnM3dVWHhpejdxN2tXT0M3bmhaQ2x3VjRhQmFzd3NwMm9sNVpHRUlUQ2NLd01NcWdyR2l4VEc4MEo1LTFrYzdXVHhyQ0FPdE1hS2dtY0pYVmd1dUp0RnZDUEY5VTdhdHFDS3hScHYxZkEwZ1Rzc1U0WlV3?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 13:03:17 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZVMxUlRpNlMwOU1HdC1FY3ZrQjBjMm1WMndhVWZqd21jYTl6TTI1YlZLSkVaQW54ZmE1UEhiTGhtZDhnN3dPR0FXazNkaTloQVdMYndLekhMUkhyRUZZQnI1VjhvMFBqSVFtV2hDUkNrUG91endrR3RkSlhkSmVpRFIteEtWenI1cUZGZkw2UktCM3dsSEJCYzcwWTh4c0t0cmtwR3pkWW0zUFZUblZFV2pRVnltUnRBd1ZrUHFlczUxNmc1T2dORktfMDM?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 12:41:00 GMT",
+        "source": "WSJ",
+        "text": null
+      },
+      {
+        "title": "U.S., Philippines condemn China firing water cannon at Manila coast guard ship",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTVBfVlZZTnFtT2NnNWQtdFdJeDZqWXg4YkNIZDYzVi0zMlg0Z212T1dWMUI3VEdKeGJoemtfOGNRSTZLWF9XX0ZhLWVYMkw2TU81UU00NUdVYVhKTVBUYjZkREFQTjd2U05YMnlSUlJOWnowWE4zRmtOakZzNjlFSlNCbGw0V3kyN3N6TGtMZW04RWt2WTFXM0hzUV9aYnVyaXVNZ3YyVnVvdDYzSmdlaGNWcjhxLUFU?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 12:30:34 GMT",
+        "source": "NBC News",
+        "text": [
+          "The Philippines and its treaty ally the United States protested and condemned the Chinese coast guard’s use of a water cannon and other dangerous maneuvers against a Philippine coast guard ship over the weekend off a northwestern province.",
+          "Chinese coast guard spokesperson Jiang Lue said the Tan Suo Er Hao was conducting a marine survey in what he called Chinese waters and a Philippine coast guard ship approached and threatened its operation. He said a Chinese coast guard ship “took necessary measures” against the Philippine vessel, “including verbal warnings, route control and water cannon discharge.”",
+          "The incident happened in a relatively new area closer to the Philippine archipelago than where past confrontations between the Philippines and China occurred over shoals and reefs of the South China Sea. China claims virtually the entire waterway based on historical rights but other coastal states, including the Philippines, Vietnam and Malaysia, have pressed their own territorial rights.",
+          "FOR SUBSCRIBERSAmericans’ confidence in the military drops amid Iran war, survey findsFOR SUBSCRIBERSHere’s the person who solicited $25M from Nvidia for the White House ballroomFOR SUBSCRIBERSInside Poland’s push to bolster NATO’s eastern flank against RussiaFOR SUBSCRIBERSGoogle employees sound off on AI in schools FOR SUBSCRIBERSTrump and Schumer speak by phone after the Democrat is elected top Senate leaderFOR SUBSCRIBERSGoogle employees speak out against pushing AI into classroomsFOR SUBSCRIBERSWho gets Warren Buffett’s $160 billion fortune?FOR SUBSCRIBERSRubio vows ‘accountability’ if China received Nvidia chipsFOR SUBSCRIBERSAmazon removes AI toys and tightens rules after NBC News finds disturbing responsesFOR SUBSCRIBERSWhy congressional scrutiny of Jensen Huang will only intensifyFOR SUBSCRIBERSA guide to major U.S. sanctions imposed during Trump’s second termFOR SUBSCRIBERSWhy Democratic senators chose to stick with Schumer, despite pressure to move onFOR SUBSCRIBERSInside the fight between MLB players and owners as a lockout loomsFOR SUBSCRIBERSThe Data Dive: Where local race results defied national midterm trendsFOR SUBSCRIBERSAnthropic discovers theoretical risk to next generation of digital securitySlide 1 of 1The Department of Foreign Affairs in Manila said Sunday night that it filed a diplomatic protest against China after the Philippine coast guard reported the weekend incident involving one of its largest patrol vessels, the BRP Teresa Magbanua, off Ilocos Norte province.",
+          "The BRP Teresa Magbanua was in the area to stop and document what the Philippine coast guard said was “illegal scientific research” being undertaken in the past several days by a Chinese research vessel it identified as the Tan Suo Er Hao more than 100 nautical miles off Burgos town in Ilocos Norte province.",
+          "“The vessel was conducting unauthorized marine scientific research in the Philippines’ exclusive economic zone in violation of Philippine sovereign rights and jurisdiction under the 1982 United Nations Convention on the Law of the Sea,” the Philippine foreign affairs department said in a statement. It called on China to cease and desist.",
+          "[continua sulla fonte originale]"
+        ]
+      },
+      {
+        "title": "How US-China rivalry makes AI more dangerous",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUhPS2ZCcEV1ZzJXTlhKc2doYXNGV2RoQXg2b3lhZm9PNkd3ZENMUTdCM2R4UXJsUHlBZWdsLTM5YWFzRDRXNDVleFNiclFpRWtudG9fUGJpak1xQndRaWNDWDBfVVhDMEp5b0dBQnl2VEhRVUJfdDlVWVV1QTZOWC12Q0M?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 12:29:58 GMT",
+        "source": "Financial Times",
+        "text": null
+      },
+      {
+        "title": "Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXdlTjdYWURqQVdxaUFNbVVIVUxYSmNLdzdwbTdmYm8tTXliWEg1cjRPMUNYVEVKTDFHVVoteUkzeFlsdFlFZmQ5TEdEMzIxN00yWC1zdzAwd2l2TnluajdPaEo4YnJwdGV5eHBMNW82aWkwU1lvY0VfbVJCSGk0Q0NhcUItY3JBdEhzZmpId3NDbTR5Nm9yRUJuYV9wQlRrNXNYSTZnUVJCcFhtT1E?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 12:00:00 GMT",
+        "source": "Bloomberg",
+        "text": null
+      },
+      {
+        "title": "A fatal New York subway beating sparks a protest from China",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcWozenNmMEE5dlh5Rmh5cXVic3JqSlg4anpudFpaZWdPLXZ0eWZQTFM4My1aZXJDcXpTZlJPbnJpZVhvRnRwaFF6eXRWMm1oUkFwZTBYVnBtOXR4VEYxMGtLbXpxWTFWbkkzbkpiVk10YjBpM2lkcDJoT0dRYzQ0enBjR3Y0akNhQjNtLUxCMmljWFo3Y2Nqa2ZkVERPY2JqX09JVUNoTdIBrAFBVV95cUxNdmNxV2g0Z1Q0OWVqSHlWRlVxcnBVOGRaY0tOUVJILUZQZU1GVHNjaFl2cnBJTm0teG1lS3hOSUV0T3hxdFFncVZQNWxza09leTN1NGw1bnlqZkJIVjVRRTZkZWFuZnJpeHMyOWkwMERGLW16blNRS0ZOb1NocUh2cXFHeF9VaEtVa3dFUWMwRGhGenh4QWdoTXZWSTVJYU1BVGpLOF9jUVk2S2lS?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:32:16 GMT",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "text": [
+          "China's government demands that U.S. authorities severely punish the attackers of a Chinese chef who died after being beaten on a New York subway train",
+          "BEIJING -- China’s government demanded Monday that U.S. authorities “severely” punish the attackers of a Chinese chef who died after being beaten on a New York subway train, a case that has also drawn widespread condemnation in the city.",
+          "Liang Jie Cai, 42, was on a train in Brooklyn around 11:20 p.m. on Nov. 25 when he was approached and attacked by three people, police said. After suffering severe head trauma, he died Friday.",
+          "Chinese Foreign Ministry spokesperson Mao Ning said China’s consulate in New York filed a protest with U.S. authorities and would provide assistance to Liang's family.",
+          "“We hope the case will be handled fairly in accordance with the law and that those responsible will be severely punished,” she said at a regular news briefing in Beijing.",
+          "Mao also called on U.S. authorities to take measures to prevent further acts of discriminatory violence and protect Chinese citizens living in the United States.",
+          "Community leaders, politicians and other people marched Saturday across the Brooklyn Bridge to call for justice for Liang.",
+          "Liang came to the U.S. in 2022, one of his cousins told reporters last week. He got a job at a Cantonese restaurant in Brooklyn, where he worked 11-hour days.",
+          "24/7 coverage of breaking news and live events"
+        ]
+      },
+      {
+        "title": "China touts new era of military capability at air show as US officers look on",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:29:43 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Anthropic CEO says US should only pause AI development if China does too",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:29:12 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "China signals loose fiscal policy for 2027",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajV0VDdrRDlLeDFVWGFieXpHM0FHeGxSVDh0ZGNiU3ViX2w4S3JKeEtDM3BzbDZvZTExYmtpYjBoTWt3dFJqbWQ5bmN4OWkwVklwUmw0dHQ1b3FMalZ0QjVXYmpHV3VYek90MTM1Q0JUVGk1Qi1GME8xcVIxMmV5RldTVzQ?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:12:21 GMT",
+        "source": "Financial Times",
+        "text": null
+      },
+      {
+        "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PeGZSdE5naHgzd1RheFJUZmM5dGFpQkM5REYxaXQ2eXFvWUVtN20xRHg0MTU1TzJaRDRySC1jM0JkcERGaFZ1ZFpUZEVXQ3Bob2NuZ21XUGE5N0Q2V1E1SnNySVpyMjhCUUwwYVdIVVZuc1hNMEHSAXtBVV95cUxPM2V3RXdpdi0xZF9aQlVya1p6S2RtcXZQLXJWRExEYU5UZEZjcmV2QnNxS2xBTkQ2VnVNejlNaXR5Y0M2TW5nWS0tOTdMU0gxdVZ1N0Y1NXZkcmFJcl82bHF5NlVvWnBfbXBTbkRmZW5WeXI0TG5fbFllRDA?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:08:31 GMT",
+        "source": "CNBC",
+        "text": [
+          "China has used an in-orbit weapon to intercept a missile fired from Earth in a first-of-its-kind test, a top U.S. military official said Saturday.",
+          "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+          "\"The veil has been taken off\" of China's space weapons, Adm. Samuel Paparo, who leads U.S. military activities in the Indo-Pacific, said Saturday, calling it \"the first ever.\"",
+          "Paparo said China tested a space-based weapon for air and missile defense and tried to conceal the test by launching a surface-to-air missile.",
+          "\"While I wasn't necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us, a challenge we must answer,\" he told an audience at the Reagan National Defense Forum.",
+          "Reuters first reported the test, which occurred in October.",
+          "The U.S. has said it is testing space weapons and defense. However, little detail is known about their type and scope.",
+          "In September, the U.S. confirmed for the first time it has weapons deployed in space, a statement experts told CNBC was significant, especially as space is becoming increasingly important for nations' defense and security.",
+          "U.S. Air Force Secretary Troy Meink said at the time that \"on-orbit space control weapons\" were capable of protecting U.S. forces from hostile action, without specifying the kind of weapons. Weapons capabilities could range from jamming to any kind of physical damage, experts hypothesized at the time.",
+          "Meink, speaking alongside Paparo at the Saturday panel, said China is rapidly advancing its space weapons, space-based sensors and long-range strike capabilities. He said the U.S. still has an edge and that systems it has deployed or is now fielding could preserve that lead for roughly another decade."
+        ]
+      },
+      {
+        "title": "A fatal New York subway beating sparks a protest from China",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:07:00 GMT",
+        "source": "AP News",
+        "text": null
+      },
+      {
+        "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+        "pubDate": "Mon, 07 Dec 2026 11:03:51 GMT",
+        "source": "Reuters",
+        "text": null
+      }
+    ]
   }
 }
