@@ -1,10 +1,40 @@
 {
-  "generatedAt": "2026-12-09T18:45:17.790Z",
+  "generatedAt": "2026-12-10T20:41:55.978Z",
   "sources": {
     "xinhua": {
       "status": "ok",
       "feedUrl": "https://news.google.com/rss/search?q=site%3Anews.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
+        {
+          "title": "Xinhua News | World's largest-diameter high-speed rail shield machine completes Yangtze River tunnel excavation",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5c2tZa0h5X0lnc0ZSa1ZmLUdxNUhfNy1tdDhEYzdiUFZ1VkxrTkJqVWtEa3F0aDJpZUNlcUVJYmhvWjRtTXlEWkZXaWVKTnpvdC1pRVFxeUdDak1BdHJaQzNYcWt2X2VZME90Y0ZzYU5ncERXcHpIQlBhZU0?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 06:54:31 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "Xinhua News | U.S. Fed hikes interest rate to tame persistent inflation",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QYU5VYmIyczJORzlIclhLc21aWTI1bi03aHBJaW92WHM2ZXpPUDJWS2hKZFZENFpyejJjZndDcDBlNnJEOFFzTFY0MUVTWk1IN1BGSE1EX1FlRHM1bVZycTVQdGl3dUh6aWozODN2MGg4d2N2ZHd4RldnV3k?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 02:40:16 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "Xinhua world news summary at 0030 GMT, Dec. 10",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1td1p3aGhVZTNCcHhnZlAyM1hrZnRTeHBVQWE1RFFWRlFRV3RaLUx2cnF0dUMwV1hYUEQ1WXVPZ19ialVxWTF1RTFqWGFsRGE0SDBZeDMybnJsdFhUOTYwUU1DUng5c1lGenhQcmhnUlUwaVVKV2pma3VxWXg?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 00:34:00 GMT",
+          "source": "Xinhua",
+          "text": [
+            "BOGOTA -- One woman was killed and one man was critically injured in a terrorist attack targeting Colombian President Abelardo de la Espriella on Wednesday, the president said on social media.",
+            "The attack occurred in Pasto, the capital of the southwestern department of Narino. Preliminary investigations suggested that the attack may have targeted the president and the aircraft assigned to transport him, de la Espriella said on X. (Colombia-President-Attack)",
+            "NEW YORK -- The U.S. Federal Reserve on Wednesday raised its target range for the federal funds rate by another 25 basis points to 4-4.25 percent to tame persistent inflation.",
+            "The rate hike, approved at the Fed's last monetary policy meeting of 2026, had been widely anticipated amid ongoing inflationary pressures in the United States since the previous rate increase in mid-September. (US-Fed-Interest Rate)",
+            "MOSCOW -- The Ukrainian Armed Forces attacked the city of Taganrog in Russia's Rostov region, leaving eight people dead and 78 injured, regional governor Yury Slyusar said Wednesday.",
+            "According to the governor, four apartment buildings, an academic block of the Taganrog Mechanical College, workshops of a commercial equipment plant, and more than 50 vehicles were damaged when Ukrainian forces struck the city in the afternoon. (Russia-Ukraine-Attack)",
+            "TEHRAN -- The navy of Iran's Islamic Revolution Guard Corps (IRGC) said Wednesday that two \"violating\" oil tankers suffered \"massive\" explosions within the preceding hours while engaged in operations to transfer crude oil through the ship-to-ship method in the Strait of Hormuz.",
+            "The vessels, which had turned off their GPS and navigation systems, sought to covertly cross the \"unauthorized\" routes in the strait when they exploded and caught fire east of the waterway, the navy said in a statement on the IRGC's official news outlet Sepah News. (Iran-Hormuz Strait-Explosion)  ■"
+          ]
+        },
         {
           "title": "Xinhua Asia-Pacific news summary at 1600 GMT, Dec. 9",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pcGZwUnJwU3NrVVdvall0Ylh6eFBKUV9VaEdzaWJRTjkwSXpBUHNZM09ONlFZMnkxeGRwTC1Ud2hIenBDRzVYRzZtazdWR1R4NmI2Vk9LTGxTSnZLUjJxOTNQWXpGV2FxUllLSFhyQmxxQVhMOFpveFhSbV8?oc=5",
@@ -68,46 +98,6 @@
           "pubDate": "Tue, 08 Dec 2026 03:19:16 GMT",
           "source": "Xinhua",
           "text": null
-        },
-        {
-          "title": "Xinhua China news advisory -- Dec. 8",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VVEpscHBLWUdkRlROc1NIN2FDSWU2aWcwcEEzd1pYY05SZ1F1UVlJUVJpa3RoVjB2dkdWMDZHYzVpd1BiUVBpVHFuWE5hcGh3SnYtWEpEaWwyX1YySkNKY0dxakJEdW1ScFBRNlFKQVBZcXR0ZXdTRzJRYkE?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 02:29:30 GMT",
-          "source": "Xinhua",
-          "text": [
-            "BEIJING, Dec. 8 (Xinhua) -- The following are news items about China to be covered or pursued by Xinhua on Tuesday.",
-            "-- Xinhua Headlines: Decades of protection efforts bring record cranes to Chinese plateau wetland",
-            "-- China Focus: China's AI pet translators speak to pets, global buyers with purr-fect pitch",
-            "-- Economic Watch: Hainan FTP policies empower open, innovative film industry",
-            "-- Report highlights BRICS cooperation in new era of global development",
-            "-- Economic Watch: China's foreign trade sustains strong growth in first 11 months",
-            "-- China showcases heavy-lift, reusable space technologies at airshow",
-            "http://www.youtube.com/user/ChinaViewTV  ■"
-          ]
-        },
-        {
-          "title": "Zimbabwe repatriates ancestral human remains from Britain",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ2xCX2M1NDdxT09JWUgzVnFzNXdBZzF6ZkZoU2FpRk9TV0psalpUZ3I2eWc1MjhWekQwQnRzV0gtakZfVWxMZEctWHhlTVZhZHY0UG43TXNaNHc2VnVMSmlocWNwY1E2TjlFSWFmVFlGY1RVY21kdmNTejhSa3NKem5jREZsZw?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 17:35:15 GMT",
-          "source": "Xinhua",
-          "text": [
-            "HARARE, Dec. 7 (Xinhua) -- The Zimbabwean government has successfully repatriated 12 ancestral human remains from the United Kingdom, Home Affairs and Cultural Heritage Minister Kazembe Kazembe said on Monday.",
-            "In a statement, the minister said the remains were repatriated on Nov. 1, following engagements between a delegation from the Office of the Zimbabwean President and Cabinet and the United Kingdom on the return of Zimbabwean ancestral remains, archival materials and cultural objects held in British institutions.",
-            "\"This development marks an important milestone in our collective efforts to restore the dignity of our ancestors and reclaim Zimbabwe's cultural heritage,\" Kazembe said.",
-            "He said the identities and ancestral communities of origin of the remains had not yet been established. The government is conducting archival and provenance research, alongside consultations with traditional leaders, to establish their identities, historical backgrounds and communities of origin.",
-            "\"I assure the nation that the remains will be treated with the utmost dignity, respect and cultural sensitivity as we continue with the necessary research and consultations,\" Kazembe said.",
-            "Kazembe stressed that decisions on their final disposition should be guided by credible historical evidence and the relevant traditional institutions and communities. \"In this regard, rehumanization rituals will be conducted after due provenance processes,\" he said.  ■"
-          ]
-        },
-        {
-          "title": "China, Russia, Mongolia to hold meeting of high representatives for security issues",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02aURvZnpvUGZGRXhpY19wcnZXQ3FtekotT0ZFNDAzY1BSYThib0VSSF9TQWdEN3JNQldxbmdwWjlwTjNuYXpXTzRmZTV0YkZ6bU02b0dIYTBrZ192ZVh5XzlUVEtkTUxWSFNTZThJcWh1WXlrTDFKRlVuM0k?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 16:08:45 GMT",
-          "source": "Xinhua",
-          "text": [
-            "BEIJING, Dec. 7 (Xinhua) -- China, Russia and Mongolia will hold a trilateral meeting of high representatives for security issues in Beijing, a Chinese foreign ministry spokesperson announced on Monday.",
-            "According to the spokesperson, Wang Yi, a member of the Political Bureau of the Communist Party of China Central Committee and director of the Office of the Central Commission for Foreign Affairs, will hold the meeting with Secretary of the Russian Federation Security Council Sergei Shoigu and Secretary of the National Security Council of Mongolia Byambajargal Altangerel.  ■"
-          ]
         }
       ]
     },
@@ -116,20 +106,111 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Apeople.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "China's PPI rises 5.3 pct in November",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpampNbXlyNUZBUTVCZ0xadVdSaHlOeWZfS2U1OEltWFFhcG03N21oTllPQk9jQm93U3FZck9wbVUtal91d1RRRkZidFczb0N3MkdnWVE0bmE4TTlHN2F1Yjl4c2s?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 08:12:00 GMT",
+          "title": "China's NEV share of new car sales continues to rise",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wRXNibmxLZFJTWlp2a1QtNFN5ZFpLdHhsdG9SbTlzaXJ2Nnk3UkQxdUhhWktDT195WnVJbXFoVVNhVmJBaGRvZGo4U2taUXZwQlg4eEY5bVBseFc0YTRsQUtuV3o?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 07:08:00 GMT",
           "source": "People's Daily Online",
           "text": [
-            "BEIJING, Dec. 9 (Xinhua) -- China's producer price index (PPI), which measures costs for goods at the factory gate, went up 5.3 percent year on year in November, official data showed on Wednesday.",
-            "The increase moderated slightly by 0.4 percentage points from October, when the fastest year-on-year growth was recorded since the second half of 2022.",
-            "On a monthly basis, the PPI decreased 0.3 percent in November, reversing from a 0.7 percent increase in October, according to the National Bureau of Statistics (NBS).",
-            "The month-on-month dip was mainly driven by weakening international prices of oil and non-ferrous metals. In November, prices in petroleum extraction swung from an increase of 7.7 percent to a decrease of 8.4 percent, while the prices decrease in non-ferrous metals smelting and pressing widened by 2.1 percentage points to 2.2 percent, NBS statistician Dong Lijuan said.",
-            "Prices in refined petroleum products manufacturing and organic chemical raw materials manufacturing rose by 0.6 percent and 0.9 percent, respectively, with the increases narrowing by 6.2 and 5.9 percentage points from October.",
-            "Together, these four industries accounted for more than 60 percent of the total month-on-month PPI decline.",
-            "Meanwhile, orderly capacity adjustments and upgrading of manufacturing drove prices in some sectors upward. Prices in non-metallic mineral products rose by 0.8 percent, marking three consecutive months of growth, and those in industrial control computers and systems manufacturing rose by 3 percent, said Dong.",
-            "The PPI for means of production rose 6.8 percent year on year in November, while that for consumer goods ticked down 0.4 percent. In the first 11 months of 2026, the average PPI rose 2.9 percent, NBS data showed.",
-            "Wednesday's data also showed that China's consumer price index rose 0.6 percent year on year in November.&nbsp;"
+            "BEIJING, Dec. 10 (Xinhua) -- New energy vehicles (NEVs) continued to gain ground in China's auto market in November, accounting for a larger share of new car sales, industry data showed on Thursday.",
+            "NEVs accounted for 66.4 percent of new car sales last month, up from 64.3 percent in October, according to the China Association of Automobile Manufacturers."
+          ]
+        },
+        {
+          "title": "China's Xizang expands disability services to support independent living",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zTlZOTV9CaGQyeWJtTUdFUkN4MkE5dlFZdG1YX0hwRmJvdFJlZDJJV1VQR0phOHR2VVdhOUNIV0ExS0FDcnF5WEpibl9lRU9qbjZtYnZNdFZYM2F3dElTdGE2QQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 05:24:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "LHASA, Dec. 10 (Xinhua) -- Southwest China's Xizang Autonomous Region made 3,588 homes more accessible for people with severe disabilities between 2021 and 2025, with extra funding directed toward households in border and high-altitude areas, local authorities said on Wednesday.",
+            "With an average elevation of over 4,000 meters, Xizang spans some 1.2 million square kilometers and is home to 3.74 million people, nearly 60 percent of whom live in rural areas.",
+            "To improve living conditions for people with severe disabilities in remote communities, Xizang became the first region in China to introduce a home accessibility renovation program with a funding standard of 35,000 yuan (about 5,220 U.S. dollars) per household. Between 2021 and 2025, the program benefited 1,253 families, exceeding its original target by more than 75 percent.",
+            "The renovations focused on access to homes, bathrooms, and kitchens, aiming to help people who are bedridden or have limited mobility manage daily activities at home as independently as possible, said Drolma Tsering, vice chairperson of the regional disabled persons' federation.",
+            "\"Home accessibility renovations were a major investment priority for disability services in Xizang during the 2021-2025 period, and one of the initiatives whose benefits people with disabilities could feel most directly in their daily lives,\" she said.",
+            "In the regional capital of Lhasa, for instance, a dry toilet in the home of a resident named Qungtag with a severe disability was replaced with an accessible bathroom with bathing facilities. Kitchen cabinets and countertops were adapted to the resident's needs. The renovation program was designed to accommodate each household's individual needs.",
+            "This year marks the 20th anniversary of the adoption of the United Nations Convention on the Rights of Persons with Disabilities, which calls for equal access to facilities and services in both urban and rural areas and recognizes the right of people with disabilities to live independently and participate in community life.",
+            "A white paper released by China's State Council Information Office on Dec. 2 identified accessibility as a key element in protecting the rights of persons with disabilities, outlining the country's efforts in legislation, infrastructure, information access and public services.",
+            "In Xizang, efforts to make homes more accessible have been accompanied by an expansion of public services. Between 2021 and 2025, the region built 18 county-level disability service facilities and upgraded 68 others, bringing the total number of such facilities at the regional, prefectural and county levels to 91.",
+            "The region also established 5,176 associations for people with disabilities at the village and community level, laying the groundwork for a four-tier service network extending from the regional level to local communities.",
+            "A mechanism was put in place to adjust living allowances for people with disabilities in financial difficulty and nursing subsidies for those with severe disabilities. Payments under the two schemes totaled 1.037 billion yuan between 2021 and 2025.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Event showcasing Chinese cities opens in Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUOU1KdHl3RmU3emdRRlNZc0I5M3dSOGw2Z3JCc0Y2dWNFMU1VMDZXczRaT3pWanNiUmNmR2ROekJuNkk1Qzl5eE5IS2dSbHJTWVlOYktISjQxUjJSZmxBSUFIQQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 02:18:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "Ronald Sakolsky, known in China as \"Saikaosi,\" speaks during an event showcasing Chinese cities through documentaries, photography and tourism presentations in Los Angeles, California, the United States, on Dec. 8, 2026. (Photo by Zeng Hui/Xinhua)",
+            "LOS ANGELES, Dec. 8 (Xinhua) -- An event showcasing Chinese cities through documentaries, photography and tourism presentations opened Tuesday at The Kult LA theater downtown here.",
+            "The two-day event, titled \"I See China: The Wonder Within Cities\" and organized by the China Intercontinental Communication Center (CICC), features documentaries produced by U.S.-based National Geographic photographers who traveled across China, as well as a photography exhibition featuring 80 images of Chinese cities.",
+            "At the opening ceremony, organizers premiered a documentary on Hangzhou and launched a series planned for global broadcast on the National Geographic Channel, with media support from National Geographic.",
+            "\"We invited National Geographic photographers to visit Chinese cities and discover their beauty for themselves,\" said Wang Guowei, deputy general manager of CICC. The documentaries and photographs aim to encourage exchanges among cities and give Americans a closer look at urban life in China, he said.",
+            "National Geographic photographer Acacia Johnson shared her experience of photographing Chinese cities, where tradition and modernity coexist.",
+            "\"Even on a brief trip, I found China to be far more beautiful, welcoming and fascinating than I was expecting,\" she said, expressing hope that her work would encourage more people to approach travel in China with an open mind.",
+            "Ronald Sakolsky, known in China as \"Saikaosi,\" spoke about how his work on desertification control brought him together with Yin Yuzhen, a Chinese \"model worker\" recognized for her efforts in combating desertification.",
+            "He encouraged young Americans to experience China firsthand rather than rely solely on media reports.",
+            "\"Do not just watch it on television or read about it on the Internet ... You must go into China to learn about China, not just Beijing and Shanghai, but also smaller cities, to see how the real Chinese live,\" he said.",
+            "A visitor views exhibits during an event showcasing Chinese cities through documentaries, photography and tourism presentations in Los Angeles, California, the United States, on Dec. 8, 2026. (Photo by Zeng Hui/Xinhua)",
+            "National Geographic photographer Acacia Johnson speaks during an event showcasing Chinese cities through documentaries, photography and tourism presentations in Los Angeles, California, the United States, on Dec. 8, 2026. (Photo by Zeng Hui/Xinhua)",
+            "Visitors view exhibits during an event showcasing Chinese cities through documentaries, photography and tourism presentations in Los Angeles, California, the United States, on Dec. 8, 2026. (Photo by Zeng Hui/Xinhua)"
+          ]
+        },
+        {
+          "title": "China's advanced heavy-ion accelerator begins operation",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kTjNEejRMY2Rmb1dfX1NMRmZEY1JsVG9za1V3S0E0bzc1dmxCdy1SSGJOeVhxbjNNNVYweGJGejNrblBjRVk1X0tWNTc1aU5sUmI3R2hxVlIxcjNrMVJPcFY3d0M?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 00:47:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "An aerial drone photo taken on July 19, 2026 shows a view of the site of the High Intensity Heavy-ion Accelerator Facility (HIAF) in Huizhou, south China's Guangdong Province. (Xinhua/Deng Hua)",
+            "BEIJING, Dec. 9 (Xinhua) -- China's High Intensity Heavy-ion Accelerator Facility (HIAF) officially entered operation on Wednesday after passing national acceptance, marking a milestone in the country's efforts to advance research into the fundamental building blocks of matter.",
+            "Located in Huizhou, south China's Guangdong Province, the large-scale scientific facility is equipped with the world's highest pulsed heavy-ion beam intensity and the most precise ring spectrometer. It will enable scientists to explore the limits of atomic nuclei, investigate nuclear processes that occur in stars, and advance nuclear energy development and multidisciplinary applications.",
+            "A national acceptance committee said the Institute of Modern Physics (IMP) under the Chinese Academy of Sciences, which built and operates the facility, completed all construction tasks approved by the National Development and Reform Commission to a high standard.",
+            "All targets were met or exceeded, with the facility's overall performance reaching the internationally advanced level, according to the committee.",
+            "As a key national mega-science project, HIAF successfully generated its first beam in October 2025 after seven years of construction. Since trial operations began in July 2026, the facility has demonstrated strong performances and a steady output of high-level results, IMP said.",
+            "Using its high-intensity beams, researchers measured the masses of 35 short-lived nuclei in the proton-rich rare-earth region in four days -- the first precise measurements in that region in 20 years -- and identified the rare nuclide hafnium-153. The team also synthesized fermium-242, a short-lived isotope whose identification had been disputed for five decades.",
+            "\"These early results show that HIAF can combine high intensity, high energy and high precision,\" said Yang Jiancheng, deputy director of IMP and chief engineer of the project. \"That opens new opportunities to explore the deeper structure of matter.\"",
+            "The researchers also used HIAF's xenon beam to test a new approach to heavy-ion-driven fusion, which could open a new path toward practical fusion energy. Experiments also showed that heavy-ion-driven muon imaging is feasible, which could one day support nondestructive testing of large objects and safety inspection of special nuclear materials.",
+            "Core HIAF technologies have already been applied to a new generation of medical heavy-ion accelerators. An alpha medical isotope production demonstration facility and the world's first large-scale heavy-ion microporous membrane irradiation facility are under construction using technologies developed for HIAF.",
+            "IMP said the facility can also support radiation testing of entire spacecraft and satellites, promote industrial muon imaging, and back frontier fusion research.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Airshow China highlights advances in PLA Navy's carrier-based aviation capabilities",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JVXRBQ2tqUjBQbWVHczhoT2JRRHNaN3F0clRsRnRlT2lEU3AybV9waDRrZmwyLTRwLXU1alpWUERnMl9qVUZRUjdpSVYzX0VMWXNTQVJLZm9ySmlIM1VkYlFyVQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 00:20:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "The carrier-based KJ-600 early warning aircraft of the Chinese People's Liberation Army (PLA) Navy performs in Zhuhai, south China's Guangdong Province, Dec. 7, 2026. (Xinhua/Li Jie)",
+            "ZHUHAI, Guangdong, Dec. 9 (Xinhua) -- The Chinese People's Liberation Army (PLA) Navy has showcased a more integrated carrier-based aviation force at China's flagship airshow, 14 years after a fighter jet first took off from and landed on the country's first aircraft carrier.",
+            "The ongoing Airshow China in the southern city of Zhuhai features nine types of naval aircraft, including five carrier-based variants: the J-35 stealth fighter, the catapult-launched J-15T fighter, the KJ-600 airborne early warning aircraft, the J-15D electronic warfare aircraft and the Z-20F anti-submarine helicopter.",
+            "The display comes just over a year after China's third aircraft carrier, the Fujian, was commissioned.",
+            "Military expert Yin Dawei told Xinhua that the showcase reflects progress in building an integrated carrier-based aviation force.",
+            "For more than a decade, outside observers have largely focused on China's construction of new aircraft carriers and the development of new carrier-based aircraft.",
+            "But the bigger challenge, according to naval expert Li Jian, is integrating different equipment into a cohesive and resilient combat system.",
+            "Key components of such a system include fixed-wing airborne early warning aircraft, electronic warfare aircraft and stealth fighters. The PLA Navy, Li said, has moved beyond merely acquiring these platforms to turning them into an integrated combat capability.",
+            "In November 2012, about two months after the commissioning of China's first aircraft carrier, the Liaoning, a J-15 fighter completed its first takeoff and landing aboard the vessel.",
+            "By 2018, the Liaoning carrier group had achieved initial integrated combat capability. Six years later, the navy held its first dual-carrier exercise, bringing together the Liaoning and the Shandong, China's first domestically built aircraft carrier.",
+            "The Fujian was commissioned in November 2025. Its electromagnetic catapult system has accelerated the development and deployment of catapult-launched aircraft.",
+            "Yin attributed the navy's rapid progress to its pursuit of independent innovation and a strategy of leapfrog development.",
+            "Despite these rapid advances, Li cautioned that China still needs to further develop its carrier-based aviation capabilities and improve combat readiness.",
+            "Looking ahead, unmanned systems and artificial intelligence (AI) are expected to play an increasingly important role in naval development.",
+            "Recent progress offers a glimpse of this trend. Earlier this year, the GJ-21 stealth drone successfully completed takeoff and landing trials aboard the Sichuan, China's Type 076 amphibious assault ship. The WZ-2 shipborne unmanned helicopter is also on display at this year's Airshow China.",
+            "Yin said manned-unmanned teaming offers an effective way to address current challenges in applying AI to military operations and will further strengthen the PLA Navy's carrier-based aviation capabilities.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Highlights of WTT Finals Hong Kong 2026",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ERXpMZkxvaW43S19pV2FVYTltRHpMa3RPLU80M0tocmtneTVsSGZ2YjZCbjNYcGkxcHNZRGVTN3BRdVI2Wks3ZVFSZkVsTGhSdnZVeGZaWVBaVkE5T3pOZHlhSQ?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 08:11:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "Lin Shidong of China returns the ball during the men's singles round of 16 match against Shunsuke Togami of Japan at the WTT Finals Hong Kong 2026 in Hong Kong, south China, Dec. 9, 2026. (Xinhua/Lo Ping Fai)",
+            "Shunsuke Togami of Japan returns the ball during the men's singles round of 16 match against Lin Shidong of China at the WTT Finals Hong Kong 2026 in Hong Kong, south China, Dec. 9, 2026. (Xinhua/Lo Ping Fai)",
+            "Lin Shidong of China serves during the men's singles round of 16 match against Shunsuke Togami of Japan at the WTT Finals Hong Kong 2026 in Hong Kong, south China, Dec. 9, 2026. (Xinhua/Lo Ping Fai)",
+            "Shunsuke Togami of Japan celebrates after winning the men's singles round of 16 match against Lin Shidong of China at the WTT Finals Hong Kong 2026 in Hong Kong, south China, Dec. 9, 2026. (Xinhua/Lo Ping Fai)"
           ]
         },
         {
@@ -183,81 +264,6 @@
             "Space breeding, therefore, is not a standalone path. Instead, it is woven directly into modern breeding systems, using smart screening tools to identify high-quality germplasm and put it to full use.",
             "[continua sulla fonte originale]"
           ]
-        },
-        {
-          "title": "Airshow China puts heavy-lift, reusable space technologies on display",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wUkhEZE8wNjB4eWRWajk4SXFNeG5rRndjNHJJcDBna1JNNGNPRE1sVXpzZVY4UVlXV2pjTmJyczRUMG5IWWgyQzJJU2JoRGJ1MWpFcEJMUGM2VF9wOURjcm1GTQ?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 02:15:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "ZHUHAI, Dec. 9 (Xinhua) -- Spacecraft enthusiasts at this year's Airshow China can get a close look at the country's latest heavy-lift and reusable space technologies.",
-            "The most eye-catching exhibit is a full-scale model of a heavy-lift rocket's first-stage tail section. It is 10 meters in diameter and fitted with 30 engines. Visitors have to crane their necks upward to get a full view of it.",
-            "Beside this colossus stands a 1:10 scale replica of the Long March-9B, a new-generation, two-stage, reusable heavy-lift launch vehicle. Currently under development, the rocket is designed to have a payload capacity of around 50 tonnes to low Earth orbit and can conduct vertical recovery at sea or on land.",
-            "According to its developer, the China Aerospace Science and Technology Corporation (CASC), both its first and second stages will use vertical recovery, which will drive China's rockets from \"partially reusable\" toward \"fully reusable.\"",
-            "Reusability is the running theme across China's aerospace sector this year. Reusing rocket bodies and key components can substantially reduce launch costs.",
-            "In July, the Long March-10B rocket completed its maiden flight from China's southern island province of Hainan and carried out a controlled recovery of its first stage, marking the world's first net-based rocket recovery. In mid-August, the commercial reusable rocket Zhuque-3 was launched in northwest China and achieved the first recovery of the rocket's first stage on land.",
-            "Beyond these milestones, several reusable space programs are underway, including the next-generation crewed spaceship Mengzhou and commercial rockets like Gravity-2 and Hyperbola-3.",
-            "Models of medium-lift reusable ones developed by state-owned and private rocket makers are also on display.",
-            "Besides rockets, the YF-105, a 150-tonne-class reusable liquid oxygen/kerosene engine, is one of the stars of the airshow. When ignited, this engine can produce enough thrust under standard sea-level atmospheric conditions to lift 150 tonnes vertically, roughly equivalent to the combined weight of about 100 cars, said the propulsion technology academy of the CASC.",
-            "Greater payload capacity and reusability are becoming ever more critical as China pushes deeper into space. Many of the exhibits are tasked with providing support for the transport of heavy payloads for crewed lunar missions and more complex deep-space exploration endeavors.",
-            "On Dec. 5, the Tianwen-2 probe carried out its first sampling operation on asteroid 2016HO3 and successfully collected samples. The probe traveled approximately 1 billion km over roughly 400 days. A full-scale replica of the probe's main spacecraft and sample-return capsule is on display for the public at the airshow.",
-            "Models of the probe's two large umbrella-like flexible solar panels, meanwhile, have drawn numerous visitors to take photos. The goal of the Tianwen-2 mission is to provide key support for deciphering the early evolution of the solar system and exploring the origins of life.",
-            "[continua sulla fonte originale]"
-          ]
-        },
-        {
-          "title": "HKEX seeks views on extending securities trading sessions",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qNHV1Y2U3VW01bE9hcmxRRm9qTVJRM0sxbnRLSHhjVVE1YnBxb3g0bW1CVE41blo0WDVCUGVrSDFzZHl1bXNHMGpnUHJXeVZmWUtJRzR2TDZrRExmVTJ0Sk4tOA?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 01:11:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "A man walks past an electronic display board at the Hong Kong Stock Exchange in south China's Hong Kong, May 20, 2025. (Xinhua/Chen Duo)",
-            "HONG KONG, Dec. 8 (Xinhua) -- As two major U.S. exchanges launched 23-hour trading, Hong Kong Exchanges and Clearing Limited (HKEX) is seeking market feedback on introducing early and late securities trading sessions.",
-            "The two U.S. exchanges began overnight trading on Dec. 6 local time, adding seven hours to reach 23 hours per trading day. Meanwhile, HKEX's proposal aims to enhance market convenience and further support Hong Kong's competitiveness and resilience as an international financial center.",
-            "According to the discussion paper published on Dec. 3, HKEX proposed two supplementary trading sessions: an early session from 6 a.m. to 9 a.m. Hong Kong time, and a late session from 6 p.m. to 1 a.m. the following day. The two-month discussion period runs until Jan. 29, 2027.",
-            "HKEX noted that trading hours are evolving across global equity markets and investors increasingly have opportunities to access Hong Kong-linked exposures offshore outside local market hours, adding that additional sessions could offer greater trading flexibility."
-          ]
-        },
-        {
-          "title": "PLA showcases new equipment, technology advances at Airshow China: spokesperson",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LOHE0RmFoYnI4ZG1jdGNjR0sxYWZwSE5naXlZQUF2cFZTR3hrdkxLZExpeFJRX0oxOXhsV3dVTlN5SF9rM00xY2s3cWZEaHNVTTU0VHZ6RFdqWFNpdDg1Z0szOA?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 00:18:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "A J-35A stealth fighter of the Chinese People's Liberation Army (PLA) Air Force performs in Zhuhai, south China's Guangdong Province, Dec. 7, 2026. (Xinhua/Mao Siqian)",
-            "BEIJING, Dec. 8 (Xinhua) -- The Chinese People's Liberation Army (PLA) has showcased a range of new military equipment and technological advances at the ongoing Airshow China, a defense spokesperson said Tuesday.",
-            "Jiang Bin, spokesperson for the Ministry of National Defense, made the remarks at a regular press conference. The 16th China International Aviation and Aerospace Exhibition, or Airshow China, runs from Dec. 7 to 13 in Zhuhai, south China's Guangdong Province.",
-            "Among the highlights, the Air Force's J-35A stealth fighter made its first static display at the airshow, while the Y-20B large transport aircraft gave its first public flight demonstration. Its cargo hold was also opened to visitors for the first time.",
-            "The Navy made three types of carrier-based aircraft available for public display for the first time: the J-35 and J-15T fighters and the KJ-600 airborne early warning aircraft. The Z-20F shipborne anti-submarine helicopter and Y-9 anti-submarine patrol aircraft also made their public debuts.",
-            "The Type 055 guided-missile destroyer Zhuhai is another major attraction, opening to the public for the first time alongside other naval vessels. The displays offer visitors a closer look at the PLA's rapid modernization, Jiang said.",
-            "Beyond static displays, the airshow featured a range of live demonstrations. Air Force aircraft performed combat-oriented formations, while Army helicopters conducted coordinated drills with ground troops and equipment, showcasing their fire-strike and air-assault capabilities, Jiang said.",
-            "The PLA Air Force's Bayi Aerobatic Team joined flying teams from Russia and the United Arab Emirates for aerial displays.",
-            "The airshow also features a dedicated exhibition area for unmanned systems, showcasing a range of equipment and models, including drones, unmanned ground vehicles and unmanned underwater vehicles, he said.",
-            "The PLA will continue to engage with the international community with greater openness and confidence, contributing to China's national security and global peace, Jiang said.",
-            "First held in 1996, Airshow China this year brings together more than 1,100 exhibitors, over 3,000 pieces of equipment and more than 170 aircraft."
-          ]
-        },
-        {
-          "title": "China urges relevant countries to stop weaponizing, militarizing space",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zV2c3TkE4bFBfN2VwZlJDaVVZZVJfc1BGWUpiMXRvTjdablFXVUFtS3BRQnZzR2FETXoxdHQ0Z1laWjk1Y0Q4ZEI1bnJfUVppWHpjRGltcHJudU5tVEVXMlRDVQ?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:57:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "BEIJING, Dec. 8 (Xinhua) -- A Chinese defense spokesperson on Tuesday urged relevant countries to abandon their Cold War mentality and refrain from weaponizing and militarizing space.",
-            "\"We oppose any attempts to baselessly hype up the so-called 'China space threat',\" said Jiang Bin, spokesperson for China's Ministry of National Defense.",
-            "He stressed that China has consistently advocated the peaceful use of space, promoted international cooperation in space, opposed the weaponization of outer space and an arms race in space, and worked to build a community with a shared future for mankind in outer space.",
-            "\"Relevant countries should take concrete actions to safeguard lasting peace and security in space,\" Jiang added."
-          ]
-        },
-        {
-          "title": "China, Russia to hold 21st round of strategic security consultation",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnT3BOcUNxZzU3RlZDOGVjOGhlczBSN2R5M2NhbWVIYVNNR3d5RjRNNWlvQWs4M0pTQ1ZZV2JNWGNwakN6YWhWWHVQN3I0UlhSWFZhWTVOQld4Sm51LVdKSWJ0U3g?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 05:44:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "BEIJING, Dec. 7 (Xinhua) -- Secretary of the Russian Federation Security Council Sergei Shoigu arrived in Beijing on Monday night, and will attend relevant institutionalized meetings, a Chinese foreign ministry spokesperson announced on Monday.",
-            "According to the spokesperson, Wang Yi, a member of the Political Bureau of the Communist Party of China Central Committee and director of the Office of the Central Commission for Foreign Affairs, will hold the 21st round of China-Russia strategic security consultation with Shoigu."
-          ]
         }
       ]
     },
@@ -271,107 +277,127 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "iQIYI Scream Night 2026 celebrates year's best in entertainment",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd0lNM2N6NzlLWWF0Z3U4N3hoLWZSaDhUOTBsZUh1WlRMLTlycHVZMThVdXdFM1E1bnFGdzZlSUJWYmxKOTJJY2pGVTBpQi03SnY0ckNMRmFpSUpFSExzNVp0cFBQSVJMVEdaQTAxeHRwckVmdXRhTVNzdVE0Y0xwRW9B?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 08:09:28 GMT",
+          "title": "Expect new China-Malaysia agricultural ties via the Air Silk Road",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGlLQ0dkOWxJWVpBVUF3SmxkNl9PTF9rSmlkUmFVb25GVGZuOE53cWRVdEs3azg5STlmNUpfRGhwcEtFTW9zOG9USUowNVYxaEk0WmJ1WXVMalhjVWlIZHMwbklrcWlNd3ZOeG9jVER2RjlVNXhRT2pYVmJHTHh5X1Z3?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 13:05:06 GMT",
           "source": "China Daily Global Edition",
           "text": [
-            "On Dec 5, iQIYI, a leading online entertainment video platform in China, brought together hundreds of actors, directors, screenwriters and other industry professionals for iQIYI Scream Night 2026 at Galaxy Arena in Macao. The ceremony presented 40 annual honors across five categories, recognizing outstanding achievements in Chinese film and television. Nearly 10,000 people attended in person, while hundreds of millions more watched or followed the event online.",
-            "Now in its 12th year, Scream Night returned to Macao for the fourth consecutive year. This year's celebration comprised three events: the main awards ceremony, an industry event honoring behind-the-scenes creators, and an outdoor carnival offering fans opportunities to meet their favorite stars.",
-            "Celebrating the year's standout productions and performances",
-            "The awards recognized achievements across China's entertainment industry, spanning popular dramas, variety shows and performances that resonated with audiences.",
-            "In the drama category, the 2026 hit Pursuit of Jade won Top Drama of the Year. The series was also among five productions inducted into the iQIYI Hall of Fame, alongside River of No Return, The Punishment, Small Town Remedy and Born with Luck. All five surpassed 10,000 on iQIYI's proprietary Content Popularity Index. Representatives of the creative teams joined iQIYI founder and CEO Gong Yu, chief content officer Wang Xiaohui, and director and producer Zheng Xiaolong on stage to mark the occasion.",
-            "Seven honors recognized popular variety shows. The fourth season of Become a Farmer was named Audience Favorite Variety Show of the Year, while The Rap of China 2026 received Popular Variety Show of the Year. Wander Together and The Big Laugh Show won Influential Variety Show of the Year and Most Anticipated Variety Show of the Year, respectively.",
-            "The international honors underscored the growing appeal of Chinese entertainment across the region. Actors Wang Churan and Cheng Lei were named Audience Favorite Actors Across Asia-Pacific.",
-            "Audience participation also featured prominently in the ceremony. Results from voting during the July 17 iQIYI Member Festival revealed members' choices for their most anticipated intellectual properties (IPs) and favorite male and female characters, highlighting the platform's efforts to engage viewers in the development and promotion of entertainment content.",
-            "Recognizing the creative talent behind the scenes",
-            "On Dec 4, iQIYI held a separate industry ceremony to recognize screenwriters, directors, producers and other professionals whose work contributes to the creation of quality entertainment.",
-            "The event presented 26 honors across dramas, films, variety shows and animation, while also recognizing 17 industry partners. Veteran director Zhao Baogang received a special honor for his outstanding artistic contributions.",
+            "It is my great honor to attend the 2026 Zhengzhou-Luxembourg \"Air Silk Road\" International Cooperation Forum held in Henan, China, and deliver remarks at the parallel forum on \"Air Silk Road\" Economic and Trade Cooperation.",
+            "For Malaysia, China is more than a key export market for agricultural products. It is also a vital partner for us to deepen agricultural-technology exchanges and expand cooperation in agricultural-product processing and supply chains.",
+            "Zhengzhou boasts a well-developed air-cargo network with remarkable advantages as an inland opening-up hub. Kuala Lumpur, on the other hand, serves as a key Southeast-Asian transportation hub. The two cities enjoy strong complementarity.",
+            "In 2025, total bilateral trade between Malaysia and China reached 541.54 billion ringgit ($132.55 billion). Bilateral agricultural trade totaled 44.4 billion ringgit. Malaysia's agricultural exports to China stood at 21.81 billion ringgit, while its imports of agricultural products from China amounted to 22.59 billion ringgit. These figures clearly demonstrate the complementarity between Malaysia and China in agricultural resources, industrial structures and market demands.",
+            "Building on existing progress, we look forward to further expanding bilateral agricultural trade. We will enhance communication and cooperation in areas including market access, inspection-and-quarantine procedures and food safety, to ensure smoother, safer and more sustainable agricultural-product trade for win-win outcomes.",
+            "Our expectations for China-Malaysia agricultural cooperation should go far beyond simple buying and selling of farm goods. Leveraging the \"Air Silk Road\" platform, we should extend collaboration across different links of the agricultural industrial chain and advance in-depth integration of trade, investment, technology and industries.",
+            "Besides participating in the forum, I specially arranged a visit to Muyuan Group during this Henan trip — China's largest pig-breeding enterprise. I had read numerous news reports on China's multi-story pig-raising model, but this was my first on-site experience. I observed large-scale modern breeding operations, as well as supporting facilities including pig-house air-purification systems, manure-resource utilization, and biogas-recovery installations. The advanced technologies and management practices left a deep impression on me.",
+            "These practices show how technology and digital and smart solutions are transforming modern livestock farming. They also highlight enterprises' emphasis on environmental governance and sustainable operations, offering valuable reference for the modernization and sustainable-development transformation of Malaysia's livestock sector.",
+            "Faced with challenges such as land-resource constraints, environmental management and production-efficiency improvement, Malaysia needs more international technical exchanges. We aim to upgrade our local livestock industry and steer it toward greater efficiency, environmental friendliness, and sustainability.",
             "[continua sulla fonte originale]"
           ]
         },
         {
-          "title": "External powers urged to stop fueling Strait tensions",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oRENCVkZtdm1OYXFPMVJ0ck52d0J2bktDQUFobXhOMTdTNmFRcWlWa2FieGF3eVMtMXlxVVJ5aVFoUFRzLVhuV3h0Z3I2UWludVNQQlU1TFhGckROT0VtMzcwY0hJeXhVNE5UYWhqUUZBaGJ1RmlZRVM4WUNYdw?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 00:53:23 GMT",
-          "source": "China Daily",
-          "text": [
-            "Editor's note: The Taiwan question is a key focus for China and the international community. China Daily is publishing a series of reports to track hot Taiwan-related topics and address disinformation from the Democratic Progressive Party administration.",
-            "As the Chinese mainland continues to pursue a peaceful resolution to the Taiwan question, interference by external forces has complicated efforts to achieve that goal, international experts said.",
-            "While peace in the Taiwan Strait is the most desirable for the two sides, and also for the wider international community, actions by some countries are fueling tensions in the region instead, analysts noted.",
-            "They attributed this growing contradiction between the desire for cross-Strait peace and rising tensions, in part, to the geopolitical calculations of certain countries and their interference in the Taiwan Strait.",
-            "At an international symposium held on Thursday in Xiamen, Fujian province, on safeguarding peace and stability in the Taiwan Strait, experts called on external powers to reconsider whether their involvement in the Taiwan Strait is helping preserve regional stability or instead exacerbating tensions.",
-            "They also noted the Chinese mainland's efforts to strengthen dialogue with Taiwan and pursue peaceful solutions should not be overshadowed.",
-            "In recent years, discussions about the Taiwan Strait have largely centered on whether escalating tensions could lead to a conflict in the near future. Yet such discussions often overlook the mainland's long-standing commitment to peaceful reunification as the preferred approach.",
-            "The State Council Taiwan Affairs Office reiterates that \"peaceful reunification and one country, two systems\" is the basic policy for resolving the Taiwan question and the best approach to achieving national reunification, which is in the best interests of compatriots on both sides of the Taiwan Strait and the Chinese nation as a whole.",
-            "It also states that it is willing to make every effort with the utmost sincerity to pursue the prospect of peaceful reunification.",
-            "Sok Touch, president of the Royal Academy of Cambodia, said that the Chinese mainland has remained committed to peaceful development and proposed the concept of \"one country, two systems\", which enabled the return of Hong Kong. This opened a new path toward national reunification through peaceful means and also provided the best approach to resolving the Taiwan question, he said.",
-            "The basic policy of \"one country, two systems\" has been proposed and refined by the central government since the late 1970s as a framework for resolving the Taiwan question.",
-            "On Jan 1, 1979, the Standing Committee of the National People's Congress issued the Message to Compatriots in Taiwan, formally announcing the Chinese government's fundamental policy of seeking a peaceful resolution to the Taiwan question.",
-            "The concept was further elaborated in the 1980s, with the formulation of the \"one country, two systems\" framework, under which Taiwan could become a special administrative region and enjoy a high degree of autonomy. The framework was later applied to Hong Kong and Macao following their returns to the motherland.",
-            "[continua sulla fonte originale]"
-          ]
-        },
-        {
-          "title": "Metasequoia trees turn lakeside into winter painting in Changsha park",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN2MwS2NHTVc5N0RTMXFRbDZnN2Q0LUk5YWRmZ0R2T1pwTW83eE5NY3NWbzhLb1BGOVJxbVFONjVZbHVvelRwT0Fra05lS3ZGTFZLTFg4ajdqMVFnaTgxcWVYRFl6R0R4bmpNdzY1TzZEZ240Mkw1UWZkVGw0ZFpZWUpB?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:42:49 GMT",
+          "title": "Pet industry drives growth in Xingtai; shipping get faster",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUUxTeGVSdmg0NzFJaEViNGlpY3lCb3kxRmNOcDdzQU81TGk3U002T21UQndLWXJaY2VPVEMwbTA1WDhoRDFiZHF3U3NzbzJkR0tkbVlYRzEzLVVYa19FR0xqSXBUM3FDb3J4c3ZKUUVkaFIxNFBpVGcxZVNLQ1hoVWNR?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 12:30:38 GMT",
           "source": "China Daily Global Edition",
           "text": [
-            "More than 6,000 metasequoia trees in Songya Lake National Wetland Park in Changsha, Central China's Hunan province, have recently entered their peak viewing season, attracting visitors eager to capture the gorgeous seasonal colors.",
-            "Lining the lakeshore in dense rows, the trees have transformed into shades of deep red and rusty orange. Sunlight filters through the leaves, casting long shadows across the wooden boardwalks and creating a scene that visitors liken to an oil painting.",
-            "\"It's just so beautiful; every photo I take looks amazing,\" one visitor told local media.",
-            "According to park officials, the optimal viewing period for the metasequoia trees is expected to last until mid-December, and entry is free for the public. The park also offers educational programs for visitors, including birdwatching tours and sessions on wetland ecology."
+            "An industry for small pets is growing into a big business in the Nanhe district of Xingtai, Hebei province. The local pet food cluster has become a new engine for regional growth and local income, with pet food and supplies, smart logistics and pet-themed cultural tourism developing together.",
+            "In the first 10 months of this year, the district's pet food industry reported operating revenues of 16.96 billion yuan ($2.5 billion).",
+            "At a dog and cat feeding facility of Huaxing Pet Food Co, researchers record animals eating new formulas. This provides firsthand information for product upgrades.",
+            "The company built the facility and created the Hebei Provincial Pet Food Industry Technology Research Institute with Hebei Agricultural University. It supports research, innovation and quality control.",
+            "\"We continue to increase research spending, which accounts for more than 3 percent of annual revenues,\" said researcher Yan Duo. Based on more than 1,300 pets at its own base and on market feedback, the company is working to improve the taste of the food and its functional health benefits. It provides professional support for the healthy growth of pets, Yan said.",
+            "Good products also need efficient distribution. In Nanhe, raw materials can reach production lines from the logistics park in just three hours. Packaged pet foods can be delivered to consumers nationwide within 48 hours. Runwo Smart Logistics (Xingtai) Industrial Park handles 3.5 million items a day and has attracted major delivery companies such as SF Express.",
+            "\"By integrating logistics resources and optimizing routes and sorting, we have cut transport costs for local pet-related companies by about 8 percent,\" said Shen Pengguang, an operations manager at the park.",
+            "More important, the movement of cargo movement has improved significantly. Shipments are faster, the consumer experience is better and companies' market reputations have risen accordingly. Logistics is injecting lasting momentum into the high-quality development of Nanhe's pet industry, Shen said.",
+            "The growing industry is also boosting tourism. Nanhe has launched its \"Cute Pet Joy Tour\" route and built the Red Nose Growth Pet Kingdom, an immersive pet-themed project that combines pet culture experiences with family leisure.",
+            "\"We rely on Nanhe's complete pet industry base to extend the consumption chain and enrich consumption scenarios,\" said Wang Wenxia, the head of the project.",
+            "By linking production, distribution and tourism, Nanhe is building new momentum for high-quality economic development at the county level, local authorities said."
           ]
         },
         {
-          "title": "China urges US to handle Taiwan question with utmost caution",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CdVQzSXVLcmRGa3EwN3g0Zk8zVXVONGswWUdSWDUtWUxxdFhCVy1pb1lVWWF1YWNXVEdZNnBoOTZGTFo0TVotc2tRenRJa1VwbWU4Z0VuUXBWSGVXUUJTaHhXSjVOMmNUUTQ0cHhQaEF6a3JIWjU0d1RrYUdCQQ?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:25:07 GMT",
+          "title": "Former Egyptian ambassador says China's path offers lessons, global initiatives to support better order",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mbzl1RzJQamtSTmtTRUZrRzNJTFpCYUFITjFXblh2RkR6ekUzUmJDYnRQN0NWYW9IN1lTa3JJa28yRmF0SjZfcElXNFNYNFM1bEtpMmFScUg4Q1NTVURkMXJPd1E4WmhuZnFDeGlROTdkT3EydjR1XzBkUUFfUQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 07:15:24 GMT",
           "source": "China Daily",
-          "text": [
-            "BEIJING -- A Chinese defense spokesman on Tuesday urged the United States to handle the Taiwan question with the utmost caution to avoid disrupting ties between the two countries and their militaries.",
-            "Jiang Bin, a spokesman for China's Ministry of National Defense, made the remarks in response to a recent report by a US congressional body on the future of cross-Strait relations."
-          ]
-        },
-        {
-          "title": "Airshow China wows aviation enthusiasts in Zhuhai",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc0pWTmhEN0JMSmlaX21hN3htdGZwU1pfWllPdFNOM0YxTzFyblhYSVBkMGZEM2luSkp5WWo5bWVwWTRMMmlGLXNmQ2RRUWhJN05zZGRzejN6bkgwLXpsa0xZdHBJWVViUzZteVh2eUNTVHRIMXpaSzBTeWtrMUNQRzBn?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:02:38 GMT",
-          "source": "China Daily Global Edition",
           "text": null
         },
         {
-          "title": "First heavy snow blankets Xuanhua Ancient City in Hebei",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CVGpRcG5HTnY3bG1JY1NXRjBETGJhd0gxQmh6bXJMaFR5MFJFYjhESU1fS21YUFJwTnZyQWRMRURqYVdMaDhSWVVNekJES3c4UTJzMEFOMDZlbEFFcXRzZDdudXJYWURBUEpMZjlDdlRsYzU1TUpnRFFyd05qdw?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 05:11:29 GMT",
+          "title": "Yangtze River high-speed railway tunnel completed",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45ejdPb2ItTVQ4YTNQd1FkeW1FVkVuRVBvZTJVZm9TdFlXZW0tbzdDT2tWdVJTeDlnTlBfWlhfZXBwalpRaDVNcGx1UXM5alpnX1dZbDJneXgtVlJNU2UzeHZpSUZ0UGcyZThNai1DNUdHR1Z4RnB6UGFJYTVmQQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 06:05:52 GMT",
           "source": "China Daily",
           "text": [
-            "A heavy snowfall recently draped Xuanhua district of Zhangjiakou, North China's Hebei province, in white, as the first snowstorm of the winter blanketed the ancient town.",
-            "Residents went outdoors to enjoy the snow, take photos, and play. Historic buildings such as Zhenshuo Tower and Qingyuan Tower stood quietly in the snow, with white covering their gray bricks, dark tiles, and upturned eaves, creating a quiet winter scene.",
-            "Old streets and alleys, along with the white snow, formed picturesque winter scenes, making every shot a delight."
+            "A high-speed railway tunnel beneath the Yangtze River was successfully bored through on Thursday, paving the way for trains to cross the river in about two minutes at a design speed of 350 kilometers per hour. The breakthrough occurred when Linghang, the world's largest-diameter shield tunneling machine for high-speed railway projects, emerged in Taicang, Jiangsu province, on Thursday morning.",
+            "The 14.25-kilometer Chongtai Yangtze River Tunnel connects Shanghai's Chongming district with Taicang in neighboring Jiangsu province. It is a key component of the Shanghai-Nanjing section of the Shanghai-Chongqing-Chengdu high-speed railway. Designed to carry two rail tracks, the tunnel will enable high-speed trains to cross the river without slowing down, bringing high-speed rail service to Chongming Island, China's third-largest island, for the first time.",
+            "Linghang, with a cutterhead measuring 15.4 meters in diameter and weighing about 4,000 metric tons, began tunneling in Chongming on April 29, 2024, and completed 13.2 km of excavation. The underwater section was bored through on July 30, following an 11.325-km continuous drive by Linghang without an intermediate shaft. The machine underwent maintenance before resuming work on the remaining land section in September.",
+            "The tunnel reaches a depth of 89 meters below the river's surface, where water pressure can reach nearly 0.9 megapascals. Soft, water-bearing ground added to the construction challenges, according to China Railway Design Corporation, which conducted the project's survey and design work. To support high-speed train operations, the design team incorporated broad curves and gentle gradients in the tunnel's alignment. They also developed a double-layer lining and a waterproofing system to withstand the high water pressure. Steel reinforcement components were prefabricated in a factory and assembled inside the tunnel without welding.",
+            "Once completed, the Shanghai-Chongqing-Chengdu railway is expected to enhance connections between the Yangtze River Delta, the middle reaches of the Yangtze, and the Chengdu-Chongqing region in Southwest China."
           ]
         },
         {
-          "title": "China-Laos police score new success in telecom fraud crackdown",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZVdjQW1PdEs1LUFYREJMelZxanZ4d0dGTjk5UjMxN0NUTmtxWm1lT3I2QldXUmtsX040enF6eDg5MGNLY2VUS09uR0d0a0RmSnV0UjQtaUxEN3BNZjZoaXBFR3hmbE5TU2NfLWc2bnctNElqcTREQkhSSVpsZw?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 04:48:38 GMT",
+          "title": "Wings over Shanghai",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbDFpb1JRRzZjZWxYTDNwM21oTTVYSU0tLUVHX0E3dzVDYlBOc2VJT2M4TXFnYjh2OUx5bF80c2FIQ0s0RlQ2ZFJkMkd1MDh2cHdIWndrSjNZM3dlUEs2Y0dIcGJmc01rcXdqWUlIN3U1TWRJUHU4WjA1MV93UQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 02:27:59 GMT",
+          "source": "China Daily",
+          "text": null
+        },
+        {
+          "title": "France govt faces no-confidence vote over budget push",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NTDU1cmJfeWtuM09fZzV6bUpVdkdrUjloY0VtRmdSemxQTzk3SGVQUDBQS2RLRWp0RWdrdDU2amdNNnFXdzRhVG1IWHVSbmpESzNvaVFOVTQwRjRySTZIU2dzQVc2N0tERERjTFRFY0p1STBFa3psLV9BY2gzQQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 01:34:46 GMT",
           "source": "China Daily",
           "text": [
-            "Chinese and Lao police have collaborated to dismantle 14 telecom fraud operations in Laos, resulting in the arrest of 226 suspects since October. This effort is part of the newly established International Alliance Combating Telecom and Cyber Fraud, China's Ministry of Public Security announced on Tuesday.",
-            "The operations targeted fraud centers in Vientiane, Champasak province, and other areas of Laos, with authorities seizing mobile phones, computers, and other equipment used in scams. Chinese police provided intelligence and investigative leads, while Lao authorities organized and executed the operations.",
-            "The ministry hailed the crackdown as a significant achievement in international law enforcement cooperation under the alliance, which was launched on Sept 10 in Lianyungang, Jiangsu province. The alliance, initiated by the Chinese government, includes 46 founding member countries and aims to strengthen coordination among law enforcement agencies to combat cross-border telecom and cyber fraud.",
-            "As the initiator of the alliance, China will continue to work with member countries to enhance intelligence sharing and practical law enforcement cooperation, the ministry said. Future efforts will focus on dismantling fraud operations, apprehending suspects, and recovering money stolen from victims, with the goal of curbing the spread of telecom and cyber fraud and protecting the rights and interests of people in participating countries."
+            "France's Socialist Party filed a no-confidence motion on Tuesday after the government used a constitutional shortcut to push next year's social security budget through parliament. The hard-left France Unbowed party also said it would be filing its own no-confidence motion.",
+            "Prime Minister Sebastien Lecornu turned to a rarely used mechanism that lets a government adopt a bill without a vote, a step that stands unless a no-confidence motion succeeds.",
+            "Lecornu is expected to rely on the same instrument to push the rest of the social security package, and parts of the state budget, through a hung National Assembly before year-end, ahead of next year's election to replace President Emmanuel Macron.",
+            "The far-right National Rally, or RN, which holds the most seats in the lower house, could decide whether the government survives the no-confidence motions to be debated on Friday, reported Agence France-Presse.",
+            "Party leader Marine Le Pen signaled possible tolerance, saying she preferred \"a bad budget that we can change as soon as we take office\" to \"no budget at all\", while keeping open the option of censure.",
+            "Seeking to head off opposition, Lecornu announced that all pensions would remain fully indexed to inflation in 2027, which is a central RN demand and a red line for the party's base.",
+            "Addressing lawmakers, Lecornu said he was \"invoking the government's responsibility on the preliminary article of the first part of the 2027 Social Security Financing Bill\", the formal language that triggers the special constitutional provision, Article 49.3. The move allows the bill to advance unless the Assembly votes to topple the cabinet.",
+            "The legislative gridlock predates this week's confrontation, as Macron's 2024 snap election, which was called to curb the far right, produced a divided chamber with no clear majority, complicating budget votes ever since.",
+            "In the turbulence that followed, successive prime ministers struggled to pass major legislation. Former prime minister Francois Bayrou was ousted in September 2025 after a budget clash, and Lecornu went on to face two no-confidence votes the following month. He survived those challenges, and two more in January 2026 tied to the EU-Mercosur agreement.",
+            "At the top of the agenda is passing the 2027 social security budget and keeping Lecornu's minority government in office ahead of the April 2027 presidential election. For now, the government is betting that a mix of procedural force and targeted concessions can carry its spending plans across the line.",
+            "Whether RN tolerates the budget, or joins the left to bring the cabinet down, will determine whether Tuesday's maneuver is a bridge to adoption or the trigger for a fresh crisis."
           ]
         },
         {
-          "title": "China's foreign trade up 20.8% in first 11 months of 2026",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Lc2d1VjA1VklhUFVRdG96VER4TDd1d0VVY2thSXpnLTZCWkxDMVFZR0dQMnREUWNUVzRZX2F6dEV1ZzdHS3hiemExUTRZZHMzcS0zdEZWQWZVYXZUYlc2RXd1WVc0cU54SHVIZFF3c0FvSjB1V3JUQ1hnTVMzdw?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 02:34:32 GMT",
+          "title": "Gangs busted for illegal sale of chemicals",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYX3ppWGpwZ29fYzMzdFh1UEhTNmt2dHY0QkM2TXZLM3JKODZ0WTNZekUzM25JeWw1cXBvNzZ3YnZYcEQ3Rk1VT2h3eVhaaVhDTFlNQkFWNml1NkdQMk9STG5Dd2d4TnZMVlFrX1pER2tPYjFxUVl2MUhiMEpmQQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 01:05:30 GMT",
           "source": "China Daily",
           "text": [
-            "China's foreign trade in goods rose 20.8 percent year-on-year in the first 11 months of 2026 to 49.8 trillion yuan, according to the General Administration of Customs on Tuesday.",
-            "China's goods trade rises 20.8% in first 11 months"
+            "Chinese police have dismantled two criminal operations involved in the illegal production and overseas sale of chemicals that could be used to manufacture drugs, including a network that sold more than 13 metric tons of sensitive substances, the Ministry of Public Security said on Wednesday.",
+            "In the larger case, police arrested 25 suspects in January in coordinated operations across Hubei, Shaanxi, Guangdong, and Shandong provinces. Officers seized 47 kilograms of stimulants and two sets of drug-making equipment.",
+            "The investigation began in November 2025, when police in Wuhan, Hubei province, identified two suspects surnamed Miao — one of whom was the legal representative of a company — on suspicion of selling sensitive chemicals overseas.",
+            "Investigators found that between 2021 and 2023, the network had illegally sold more than 13 tons of chemicals overseas, including fentanyl precursors that were not classified as controlled drug precursors in China at the time, as well as raw materials used to manufacture stimulants. The group also sold drugmaking equipment overseas.",
+            "The transactions totaled more than 47 million yuan ($7.04 million). Police said the investigation was complicated by the wide range of substances involved, an extensive supply chain and criminal activities spanning multiple regions and years.",
+            "In May, authorities approved the arrest of 12 suspects, including one surnamed Miao, on suspicion of illegal business operations. Their cases were subsequently referred for review for prosecution.",
+            "In a separate case, police in Shijiazhuang, Hebei province, dismantled a cross-regional criminal group that had illegally produced 274 kg of xylazine and xylazine hydrochloride since 2022. The substances, which are used as veterinary anesthetics, were sold overseas through an international chemical trading platform in transactions worth more than 800,000 yuan.",
+            "After receiving a tip-off in June 2024, police traced the group's production and sales network, arrested five suspects in Tianjin, Shanghai, and Shandong province, and shut down an illegal production site in Laixi, Shandong.",
+            "Police said the overseas transactions and technical complexity of the case posed challenges in determining the nature of the offenses, examining evidence and applying relevant laws.",
+            "The group's principal offender, surnamed Tan, was sentenced to three years in prison and fined 270,000 yuan for producing and selling counterfeit or substandard products, following a trial and an appellate ruling.",
+            "The cases highlight ongoing efforts to curb overseas trade in chemicals that could be diverted for illicit drug production.",
+            "In a statement in May, the ministry said narcotics control authorities had repeatedly warned businesses and individuals of the legal risks of selling drug-making substances and new psychoactive substances overseas. Despite the warnings, some offenders continued trafficking controlled and uncontrolled precursor chemicals and other sensitive substances abroad, creating illicit supply chains within the chemical industry.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "More Taiwan people seeing through false narratives",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iQlBFOVN1aUlJWk9ydzhxbHF0TXM2MjZpY2pDRm9YcDZGYkNTN3VOT3ZaV0FReVpYazVveUlaMU5yNW5Dam9wamtuVi15bGliNk85b2I1NFJKNTVTbGQwNkxrOF9qSUhnVENneTB3MFlRQTBJb0ZpTGlvOW40UQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 00:59:16 GMT",
+          "source": "China Daily",
+          "text": [
+            "A growing number of Taiwan residents are seeing through the intentions of \"Taiwan independence\" separatists as their misleading narratives are increasingly exposed, a Chinese mainland spokeswoman said on Wednesday.",
+            "Zhu Fenglian, a spokeswoman for the State Council Taiwan Affairs Office, criticized the Lai Ching-te authorities in Taiwan for deliberately hyping the so-called \"mainland threat\" and fabricating a false narrative of \"democracy versus authoritarianism\" under the pretext of defending \"democracy, freedom and human rights\".",
+            "She accused the authorities of fueling confrontation and antagonism across the Taiwan Strait and misleading Taiwan residents to justify their separatist agenda through military buildup and reliance on external forces.",
+            "In response to remarks made by Lai at an event on the island on Saturday, Zhu said an increasing number of Taiwan residents had seen through the authorities' claims of \"strengthening self-defense and democratic resilience\" and recognized the dangers and harmful consequences of their persistent attempts to pursue \"Taiwan independence\" and provoke tensions.",
+            "At the event, Lai said Taiwan must never back down in the face of \"authoritarian expansion and external threats\". He argued that practicing democracy does not mean provoking trouble, and that strengthening \"self-defense capabilities\" and \"democratic resilience\" should not be seen as doing so.",
+            "\"An increasing number of Taiwan residents firmly oppose 'Taiwan independence' separatism to safeguard their own interests and wellbeing and maintain peace and stability across the Taiwan Strait,\" Zhu said.",
+            "She reiterated that the mainland fully respects Taiwan compatriots' existing social system and way of life, but \"will never allow anyone or any force to use 'democracy' as a pretext to split the country\".",
+            "Separately, Zhu commented on reports that Shen Pao-yang, a lawmaker from the Democratic Progressive Party, had deployed numerous undercover agents in LINE groups across Taiwan to monitor discussions and collect users' comments and private information, with bots conducting automated censorship.",
+            "Under this mechanism, information deemed unfavorable to the DPP authorities is labeled \"disinformation\" and referred to the Taiwan FactCheck Center, which has received funding from the Open Society Foundations, founded by George Soros.",
+            "Zhu said the revelations had exposed Shen's true nature as a promoter of cognitive warfare on the island who had received substantial foreign funding and support. She called him a \"pawn of external forces\" and a \"self-serving hypocrite who applies double standards\".",
+            "\"We believe that an increasing number of Taiwan residents have seen through his true intentions,\" Zhu said.",
+            "Shen, also known as Puma Shen, founded the Kuma Academy in Taiwan, which advocates \"civil defense\" and promotes the narrative of a \"mainland threat\". The Chinese mainland listed him as a diehard \"Taiwan independence\" separatist in 2024."
           ]
         }
       ]
@@ -381,9 +407,81 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "China Maps Out New Routes for AI Services Exports",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV0M3Rm50YXZVMXVRa2Q4ZXZacjhKTmpjci1MNFYtaXJjdDQ1c0J5azUyTGprT1pfbnVJQWpsWjBIVElVb0J6LWVoT1lHUC0xbEJySHFRM3lxXzhTY3NiVTh1Y1ZXZWxJRmlrNDZJTW9rOXp3RmxKWWh4eGlmTUpTR0ZqUlJBWWtrYTY4N1ZuOHJMTnhPcVpLZGlZNXRUVmx1UXhUd0VBQQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 10:44:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "The China Academy of Information and Communications Technology has issued guidelines to help Chinese companies sell AI services overseas using domestic computing power as client acquisition and regulatory compliance remain challenges.",
+            "Released on Wednesday, the guidelines provide suggestions on market selection, computing and network infrastructure, regulatory compliance, service delivery and cross-border settlement for businesses including token exports and overseas data processing.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Shanghai Forges New Path for Cross-Border Data Transfers",
+            "Hong Kong Plans Data-Breach Fines as Hacking Incidents Surge"
+          ]
+        },
+        {
+          "title": "Commentary: Better Lives Are China’s Best Economic Stimulus",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUktTFZfdUFqMjYxai1sMjIwbjhUTDJqWk1vXzhZaHV4OHBwUWFvcDFxbklwYThoQjFWcDlMc3IzeGQ5RmdyZXY0Z2Y5VHFVQ0NIWTZ3YWlsSW01TEJmWG0tc1RFVkd5WjZHS3JaRTNYb0FlcEpOVG5rNERLYkd1LTlTdjlGeThzb1JnbGpycmxsSEdYVm5TUmpWajFubS1qS2g1elN5OFE0Vl9RUDBZVElB?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 08:55:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "China doesn’t need another road to nowhere. It needs consumers with money to spend.",
+            "The Politburo’s latest call for fiscal policy to be “proactive and effective” contains an important distinction. Proactive policy implies some expansion of government spending, perhaps accompanied by a moderately higher deficit. Effective policy requires asking where the money will do the most good. A larger budget isn’t necessarily a better stimulus.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Economists Call for More Stimulus to Bolster Domestic Demand",
+            "Commentary: China’s Consumption Problem Needs Cash for Households, Not Subsidies for Producers"
+          ]
+        },
+        {
+          "title": "Evergrande’s Main Unit Faces Bankruptcy With $160 Billion in Creditor Claims",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTY4TlhId2tyUFNabHFscVVyUEp4M2pUZ2RLd09NcmNudDJXOHZiSmN0VG1FdTlrTDV6Y1NoMDRrWWVTQUhQb0NrdHh2Z1ZEVWIxRXlUcGJvRlpJY010VEFZLUpxcEI4b3pWTDl1QTlCSzBwNk1qc3otWlF3U3NNT1dzSWhRUV9ud1VUellEdjJaSnJJQkJPRThWcEhOeWlGajUzNUZwS3B2Q2hOSFJKbG9NN2VKY3NUWjBYUTd0ekZEeGNfMUFZXw?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 07:56:00 GMT",
+          "source": "Caixin Global",
+          "text": null
+        },
+        {
+          "title": "China’s Low-Altitude Aircraft Makers Build Partnerships as Red Tape Delays Commercial Takeoff",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON1p5UWQ2dnZWRkZ3UUVucmRFb00xcG9XU3R2MmpVaC1RVkwxTVRhX2N1YWxEVGZLeklkM0R0YjNrSFdsWDZnaVRYeU5TaXJZRVEybVFzRlFiZ0hNajU3RTN0WkJIMFdEM21lUm4yQlltZmZ6Zi1GUHJmR21JN0lxWUU1VzlpX3J3aHlmeXN0TFBhZ1dlWHVpR21LdkVTOHNhbU5ZMkJPRkhYM2ZpWk1OblBsZXlHSk0zRkp5MlNpaGxYdXJqeEczcXF4MVRMdTRRMUFuY3lLUXZucVdDdS0zWQ?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 06:14:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "China’s low-altitude aircraft makers are shifting from splashy order announcements to supply chain partnerships, as tighter safety oversight makes airworthiness certification a bigger hurdle to commercial takeoff.",
+            "During the 2026 Zhuhai airshow, a company executive told Caixin that tighter safety oversight has delayed airworthiness certification process for some manufacturers, but expected the impact to be temporary as the central government continues to signal policy support for the sector.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "CATL Expands Aviation Battery Push as eVTOL Market Takes Shape",
+            "China’s AutoFlight Wins Indonesian Certification for Cargo eVTOL"
+          ]
+        },
+        {
+          "title": "China Ousts Former Defense Regulator in Bribery Case",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNay1tUUVFbTJETXhvSTU2VERHSlhYNjNGZWNsb0F3MmtlUDJla2h3dl9WY3VOQmx5ZEpvNkY5ckx5WXhReENLUkVBRlc3dUxmbmF3RmJpX0JMN1I1dEpJNG9OZ0g5NVp6TjRvci15MFFkMEVJUFNXM0I4cVVmRGU2TkxlOWtQbTEzbm1ONEU1eGFMTnlCbnVjQmVFUFJyOFQtRFlES1RTZ3JkZkk?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 02:02:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "China expelled former senior defense-industry regulator Bian Zhigang from the Communist Party and public service and referred his case to prosecutors, accusing him of taking large bribes in exchange for help with project development and stock-market listings.",
+            "The Central Commission for Discipline Inspection and the National Commission of Supervision announced the penalties Wednesday, more than five months after authorities disclosed an investigation into Bian, a former deputy director of the State Administration of Science, Technology and Industry for National Defense. He also served as deputy administrator of the China National Space Administration.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "China’s Anti-Corruption Drive Sweeps Up Senior Defense and Space Official",
+            "Beijing’s Dragnet Tightens on Military-Industrial Complex as Another Official Falls"
+          ]
+        },
+        {
+          "title": "Ex-Chongqing Official Luo Lin Expelled, Referred to Prosecutors",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa2NIWUJUdkFHN0R4bE50V3NvaUJpSmxIRmlEa1dnYzlTUkhva0cxbzVXeWRrN2Z0QV9tMEdscm1qV3VZLWJEakUxTHB2V3drYVlBUTh2TXFocTdDdEdYdFZvdjM0d1RidU40b0R1VFFhYll0V2hYNE00SlFRTDExUDBrU21lV2tPR3lHcE9zN2N6MGFJZGlUdzdSY3NmYmNCeXJ5elVySlRTcFUxOENHUjRldVFqOW1T?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 01:42:00 GMT",
+          "source": "Caixin Global",
+          "text": [
+            "China expelled Luo Lin, a former senior official in the southwestern municipality of Chongqing, from the Communist Party and public office on Dec. 9, accusing him of taking substantial bribes, interfering with environmental enforcement and violating political discipline.",
+            "The announcement ended nearly eight months of disciplinary proceedings against Luo, 55, who had served on Chongqing’s Communist Party standing committee and headed Liangjiang New Area, a major development zone that became an administrative district in November 2025. His suspected criminal offenses were referred to prosecutors for review and prosecution.",
+            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
+            "Ex-Chief of State-Owned Construction Giant Accused of Bribery, Abuse of Power",
+            "Chongqing Lawyer Taken Away as China’s Anti-Graft Probe Widens"
+          ]
+        },
+        {
           "title": "Ahmed bin Mohammed opens 46th edition of GITEX GLOBAL 2026",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSEw0NTRTcGFqVThTT19Hc0VNLXFyWHo4eUZsREZ1eVl4Vl92Sm42dm50TnYycDI1WU95Ti13b043d3kzN1AxOElkdzdOSHM1c3pHb0hkSWczb0gzbVRiN1BRaFY2OXFLUlJMZkpaQlFMRlhFd0Yya3l6bkxnZHRJT2FNeGVzTVhacTlfZUpkR1FpeHZ6QkNCNTRZWk84RUU4dS1xc1pxMlREOWUwNmQtVTd4NA?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 14:25:00 GMT",
+          "pubDate": "Wed, 09 Dec 2026 20:25:02 GMT",
           "source": "Caixin Global",
           "text": [
             "GITEX GLOBAL and Expand North Star attract more than 6,000 exhibitors, over 10,000 technology brands and participants from more than 180 countries",
@@ -392,99 +490,16 @@
           ]
         },
         {
-          "title": "U.S. 23-Hour Trading Offers Limited Relief for China ETFs",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONXhBZWFwbDNZSFQxSERvZUZiYXBVTVZ1MDlXUkVWMU8yOWNaaE5KQmh4dEFCX00yUkhhWkp0V0owc1ItSXJCU3hhYlhFSmVLQnV6Z0FHTzlmbk9aQjJNOWZ5Tnc2UWdXb0lUekhmQXNUMFhPQmp4WTh3OWdFczVvSUwzbUZoVC0zSWdFUUtTZ0VYam9ZRlg0S0V1RkRoZGJydDFUNUhidzFxMEpDQ1BR?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 10:24:00 GMT",
+          "title": "Chinese Automakers Face Fresh Pushback Ahead of Canada Launch",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWVfeERaZ05mcVJCbjBfenVyMnJHRUY3UlY4X3dqWHRjak1GOGczY1lrajBacmxNYmk0VmVnaUFUMUY0VE0yWWlCUWNiWHBWaTJoMGVScUd5ZGRSZDJ5TEpCRkhkSk5mbzFZOWNDelJEWV9QLXdTdW1seDItMmhhWEVlSUdVMnJwbGlWaGVXZHNKWFBjdW92VWhGWjFxTzBhLVNhZ1JZelhzdWZLQ2J3NzVISnFBdTA?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 10:39:00 GMT",
           "source": "Caixin Global",
           "text": [
-            "Five U.S. stock exchanges have launched 23-hour trading, giving Chinese mainland investors real-time access to U.S. share prices during much of the mainland trading day, but offering limited relief from steep premiums on China-listed U.S. equity exchange-traded funds (ETFs).",
-            "The new session began at 9 p.m. Eastern time on Dec. 6, overlapping with stock trading on the Chinese mainland for 3.5 hours during U.S. standard time and four hours during daylight saving time.",
+            "Canada’s auto dealers are urging the government to tighten rules on Chinese car imports as several Chinese brands prepare to begin sales there.",
+            "Three Chinese auto brands are preparing to start selling vehicles in Canada as early as late January or early February, Tim Reuss, president and chief executive of the Canadian Automobile Dealers Association (CADA), said at a press conference in Ottawa on Dec. 7, according to The Canadian Press.",
             "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "In Depth: Chinese Manufacturers Flock to Africa as Trade Gives Way to Local Production",
-            "In Depth: China’s Green Steel Ambitions Hit a Red Light"
-          ]
-        },
-        {
-          "title": "Alibaba Forms Enterprise AI Division to Unify Workplace Products",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN0J3VC1OVkNTUF9TRVJZb0lxNHFtZXpDblRRVVZkWEVwY21XMnpzSk42QnB5enZXTTdXVjV6YU9xU2VKbjRWSzFXQWIyRmZqQUNqVGcydE95XzlJMDNYVDhVbnVwUWZDQVFKYnYyZVRiWUNpWkN3Z2wzVkxyZ0p5X01OZlpLQ1ZSMXVxMGllLVVNRzZ4UmJiTzZreFlxdkNSdVpaTlBocVE1VncwOUZvSTNLc0ZPUnFNekZV?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 09:20:00 GMT",
-          "source": "Caixin Global",
-          "text": [
-            "Alibaba Group Holding Ltd. is consolidating its enterprise AI businesses into a single division, intensifying its battle with ByteDance Ltd. and Tencent Holdings Ltd. to bring AI agents into the workplace.",
-            "The Chinese tech giant announced Wednesday that it had established an Enterprise AI division under its Alibaba Token Hub (ATH) business group, bringing together four teams and their respective enterprise software products: Qwen Office, workplace collaboration platform DingTalk, AI coding tool Qoder and enterprise data intelligence platform Lingyang.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "Tencent Integrates AI Agent WorkBuddy With Enterprise App",
-            "Tencent Expands Enterprise AI Push With Integrated Workspace"
-          ]
-        },
-        {
-          "title": "Chart of the Day: China’s Gasoline Car Sales Nearly Halve",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYUxjeUFEWi1kaWlwd0haU19DQlRQdGI3M19lQ3kyWEhnSVVMUHU2emtKTjNLSnV2Vl9QSE85Q0lqckpHek9YeXBiWWhEeVVBdWxLbmdQX2FTdTdoNVdDSzNSSmt6OEg1ZEFvTTlQajRfQ2YwaVllcTVicHNtNnZ2R1FRMzVDcWktSkFzY1hZb3lYS2pCU211eklrYVdqMzBuakFnTzhiNkFzX1lRQTdv?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 08:40:00 GMT",
-          "source": "Caixin Global",
-          "text": [
-            "Sales of conventional fuel-powered cars in China plunged 48% in November from a year earlier, as persistently high gasoline prices pushed the market share of new-energy vehicles to a record high.",
-            "Domestic retail sales of passenger cars fell 22.9% year-on-year to 1.72 million vehicles, according to data released Tuesday by the China Passenger Car Association (CPCA).",
-            "Sales of conventional fuel vehicles dropped to 470,000 units, while those of new-energy vehicles (NEVs), which include battery electric and plug-in hybrid vehicles, fell 5.8% to nearly 1.25 million units.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "In Depth: China’s Hybrid Export Boom Faces New EU Limits",
-            "Cover Story: FAW-GAC Deal Tests a New Path for China’s Auto Consolidation"
-          ]
-        },
-        {
-          "title": "China Targets Crypto in First Cross-Border Gambling Rules",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX29RRTU2OWRaeXJfampZWEUyRlQ3M2owWU5yV251YWplT05OTEJ2aU8tZ1VoYkY3VzNhU2htbjRiclRMc2ZqNlFuMUd1UWVJcDQ4TTBmZ0NuenZvRTEtWVZDcHpweFRrTGppUVpaVlZPT0g3RURaenZoWng2SUMxRjJqdUJkUzJoWjhaREdXcGVYYzhsZWJwLXk1MHJsenJPNHA5aHBVN21ZMkV0MW1tdlN3?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 08:33:00 GMT",
-          "source": "Caixin Global",
-          "text": [
-            "China’s first dedicated regulations targeting cross-border gambling will take effect on Jan. 1, bringing cryptocurrency transfers within the scope of oversight.",
-            "Published by the State Council, the rules cover the entire gambling support chain, including customer recruitment, marketing, technical services and payments.",
-            "The regulations target illegal settlement platforms, sham trade and transactions, cryptocurrency transfers and other channels used to move or launder gambling proceeds.&nbsp;",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "Cover Story: The Gray Market Behind a Cross-Border Investing Boom",
-            "Cover Story: Six Things to Know About the Fall of Cambodia’s Cybercrime Kingpin Chen Zhi"
-          ]
-        },
-        {
-          "title": "China Adds to Gold Reserves Despite Price Slide",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWnpYODVvNHNmc3dVU29YNU9EWUlTeHNWSVcyb0JXNW9HVy1BOVpFZTBIcDNGSVd3bzNJcFE3dGxVNzhsQ2ctX1FBd2VGd1E3UGRnUTItUEw5UVRrMHVwYWxrcXJ3NGtUN0lueDFPRmM0c2dNSGNuakF5WDRNb3BiZnV1WFVmMTh3NTkwbjhtSE5YYjlHcmE4M2NWbEZtRVh1ZHZfeQ?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 08:08:00 GMT",
-          "source": "Caixin Global",
-          "text": [
-            "China increased its gold reserves for the 25th consecutive month in November, adding 640,000 ounces despite a sharp decline in bullion prices, official data showed Monday.",
-            "Holdings reached 78.94 million ounces at the end of November, according to the State Administration of Foreign Exchange. The monthly addition was smaller than October’s 840,000 ounces. Cumulative purchases during the 25-month streak exceeded 6.1 million ounces.",
-            "London spot gold fell about 6.4% in November, dropping from around $3,880 an ounce to below $3,630.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "China Sets 70% Milk Self-Sufficiency Target for 2030",
-            "China Signals Steady Policy Stance for 2027 as Growth Outlook Diverges",
-            "China Names Vice Premier Zhang Guoqing as Shanghai Party Chief",
-            "China Faces Calls to Refine Offshore Trust Tax Rules"
-          ]
-        },
-        {
-          "title": "China’s Inflation Likely Eased in November, Caixin Survey Shows",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV3ctaFZnMVRrbW9KbEtkSVg2dXdZWExUOHZtZU9fdGE1UXBiekZYNDhJRjM5ZjR1c0JLMm9aM1BrdnNzcmJQMUlfQzhzRlNtWU10RFU5dGRQOS1MMzYzWTctWXR6Y003Y2JuNGZQQXB3WnlxWnMtQXVDRGxTUGNWYWNHNS0zTWNmdVkyOGs1eW9tN3JuY2xlNWFseG1URmsxV0NYUV9HN1hWNnhmSDlOcnNPeE5FaFU?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 20:58:00 GMT",
-          "source": "Caixin Global",
-          "text": [
-            "China’s consumer and producer price inflation likely eased in November as food prices weakened and global commodity costs fell, a Caixin survey of economists showed.",
-            "The average forecasts from 13 domestic and international institutions put annual consumer price inflation at 0.6% in November 2026, down from 0.7% in October, and producer price inflation at 5%, down from 5.7%.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "China’s Factory-Gate Inflation Hits Highest in More Than Four Years",
-            "China Inflation Accelerates on Global Energy Prices"
-          ]
-        },
-        {
-          "title": "ByteDance CEO Takes Charge of AI Model Division in Overhaul",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXFhaDJTZ21yU1BveGwxS0VTRU80ZnI0eVVBemJDV2FKMlE4WDd3RXZ3YTNZR2I0TEdwMFVDWlNZOVE2Q0FZdEpqazExaS0tTmNobkRKNHF5MWNpdFdSMGNRVVpzQnFHWVlrQ1BJdk0ycHJ5NUc1eFhWaVR5N1o5YjRQQnprekE4ZHhUZHl3YVlyWXVQTHZpXzQtcVJxeERXQ3RaQmJQWER0M3RIX2tZNUlrbFg?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 15:29:00 GMT",
-          "source": "Caixin Global",
-          "text": [
-            "ByteDance Ltd. said Tuesday that chief executive Liang Rubo would take direct charge of its large-model division in a reorganization aimed at strengthening its artificial intelligence business.",
-            "The overhaul shifts the company away from a business-unit structure, centralizing product strategy, engineering and algorithms across major services while keeping most product leaders in place. ByteDance said the changes would help its expanding platforms share technology and expertise as rapid advances in AI add to the complexity of its businesses.",
-            "Unlock exclusive discounts\n   \n  \n   with a Caixin group subscription — ideal for teams and organizations.",
-            "ByteDance Expands Personal AI Agent Push With Xiaodou Beta",
-            "Tencent, ByteDance Report Millions of Daily Users for AI Office Tools"
+            "Magna Ready to Help Chinese EV-Makers Expand Into Canada, China Chief Says",
+            "In Depth: Chinese Carmakers Push Deeper Into Europe Despite Rising EU Trade Barriers"
           ]
         }
       ]
@@ -518,6 +533,50 @@
       "status": "ok",
       "feedUrl": "https://www.sixthtone.com/rss",
       "items": [
+        {
+          "title": "China Uncovers 41 ‘Ghost Pharmacies’ at Single Residential Compound",
+          "link": "https://www.sixthtone.com/news/1019376/China Uncovers 41 ‘Ghost Pharmacies’ at Single Residential Compound",
+          "pubDate": "Dec 10, 2026",
+          "source": null,
+          "text": [
+            "Authorities in northern China’s Hebei province have identified 41 online pharmacies registered at a single residential compound but operating without functioning physical stores, a state media investigation found.",
+            "Dubbed “ghost pharmacies” for lacking physical storefronts, most of the businesses found violating regulations in the county had never sold medicines, instead selling food and health supplements online. Some used their pharmacy licenses to gain consumers’ trust, according to the People’s Daily investigation.",
+            "Online pharmacies have grown rapidly in China in recent years, enabling customers to order medication for home delivery. Regulations introduced in 2022 require online drug retailers to operate physical outlets.",
+            "Authorities in Linzhang County, where the compound is located, have revoked or canceled the drug retail licenses of more than 140 businesses over violations including a lack of physical stores, inadequate facilities, and failure to comply with licensing requirements.",
+            "Following a tip from a local resident, People’s Daily first identified 15 pharmacies with accounts on e-commerce platform JD.com registered to Building C in the compound.",
+            "Upon visiting, reporters found that more than 20 storefronts in the building were shuttered, with no signs or visible business activity. Property staff told the media outlet they had never seen the shops open, while nearby residents said they knew of no pharmacies there.",
+            "A local official later confirmed to the media outlet that the county’s drug supervision team had identified 41 online pharmacies currently registered at the compound, down from a peak of 60.",
+            "The investigation detailed how retailers often register ghost pharmacies by claiming they intend to sell only Class B over-the-counter medicines — under Chinese law, businesses retailing only these drugs can apply for and obtain a drug retail license the same day, provided they meet certain conditions.&nbsp;",
+            "Under Chinese pharmaceutical guidelines, regulators must conduct a technical review and on-site inspection of outlets selling over-the-counter medication within three months of granting the license. However, follow-up inspections don’t always occur, People’s Daily said.",
+            "In this case, the local official said the county’s drug supervision team had just three staff members, despite issuing more than 400 drug retail licenses since the beginning of the year. Local regulators acknowledged that some businesses had not been inspected within the required three-month period, according to the report.",
+            "In light of the incident, the bureau said it would step up enforcement and improve on- and offline oversight, as well as how it handles public complaints and tips.",
+            "Yang Fan, an associate professor at Nanjing Medical University’s School of Health Policy and Management, told People’s Daily that physical outlets serve as an important safeguard against drug retailers evading regulations, giving consumers a place to verify products, raise questions, and file complaints.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "China Is Falling for a Sport You Can Play With a Frying Pan",
+          "link": "https://www.sixthtone.com/news/1019377/China Is Falling for a Sport You Can Play With a Frying Pan",
+          "pubDate": "Dec 09, 2026",
+          "source": null,
+          "text": [
+            "What would you take from your kitchen to play pickleball?",
+            "At an indoor court in the southern Chinese city of Shenzhen, one player opted for a frying pan, another a pot lid. A third fancied their chances with a bright yellow plastic colander. Someone even brought a soup ladle.",
+            "“Every time the ball struck a metal pan with a loud clang, spectators burst out laughing,” says Chen Leyi, who organized the “Kitchen Cup” in late August.&nbsp;",
+            "The tournament, named after pickleball’s “kitchen,” the area near the net where players cannot volley, was Chen’s way of giving newcomers a playful introduction to the sport and to one another. Inspired by videos of similar games on overseas social media, Chen had each match decided by a single point.",
+            "“When I introduce pickleball to newcomers, I usually describe it as using an oversized ping-pong paddle to hit a lightweight tennis ball on a badminton court,” says Chen, who only took up the sport herself in January.",
+            "Less than a year later, the 33-year-old runs a club with more than 500 members, organizes weekly games that often fill up quickly, and has begun drawing players from neighboring Hong Kong.",
+            "Chen’s club is part of a nationwide surge in pickleball’s popularity since 2023, with the country’s sports authorities estimating that some 8 million people now play regularly.&nbsp;",
+            "That rapid rise is partly because pickleball is easier for beginners to pick up than established racket sports, says Huang Shundong, a coach in central China’s Hubei province. The smaller court makes the game less physically demanding, allowing players of different ages and fitness levels to participate, while the lighter, slower ball is easier to control and return.",
+            "“Racket sports can be addictive, and pickleball perhaps even more so than tennis or badminton because rallies tend to last longer,” he tells Sixth Tone. “Every time you hit the ball, you get a little rush of satisfaction.”",
+            "Around the country, courts have sprung up in converted warehouses and on former basketball courts, while shopping malls have hosted pop-up games where shoppers can try the sport. Some schools have even introduced pickleball in PE classes, and, this year, it joined table tennis and swimming at China’s National Fitness Games.",
+            "In central China’s Henan province, the former coal industry hub of Hebi now bills itself as the “city of pickleball.” Over the past three years, the city of 1.5 million people has built or converted more than 1,600 courts, most of them free to use. It hosts everything from neighborhood matches to international tournaments.",
+            "Nationwide, the China Pickleball Tour has expanded from more than 80 tournaments in 2024 to 1,000 across 99 cities this year, while Shenzhen hosted a stop on the PPA (Professional Pickleball Association) Tour Asia circuit in August.",
+            "When Chen first picked up a paddle, however, she was just looking for a healthier way to socialize.",
+            "When Chen left her job at an internet company last October, she decided to use her time off to get out of the habit of staying up late drinking and partying.",
+            "[continua sulla fonte originale]"
+          ]
+        },
         {
           "title": "Family Plan: China Lets Relatives Pool Medical Funds Nationwide",
           "link": "https://www.sixthtone.com/news/1019369/Family Plan: China Lets Relatives Pool Medical Funds Nationwide",
@@ -619,6 +678,100 @@
       "items": [
         {
           "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUjNFLXZYV3cwR20tc3R0U3JqaldQSXhiclR1TjZTcjlHZGZFNVFRV2RUTUtOUHItQWRuMUwtMkRTQ3lGUjM3M2lVYUpsY0JqY1Y4WU15MnM?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 13:25:56 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "12月8日上午，北方强冷空气自粤北南下。据广东省气象部门监测，截至9日6时，韶关有国家基本气象站24小时气温骤降13.2℃；韶关、清远、肇庆、梅州等多地陆续拉响寒冷黄色预警。短短几天，粤北山区便从宛如初夏的天气一步跨入深冬。",
+            "乐昌是广东最北的县级市，坪石镇与湖南宜章接壤。每逢强冷空气南下，乐昌的高寒山区往往最先出现雾凇与冰挂。天堂村马王殿、风子岩一带海拔在1050米上下，近年几乎年年见雾凇：2022年12月2日，这里迎来当季首场雾凇；2023年12月16日寒潮过境，山间枝草结满冰壳，连村民家的水龙头也挂起冰珠；2025年1月27日，马王殿山的雾凇更是吸引大批游客循迹上山。",
+            "实际上，雾凇并非降雪，需要低温与丰沛水汽同时到位方能凝结。气象专家指出，这两个条件本就相互制约、难以兼得，而海拔约1050米的马王殿恰好处于两者的交汇带，因而年年成景。",
+            "按气象学分类，雾凇分为晶状与粒状两种：晶状雾凇需在零下15℃以下的严寒中形成；粒状雾凇则在零下2℃至零下8℃、雾浓风大的天气里即可出现。粤北山地极少达到前者的低温门槛，冬季所见多为粒状雾凇。",
+            "与北方相比，南岭雾凇的成因颇具反差。吉林雾凇岛、黑龙江古纳温等东北赏凇胜地，严寒是现成的，关键在于冬季不封冻的水面持续蒸腾水汽。南岭山地则恰恰相反——冷暖气团常年在此交锋，云雾与水汽从来不缺，难得的是气温跌破冰点的那几个小时。因此，坪石的雾凇总是伴随强冷空气出现，一旦日头升高，便悄然消融。",
+            "东西绵延约600公里的南岭，既是长江与珠江两大水系的分水岭，也是中亚热带与南亚热带的气候界线。北方冷空气长途南下至此，锋芒本已减弱，翻越连绵厚实的山体时又被削去一层力道，岭南的冬天才得以相对温和。坪石地处南岭腹地，冷空气只要越过湘南，这里便首当其冲。",
+            "但山脉屏障也有拦不住的时候。回望2008年的低温雨雪冰冻灾害，许多大山被厚冰封裹，此后十多天里，被冰压断的树枝接连坠落，山林间响声如放鞭炮。对当地而言，雾凇是风景，覆冰却是实打实的考验。",
+            "气象部门预计，本轮降温过程的最低气温将出现在11日早晨前后，计划上山的游客需提前留意天气变化与路况，行经结冰路段务必放慢脚步，谨慎行走。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iZUhwaUJmRVM5TDlicDA2WmF5NF9yY1dLTTc0dGxvQzUwMVZGYnpWc21RRWZUTUlqQ1dTUzJFMEtmc3RNMnl0elNkMWNoR0o5bkN6OTA2WnU?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 13:25:56 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "最新发布的11月份先行指标显示，我国制造业景气略有回升，高技术制造业持续领跑，物流业、仓储业保持扩张，经济运行稳中有进、动能向新的态势进一步显现。",
+            "从制造业景气改善、高技术制造业领跑，到物流保持扩张、仓储需求回升，一系列积极变化勾勒出我国经济发展图景。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDZXpIQjVEN0hrOUVXTmxaU1ZIdHRIdHQ3R1FDLTREVVBJekJ3enBVejJBbDJKY3dxV241V2lKRVkzT0N1dDVmOUtmNmFuSm9MRm5hME1GcFY?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 03:37:00 GMT",
+          "source": "Huanqiu.com",
+          "text": null
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MTEZjdjBhYU1tMWJseWt6eTI2T1VhTlNlbkhETFdFMkhUbEpHTXlwWXhUV2RvVnpYd2tZWGhCbHNUZlpHY3ZDaFlEdDV0MFJIbHJ0RnNuUlg?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 03:37:00 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "以“效”为标尺，兼顾力度与精度，推动政策与改革协同发力，财政政策必将在推动经济持续向新向优向好发展中发挥更大作用",
+            "12月7日召开的中共中央政治局会议指出，“实施更加积极有效的财政政策”。相较此前“实施更加积极的财政政策”的表述，新增的“有效”二字备受各方关注。",
+            "财政政策强调“效”并非首次。2021年以来，从“提质增效、更可持续”，到“提升效能，更加注重精准、可持续”；从“加力提效”，到“适度加力、提质增效”……随着逆周期调控实践不断深化，“有效”的内涵也更加丰富。展望2027年，“有效”的落点主要在以下几方面。",
+            "会议把实施扩大内需战略和就业优先战略摆在突出位置，部署推动消费扩容提质、促进投资止跌回稳、加快建设现代化产业体系，做好民生保障、促进共同富裕等重点工作。2027年，财政资源会进一步向这些领域集中，既直接弥补需求缺口、强化逆周期调节，也厚植创新动能，夯实高质量发展基础。",
+            "2026年，中央财政设立财政金融协同促内需专项资金，组合运用贷款贴息、融资担保、风险补偿等方式，发挥财政撬动作用，把政策红利精准传导至真实的消费和投资需求上，数百万家企业、上亿人次居民因此受益。国家创业投资引导基金依托中央财政资金引领，逐级引导社会资本，带动民间资本投向硬科技领域。9月底还出台了居民购房贷款贴息政策，精准支持家庭购房刚需。政策协同，推动政府之手与市场之手更好结合，放大政策效能。这些探索起步有力，新的一年仍将持续发挥作用。",
+            "近年来，加强财政科学管理，成为提高资金使用效率的重要抓手。从中央部门试点到各地探索，零基预算改革压减低效无效支出，把腾挪出的资金投向发展紧要处、民生急需处；绩效管理体系不断完善，做到花钱必问效、无效必问责，推动财政资金提质增效；财政资源统筹和支出标准建设不断强化，坚持党政机关过紧日子……向管理要效益、向绩效要空间，新的一年相关工作还将持续加力。",
+            "对“有效”要求的一以贯之，体现了宏观调控精益求精的治理自觉。在财政紧平衡背景下，以“效”为标尺，兼顾力度与精度，推动政策与改革协同发力，财政政策必将在推动经济持续向新向优向好发展中发挥更大作用。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85ejBDbEVfdFIwYlFZYkliV0FDSlBBblhicTNMaEZqTUdHNzhmUkxaOS0xRUJ2MWlFcDNZYjFFQU5HZ2tZbVJJd2V4UWNBQmJPZ1p1bUhpNHY?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 01:41:10 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "造船业，是衡量制造业规模实力与技术水平的标杆产业。今年以来，中国造船业持续领跑全球市场，造船完工量、新接订单量、手持订单量三大核心指标全球份额均过半。临近年末，各大船厂依旧保持满负荷运转。",
+            "在上海长兴岛沪东中华造船厂码头，工人们正在对一艘液化天然气加注船的甲板管路、液货系统做最后的检测调试。液化天然气需要在零下162摄氏度进行保存，因此运输它的LNG船一直是造船领域的高端船型，建造工艺复杂、技术门槛高，被称为造船工业“皇冠上的明珠”。依靠持续的技术攻关与产业链自主完善，我国LNG船全球市场份额稳步攀升，从三年前全球交付量5%左右，提升至当前20%到30%。截至12月初，今年沪东中华LNG船已交付12艘，全年交付量有望达到14艘。",
+            "中船沪东中华造船（集团）总装二部围护系统主任 徐超：3号坞一旦建造完工，我们基本能实现年交付18艘以上LNG（液化天然气）船的能力，同时建造的LNG（液化天然气）船达到20多艘。",
+            "中船沪东中华造船（集团）总经理助理 王佳颖：到目前为止，我们今年新承接订单已经接近700亿元人民币。从整个手持订单来看，预计到今年年底，手持订单可能要近2000亿元。",
+            "在临近的江南造船厂内，工人正在检测用于超大型乙烷运输船的存储罐体，单个罐体就要长达39.9米、宽32米、高24.5米。在不远处的码头，已经建造完成的超大型乙烷运输船正处于交付前的紧张收尾施工中。超大型乙烷运输船属于高技术、高难度、高附加值的特种气体船，要在零下近百摄氏度的低温环境下安全储运乙烷。目前我国船企持续自主攻关，实现该船型从无到有的突破，市场份额快速跃升，目前稳居全球领跑位置。",
+            "今年以来，全球新船订单继续向中国船企集聚。前三季度，中国造船完工量5805万载重吨，同比增长50.7%。新接订单量17529万载重吨，同比增长163.2%。手持订单量39913万载重吨，同比增长64.8%。",
+            "当下全球造船市场的竞争，正从订单数量转向产品技术、建造效率等方面。中国船企在保持规模优势的同时，正向高技术、高附加值船型升级，国产高端船型加速出海。",
+            "在江南造船厂的码头上，一艘17.4万方LNG运输船正在进行交付前最后的工作。而它对面一艘9.9万方的超大型液化乙烷运输船已经完成了全部调试工作，船长和船员也已经进入工作岗位，即将交付船东，开启它的运货之旅。工作人员告诉记者，这艘船用于存储液化乙烷的罐体，采用铝合金制造，相比传统的碳钢罐体重量更轻。",
+            "记者了解到，高端液体货物运输船对围护系统的装配精度要求近乎苛刻，一块绝缘板的错位、一道焊缝的瑕疵，都有可能影响整船的低温安全性能。如今，中国船厂广泛使用智能装备和数字化管理手段，确保建造质量。",
+            "中船江南造船首席专家 胡可一：我们采用了智能化技术，采用机器人定位、机器人安装，我们在建造过程当中，采用动态的数据库管控。知道每一块板是哪个人安装的、什么时候安装的，每条焊缝整体的跟踪，保证整体的质量。",
+            "近年来，国际海事组织持续提高船舶能效和减排要求，使用LNG、甲醇、氨等替代燃料的船型正成为船东们的新选择。中国船厂也紧密跟踪造船业新趋势，进行了全面的技术储备。",
+            "中船沪东中华造船（集团）总经理助理 王佳颖：我们会在各种新型燃料类型的产品上加大研发力度。另外我们会在其他更先进的船型上，比如液氢的运输船、液化二氧化碳船等新产品上，加大研发储备和技术开发力度，以应对未来市场的不断变化。",
+            "挪威船级社大中国区合同前及研发经理 李凌：低碳转型不仅仅是带来一大批的替代燃料的新订单，从另外角度来说，替代燃料船舶本身的附加值更高，它也更容易给新造船厂带来更大的利润率。",
+            "今年11月26日，沪东中华为马来西亚国家石油公司建造的LNG运输船“森米兰公主”号提前7个月交付。目前，企业同时在建LNG船达到20多艘、手持LNG船订单57艘，舱容规模位居全球第一，生产周期排至2030年以后。",
+            "中船沪东中华造船（集团）总经理助理 王佳颖：2030年以后，会有大量的液化天然气出口终端建成，这也促使船东、租家来进行规模性下单。目前来说，2030年之前的交船位已经非常稀缺了。",
+            "从规模领先到体系升级，中国造船业正形成从研发设计、核心配套到智能建造的完整链条，国产高端船型正加速出海。今年1至9月，我国新接绿色动力船舶订单国际市场份额达74.1%，LNG、甲醇、氨等清洁动力船正成为订单主力。",
+            "制造业是实体经济的基础，是国民经济平稳运行的“压舱石”。今年以来，我国制造业韧性持续显现，新动能对经济增长的贡献稳步增强。让我们翻开今年的制造业“大账本”，看看制造领域的新突破。",
+            "今年以来，我国工业生产保持较快增长，装备制造业支撑有力。1-10月份，全国规模以上工业增加值同比增长5.3%。其中，10月份，规模以上装备制造业增加值同比增长10.6%；累计增加值占全部规模以上工业比重为37.9%，同比提高1.8个百分点。我国造船业三大指标持续领跑全球，时速400公里的CR450动车组完成设计定型，国产大飞机C919在中国航展获得超200架订单。",
+            "今年以来，高技术制造业引领作用持续凸显，新质生产力培育壮大。1-10月份，以高端制造、智能制造为代表的新动能，对规模以上工业增加值增长贡献超过五成。10月份，规模以上高技术制造业增加值同比增长17.6%，增速较上月加快2.3个百分点，为近5年来各月最高增速；工业机器人、集成电路产量增速都在20%以上。",
+            "与此同时，产业集群持续壮大，专精特新企业活力不断释放。最新数据显示，我国已累计培育96个国家先进制造业集群，覆盖高端装备制造、新一代信息技术、新材料、生物医药及高端医疗器械、消费品和汽车等重点领域。截至目前，我国已累计培育专精特新“小巨人”企业超1.9万家、专精特新中小企业超15万家、科技和创新型中小企业超60万家。",
+            "传统产业焕发新活力，新兴产业跑出加速度，未来产业布局抢先机。我国工业经济稳中提质，制造业基本盘更加稳固。",
+            "立足长期积累的产业底盘，我国制造业新旧动能接续转换，传统产业焕发新活力，新兴产业跑出加速度，未来产业布局抢先机。专家表示，“十五五”时期，要加快建设制造强国，壮大实体经济根基。",
+            "从整体格局来看，我国制造业增加值已连续16年位居全球第一，占全球比重约30%。装备制造业、高技术制造业占工业比重持续抬升，研发投入强度稳步提高，创新成果不断涌现，产业生态持续优化，专精特新企业快速成长，正形成龙头引领、配套协同、集群发展的良好格局。",
+            "中国电子信息产业发展研究院院长 张立：构建以先进制造业为骨干的现代化产业体系，是统筹发展和安全、提升全球产业竞争力的关键举措。不仅能够显著提升产业链、供应链自主可控水平，还能够推动产业向全球价值链中高端攀升，塑造国际竞争和合作新优势。其次，立足先进制造业技术集成度高、辐射带动性强的突出优势，发挥其对农业、服务业的骨干牵引作用，推动一二三产业向智能化、绿色化、融合化转型，加快实现质量变革、效率变革、动力变革。",
+            "在厚实的产业底盘之上，我国制造业呈现“新兴起势、未来突破、传统焕新”协同推进的态势。“人工智能+制造”行动深入实施，产业链协同能力不断增强。",
+            "中国信通院政策与经济研究所新型工业化研究部工程师 金晓庆：“十五五”时期是我国加快向制造强国迈进的关键时期，构建以先进制造业为骨干的现代化产业体系，要进一步加快新兴产业规模化发展，打造集成电路、航空航天、生物医药、低空经济、新型储能、智能机器人等新兴支柱产业，强化关键核心技术攻关。前瞻布局未来产业，推动量子科技、脑机接口、具身智能等技术产业化，深化科技成果转化应用。推动传统产业全链条升级，以数智赋能、绿色转型提升钢铁、石化、纺织等产业附加值，发展服务型制造新模式。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKc2tERko2SVVhenpMZ20xVDJGcHJ2bi12ZkJ1ODZDYWlvU0lDTk9HczJINGNoVU9tb0MzSVQ4U3VDX3lTUDNvcTdBR3EtNFlhdGU0dnBKc2k?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 22:39:47 GMT",
+          "source": "Huanqiu.com",
+          "text": [
+            "新华社里约热内卢12月9日电（记者周永穗 赵焱）亚松森消息：当地时间9日凌晨，受厄尔尼诺现象影响的一场强风暴袭击了巴拉圭首都亚松森及该国其他多个地区，目前已造成至少11人死亡。",
+            "当地媒体报道，风暴伴随着最高时速达100公里的狂风，导致当地树木倒伏、屋顶被掀翻、道路积水内涝，并在全国范围内引发大面积停电。",
+            "巴拉圭志愿消防队指挥官马科斯·阿尔马达在新闻发布会上介绍，遇难者主要分布在首都亚松森以及科迪勒拉省和中央省。大多数死者系因树木倾倒及建筑物垮塌遇难。",
+            "巴拉圭已宣布亚松森市以及中央省、科迪勒拉省、阿耶斯总统省、博克龙省和上巴拉圭省进入为期30天的紧急状态，这些是受此次风暴袭击最严重的地区。"
+          ]
+        },
+        {
+          "title": "- Huanqiu.com",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBManVGbmllZl92dXpsZXBXZjVtMDdkQUdRQTc2Yy12TVRLazQ2LUZiTGZtdWhwam5HcTJ3VjU0clJiaFpTMjlHVUIwODc4OGJoYU9ZcjdUZW8?oc=5",
           "pubDate": "Tue, 08 Dec 2026 11:35:51 GMT",
           "source": "Huanqiu.com",
@@ -631,62 +784,6 @@
             "9月3日，公安机关将该案移送通许县检察院审查起诉。时隔近25年，卷宗中部分原始材料纸张泛黄、字迹褪色，证人年岁增长、记忆出现偏差，原始证据核查固定困难重重。",
             "办案团队逐页研读陈年卷宗，仔细梳理当年的报案记录、现场勘验材料，逐一联系当年的目击证人，细致核验留存的原始伤情资料、就诊记录、证人证言笔录等，完整还原当年纠纷起因、冲突发展、作案全过程，加固证据链条。同时，办案检察官对照现行伤情鉴定标准，对被害人的损伤程度依法开展复核工作，最终认定其伤情为重伤二级。经全面审查，检察机关认为，于某某持械故意伤害他人身体，致人重伤二级，其行为已构成故意伤害罪，全案事实清楚、证据确实充分。",
             "10月10日，通许县检察院依法对于某某提起公诉。11月17日，法院经审理，以故意伤害罪判处于某某有期徒刑五年。目前，判决已生效。"
-          ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DaTFCcC1QTnVkcVlvNlZQcjZfVVVib19mcVZ6WFVock1oczZvMWxRTmpGaUNNdWZvOWVYMzNiNjVpeDN4VUF4VmpZQ09HYmQ3V0htTWd5OXA?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 06:45:44 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "12月7日，CM100货运无人机系统在第十六届中国国际航空航天博览会（以下简称“中国航展”）现场正式发布。",
-            "CM100最大商载10吨，货舱容积100立方米，具备短距起降能力，可兼容标准货盘、货箱，适应通用机场保障条件。该型机由中国航空工业集团与辽宁省、沈阳市政府组建运行的混合所有制高科技企业重明科技研制。当前，重明科技已与中国邮政、京东物流、辽宁通航产业发展公司、新疆通航签署采购意向及合作协议，累计意向订单规模超百架。",
-            "“CM100不是先确定一项技术再去寻找应用，而是综合考虑国家战略和市场需要之后形成的产品选择。”重明科技副总经理杨五兵表示：“从项目之初，我们就明确提出，CM100必须是一款客户买得起、用得起、用得好，能够持续创造价值、实现商业成功的产品。”",
-            "据杨五兵介绍，在产品定义阶段，研发团队立足存量市场对航空货运的商载需求和潜在市场的高时效物流需求，综合研究航空货物抛重比、货物适配性和不同运输方式的特点，形成商载10吨、货舱100立方米的产品定位，并与相关客户组建联合团队，将客户对装卸方式、班次衔接和运行保障的具体使用要求融入产品设计中。",
-            "针对货运场景需求，CM100按700米级起降能力设计，可在通航机场1200米跑道起降，降低了机场建设和使用门槛，提高了货运起降点的灵活性，进而可以减少两端地面接驳距离和时间，保障物流时效。在构型方面，CM100采用机头开门设计，机身采用规整的矩形截面，便于托盘装载和货物装卸。同时，该机具备“一键起降”等功能。",
-            "适航安全是产品进入市场的前提，也是商业化的基础条件。在材料、工艺、设备等方面，CM100研发团队尽可能选用成熟方案，以满足适航要求，提高验证和取证效率。",
-            "杨五兵透露，CM100研发团队按照7.5万小时、25年的使用寿命目标开展正向设计，统筹考虑运行和维护成本，提出将吨公里成本控制在有人驾驶货机成本的一半左右的目标，将结合具体航线、载荷水平、使用频次和保障条件，通过后续验证和实际运营逐步检验。"
-          ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHMDNuWFgtWGh6UzFkTHZoXzBoMU8tX3hkdEl2eF9PY0Z2N09XU3g2MjJ0YWtMTXBTdE5oX01jVzVGdTNGRlZ6TFVsdjh6QVR0WHotS1hLcnI?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 03:40:58 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "中餐成功列入人类非物质文化遗产代表作名录，非遗美食有了更大的发展舞台。12月6日的《“中餐”入遗 江苏上菜》系列报道，带我们一起走进市井街巷，看江苏如何以文旅融合、标准升级为抓手，推动美食非遗创造性转化、创新性发展。",
-            "中餐列入人类非遗名录，徐州伏羊食俗作为82个子项之一，走进大众视野。打卡非遗风味，成为彭城新风尚——全城四千三百多家羊肉汤馆烟火升腾，迎来客流热潮。",
-            "徐州市民田女士说：“咱们那个伏羊食俗申遗成功了，就感觉非常的自豪，想来感受一下咱们这个现场氛围。”",
-            "伏天食羊、慢煨羊汤，是流传于苏鲁豫皖交界、惠及上亿民众的古老食俗，承载着顺时取养的传统智慧。彭祖伏羊节已连续举办二十三届，持续活化市井烟火间代代相传的食养之道。吃伏羊不再只是节气食补，更成为淮海大地欢聚叙情、夏日社交的舌尖盛会。",
-            "徐州烹饪协会秘书长马贺说：“2026年在伏羊节期间，也就是7月份、8月份，专门到徐州来吃羊肉、喝羊汤的，有150万的游客。”",
-            "不时不食，是中餐知识体系里根植于时序气候的美食密码。老字号顺着节令走，培育出属于年轻群体的全新食俗与消费风尚：清明时节，南京绿柳居准时上新青团，成了年轻人迎接春天的仪式感；樱花盛放，无锡三凤桥推出樱花酱排骨、春樱开花包，把一口“无锡甜”做成可以带走的春日文创。老味道，就这样长出了新的吃法。",
-            "无锡三凤桥食品市场营销部部长阮秋晨说：“我们也希望通过打造越来越多年轻人比较喜欢的周边，让味觉能够演绎成一种情绪上的表达。”",
-            "淮安河下古镇古文楼非遗研学项目负责人刘婷婷说：“作为非遗研学体验点，我们让游客亲手参与汤包从揉面制作到蒸制的整个过程，实实在在感受美食非遗背后的门道。”",
-            "从“吃一口”到“做一次”，江苏首倡“无限定空间非遗进景区”，把早茶文化、运河食俗织进旅游线路，非遗市集、研学点位嵌入景区街巷。美食非遗成了游客旅途触手可及的文化体验。",
-            "南京大学文化与自然遗产研究所所长、教授贺云翱说：“江苏的中餐非遗活化做得很有代表性，不是简单保护起来束之高阁，而是依托新场景建设把美食非遗变成可体验、可带走、可传播的内容，贴近年轻人，融入老百姓的日常生活，这正是创造性转化很好的实践。”",
-            "口耳相传的手艺，如何处处一个味？江苏把经验写成规范：《镇江锅盖面制作规程》明确参数，行业标准建立追溯，手艺有了刻度。200余家门店接入5G物联网，制作可视、工艺可控、后厨可溯——一碗面，从师徒相授走向标准化、品牌化。",
-            "镇江宝堰面制作技艺非遗传承人胡仲华说：“镇江锅盖面讲究的是跳、漂、熬、浇四艺，面粉和碱水的配比，竹杠压面的力度和酱油的调配，过去都是师傅手把手教给我们。”",
-            "镇江市锅盖面协会会长刘斌说：“我们行业协会和高校实验室联合研发编制镇江锅盖面地方制作规程和技术标准，把老师傅的经验转化为稳定可控的生产参数。”",
-            "从时令食俗的活力释放，到旅游与美食的深度融合，再到标准体系的托举护航，江苏以中餐申遗成功为契机，在守正中探索保护与发展并行之路，让千年饮食文脉，在产业沃土之上生生不息。",
-            "（荔枝新闻中心记者：韦伊 刘妍 刘洋 毕然 李志阳 孙浩瀚/编辑：高若婷/供片台：徐州台 淮安市新闻传媒中心 镇江台 无锡台）"
-          ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zSmYtaURSZWV3R0VUbnNsYndubl9PZUJjS2hQR1VjZHp5T29wMF9rdFZLU296X3NZS0tac0NFUjAzVTdvQUh0ZzFmQlg5SFEzY19vaG40QkE?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 23:25:46 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "16岁的青青（化名）每次洗澡都必须按固定程序：头部抓200次、脖子揉200次、胸部搓200次、每条腿搓200下、每只脚搓300次，洗一个澡没有1个半小时完不成。忍无可忍的妈妈带着他走进宁波大学附属康宁医院情感障碍中心张宗凤医生的门诊。",
-            "青青被诊断为强迫症。张宗凤告诉青青妈妈，孩子所有听起来近乎荒诞的“怪癖”，其实是强迫症在作祟，而强迫症的背后，常常是说不出口的情绪困境。",
-            "“强迫症的核心特征，是患者明知某种想法或行为不合理，却无法控制。” 张宗凤说，在她的门诊中，像青青这样的患者并不少见。",
-            "27岁的小陈（化名）就是其中一例。他不停地买东西，一个男的却买很多防晒霜、粉底液和各种化妆品，装了满满一柜子；每次出门涂粉底、防晒霜必须涂五层，把整张脸涂得白白的；他还老怀疑被其他人删除了微信，每天捧着手机一一验证，每个微信朋友必须验证100次；洗手也一样，每次必须洗10分钟，每个部位必须洗30下。",
-            "40岁的王女士则表现为“购物强迫”：她家境优渥，婚后未育、不上班，爱上网上购物后，从生活用品买到黄金、水晶，几天不买就无所适从，一买就是几千元。丈夫与她多次发生矛盾，她曾将手机上交给丈夫，过后反而变本加厉。",
-            "这些“怪癖”并非凭空而来。张宗凤表示，小陈和青青的反复涂粉底、反复验证微信、反复洗手、按程序洗澡，属于强迫症中常见的强迫行为；王女士则存在明显的购物强迫。这类行为往往与焦虑情绪、完美主义倾向、家庭环境压力等因素有关，表面看是“怪癖”，实质是情绪问题的外在表现。",
-            "以王女士为例，她与丈夫交往不久便成婚，婚后才发现两人三观不合：她从小生活在城里，追求生活仪式感和小资情调，丈夫出生于贫困农村家庭，很难在情感上产生共鸣；她与婆婆关系不和，种种原因导致她不愿意生育孩子，更加剧了家庭关系紧张。",
-            "时间一长，她只能自己寻求情绪载体。小陈和青青的反复清洁、反复验证，同样是在用一套刻板的“程序”对抗内心的不安。",
-            "“强迫症并非不治之症。”张宗凤提醒，反复洗手、反复购物、反复验证、反复清洁等行为，如果已经影响到正常生活、工作和人际交往，且自己无法控制，就应警惕强迫症的可能。家人不要简单斥责为“毛病”“矫情”，而应多关注、早识别，及时陪同患者到专业机构就诊。",
-            "强迫症通常需要药物治疗与心理治疗相结合，必要时辅以家庭支持，帮助患者逐步打破“越焦虑越重复、越重复越焦虑”的循环。早识别、早干预，多数患者可以得到明显改善。"
           ]
         },
         {
@@ -714,36 +811,6 @@
             "另据了解，灵境星座作为太空人工智能基础建设工程，将智能模型、在轨计算、星间互联深度融入系统顶层设计，打造原生智能遥感星座。首批9颗卫星计划于2027年发射，开展在轨验证与示范服务，后续逐步拓展组网。中国四维方争表示，星座建成后，将大幅压缩观测响应时效，提升重点区域重访能力，面向行业输出可直接用于业务决策的研判结果。",
             "“目前，卫星应用正加快从‘工程交付’走向‘服务供给’，建设自主可控的天基智能基础设施，是航天技术服务国计民生、支撑数字中国建设的重要方向。”汪少林表示，未来中国航天将以开放架构汇聚产业链力量，把天上的能力做成地上用得上的服务。"
           ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlTVFWM0Z3MzFtd3JwWThDcENZR09FVExEUmVvYjNKRzMyTFpvbFB1V0VYc1NBLWExd2RyRllPR0IwNVhJRXM5Yi1jNDVSSHFqY0xzZXJyRno?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 19:53:44 GMT",
-          "source": "Huanqiu.com",
-          "text": null
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvNWdYMDhKLVN5SUV3V2RJTjJaSGlSQ1YwOEppaVhfOGl0eFhVd2drMDFTNTVZM1RCQzhfeVA3eTFadFo5X2dweDcybWZqZFZPdFNfN05CMA?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 19:50:46 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "记者12月3日从广西师范大学陈泽柠课题组获悉，课题组在广西桂林市阳朔县进行爬行类动物实地调查研究中，发现爬行类蛇亚目脊蛇属新物种“范氏脊蛇”。相关研究成果日前发表在国际学术期刊《动物分类杂志》上。",
-            "论文共同第一作者兼共同通讯作者广西师范大学生命科学学院2024级硕士研究生陈慧玲介绍，脊蛇是一类体型较小、无毒、具有隐匿性和半穴居或穴居习性的蛇类。它们对湿润环境依赖程度较高，主要生活在山地森林的地表及浅层土壤环境中，以夜间活动为主。研究团队于2025年6月及2025年7月在阳朔县进行实地调查期间，采集到两号“范氏脊蛇”标本。",
-            "“范氏脊蛇”是闪皮蛇科脊蛇属的一种小型无毒蛇。它的鳞片排列十分特别，背部有二十多行鳞片，越靠近腹部，鳞片越大、越光滑，尾巴下方的鳞片则像小瓦片一样排成一列。经形态学和分子系统学分析，该种确认为爬行类新物种。",
-            "这一新种的发现不仅丰富了我们对中国南方脊蛇属多样性的认识，也凸显了在喀斯特生态系统中持续开展生物多样性调查的重要性。（记者林凡诗）"
-          ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RZk84Ny02aFVsQTBmREo0MHdkX09mYVUwSDgyZjhOaHNndF9mclR5dFBfdnJva0g3UUFnUlZGVVVzby1tQURsNXlkbmljWTNOdFZuX1o4bi0?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 15:01:05 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "记者今天从市场监管总局了解到，2026年前10个月，我国共批准发布国家标准物质1028项，累计批准发布国家标准物质突破2万项，国际计量互认能力稳居国际第一梯队，为科技创新、生态环保、食品安全、医疗卫生等重点领域高质量发展筑牢精准可靠的计量根基。",
-            "标准物质是开展化学分析、生物检测、食品安全等检测活动必不可少的“标尺”与“砝码”。我国标准物质体系紧扣国家战略、聚焦民生刚需，覆盖领域持续优化。从累计存量看，标准物质体系已形成规模化供给能力，环境、医疗、食品、工业等领域常规检测标准物质需求基本得到满足。本轮新增标准物质重点聚焦工业发展、生态环境、公共卫生、食品安全四大核心领域，全面夯实各行业量值溯源基础，有力支撑制造业产业升级、生态环境治理、食品安全风险管控和公共卫生民生保障工作，实现计量精准赋能实体经济与社会公共服务。",
-            "下一步，市场监管总局将进一步优化标准物质批准流程，引导急需领域标准物质研制，持续提升高端和稀缺标准物质自主供给能力，深化标准物质国际互认，强化全链条质量监管，推动标准物质体系在规模扩容基础上实现质量跃升，更好发挥计量基础支撑作用。"
-          ]
         }
       ]
     }
@@ -753,157 +820,131 @@
     "feedUrl": "https://news.google.com/rss/search?q=China%20-site%3Anews.cn%20-site%3Aenglish.news.cn%20-site%3Apeople.com.cn%20-site%3Apeople.cn%20-site%3Anews.cctv.com%20-site%3Achinadaily.com.cn%20-site%3Acaixin.com%20-site%3Acaixinglobal.com%20-site%3Athepaper.cn%20-site%3Asixthtone.com%20-site%3Ahuanqiu.com%20-site%3Aglobaltimes.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
     "items": [
       {
-        "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 16:05:25 GMT",
+        "title": "China says it will aim for more balanced trade, as another Trump-Xi meet looms",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 20:16:22 GMT",
         "source": "Reuters",
         "text": null
       },
       {
-        "title": "China’s Hidden Cyber Risk",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jNTRzcXV5QWxSQUJhaHVKa2U3QjdiVU9Dd1JvWlZ1WEJFLWpKSUZGa081cHNOMGtVaEwtU1NEN05pekNGZnRHR3RMS0NOQXZ2RmxGN1hITEZBR2poLURyWE9OQjdXZ3otb05sY0JR?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 15:36:18 GMT",
-        "source": "Foreign Affairs",
+        "title": "Trump Says US Will Extend Its Trade Truce With China",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnJhRVE0RWM2d3AyMnVWa01GNGdZd09jNU1hQ20yUmlmZXh3VDA0OWtid0RYcEcxanIzMkpmYUl1cnVuSjVLVUNOSzlxZWcwYTUtbXpybDBCUmVubTBJMG0taEZDRktlN3hXVHBHZEQzWTRfWE5KZGFRMW1OWk8zYUhaR2otMFMxbnhpdTFCbzE2UUNsTlo1WFdoY3l4eXc1RXpOMVhB?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 20:07:47 GMT",
+        "source": "Bloomberg",
+        "text": null
+      },
+      {
+        "title": "Huang tells lawmakers Nvidia to tighten controls on China's access to AI chips",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 19:41:28 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 19:00:09 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Trump says US will extend trade truce with China",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 18:48:06 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Trump says he spoke to Xi about killing of Chinese immigrant chef",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnB0RVpjUXpxbnJPQzQtYkxXaC1fWmhMb3M3bVpVQUdVVGEycl9DRTkyWVlDZjZFaDVkdG9DZDNUVkVlcjJaMFpVSnh2WHktVDNTOWladVFEX2gtM0FySkp0bW01M25ORlg0ckhIdE1aTjg2cmc3VHhwWm92c0txQlV1dVluVEJiSHlhN25hZmxZT2ZrOERMWGVLSUhNV3RsQ3lEYTVsYw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 18:14:30 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Maserati seeks revival with Chinese partners, additional models and new CEO",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc01lRGtOUzFIWHhiSV9hMkVqS0t4bFJaT0l3UHAxMTNoWms1WjdxbGNPRmk4NV8yTDZJU29XV0o5aUQ4dUI0NlVaMHNQZlU2YzRKam41aUlEX2xQNmYzbktBbVpCbkNNN3VONUdIcTMxVnNyZlZqQkZtQlVyX1pFSjJEOVVSZ216d0xoU2IyMWZtMnNRMFpCZm5mNlhyLXNYcUFEZ0Yxeml6RXlfWjBRbzRod01VRF9Db3czVHFSSWxrcktwc2s1bFFfcFU0NFdwZ2s5dWxmLXNlYTBVYUE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 17:05:13 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Trump says US will extend trade truce with China",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGc2OS1EbXpQWWFvX3ZGQlczODRDYlhKcGtnQlJwRFBNNlJIMkw1YWZPTXlYX3BYd3lkSnY1emdFeGgtMmtGcmxILU5US2RlLTVHSWtzbGdVbFZzMzdDejFSdFJ2YlBaUzRldUtsRmVzTUx1a2s0ODFhM0wzZkhpdF9QTnV3NWF2MGRLZkYzdDFLYi1j0gGaAUFVX3lxTE0tbFZHVDZ0LWtWb1R3djhoUlBVNWp0T2RhaDZwRE9ZSHdfYW8tYnY4Wm9ET0JFZ01JRnQxeTd1VFMyaEhfQngzOW5NdEtJWUN1NWlqSndsUUo3RVNpM3RFd1hNQlk1Ynl3N0I1TGdlYTM4M2RWb1FtV1FSTkp0bVdNd0UyZDNsTW5nd3BOcktlcnBENTdibmJIeUE?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 16:57:48 GMT",
+        "source": "Al Jazeera",
         "text": [
-          "EUGENIO BENINCASA is Senior Researcher in Cybersecurity at the Center for Security Studies at ETH Zurich.",
-          "MEI DANOWSKI is Founder of Natto Thoughts, a strategic threat intelligence firm.",
-          "ADAM SEGAL is Ira A. Lipman Chair in Emerging Technologies and National Security and Director of the Digital and Cyberspace Policy Program at the Council on Foreign Relations and a Distinguished Visiting Fellow at the Hoover Institution.",
-          "Beijing’s Hackers for Hire Complicate AI Cooperation With America",
-          "Eugenio Benincasa, Mei Danowski, and Adam Segal",
-          "As the United States and China discuss high-level artificial intelligence cooperation, a new danger has emerged: systemic cybersecurity failure. In just the past few months, AI models have uncovered thousands of previously undiscovered vulnerabilities in hardware and software, including critical security flaws in PHP, a programming language that powers about 70 percent of websites, and Java, the software platform underpinning the operations of about 90 percent of Fortune 500 companies. AI-powered tools are also increasingly able to carry out multistage cyberattacks autonomously, prompting some industry analysts to warn of a coming “cyber-apocalypse,” in which countries, criminal groups, or individual hackers could use AI to overwhelm computer systems worldwide.",
-          "Chinese leaders appear to be especially concerned about the use of AI to find vulnerabilities and carry out cyberattacks. Beijing is sensitive to the possibility of a destructive or disruptive attack on critical infrastructure, including China’s financial system or its energy grid, and it worries about the reputational damage that the country would suffer if criminals or other malicious actors used Chinese models to attack targets abroad.",
-          "But despite China’s powerful controls over its Internet, Beijing does not always have a full picture of what these actors are doing or have the ability to stop their activities. Over the last decade, Beijing has created a competitive ecosystem in which private “hackers for hire” conduct cyber-operations for the country’s intelligence and police agencies and for its military. China incentivizes firms to conduct a wide array of cyber-activities that align with state interests, including digital espionage, online influence operations, and surveillance of dissidents. Relying on private contractors has improved China’s cyber-capabilities and given Beijing some plausible deniability for cyber-operations if an attack is traced back to China or a hacking attempt goes wrong. But it also means that even if China and the United States both decide that they want to address cybersecurity risk, Beijing’s control over its own cyberspace will never be complete.",
-          "[continua sulla fonte originale]"
+          "The United States will extend a key trade agreement with China that was set to expire January 10, leaving in place an understanding over tariffs, and the trade of critical minerals and AI chips.",
+          "“We’ll extend it, yeah, we’ll do better. They’re going to buy a lot more soybeans and other things,” US President Donald Trump said on Thursday, speaking to reporters in response to a question about the truce.",
+          "Trump did not give any details on how long the truce will be extended for.",
+          "The truce was reached in Busan in South Korea last year. Under the agreement, the US slashed tariffs on Chinese imports while Beijing agreed to ease restrictions on rare earth supplies in return.",
+          "The US and China have extended the trade agreement in the past as well, in an effort to stave off tensions that began almost as soon as Trump took office and blamed Beijing for a list of issues ranging from the flow of fentanyl to a shortage of rare-earth metals. Trump at one point threatened to levy 150 percent tariffs on China.",
+          "Trump’s latest announcement on extending the trade truce comes before a planned meeting with Chinese President Xi Jinping at the Group of 20 summit scheduled for Monday in Miami, Florida. That meeting will be the fourth between the two leaders this year.",
+          "Last month, the Trump administration announced a new round of tariffs against more than a dozen trade partners, including China. The tariffs would hit China the hardest at 20 percent and would add to the 25 percent already in place from Trump’s first term as president.",
+          "Washington has accused China of industrial overproduction. More recently, it has raised concerns about a global race to develop AI. The Trump administration has justified a number of policies around AI, including limiting exports of certain chips and a reluctance to regulate AI, by saying the US is locked in a competition with China over who can develop the most advanced technology around it.",
+          "This week Jensen Huang, CEO of chip maker Nvidia, is set to return to Washington, DC, for questioning by US lawmakers over his affair with a woman suspected of having ties to Chinese intelligence, claims that have been denied by Beijing. Huang resigned from his role after reports on the affair emerged but was reinstated by the board 11 days later after Trump intervened.",
+          "Trump also said he would be looking at a new bill passed by the US Congress aimed at disclosing more evidence in the case of the late convicted sex offender Jeffrey Epstein.",
+          "Congress passed the Epstein Transparency Act II earlier this month, and Trump told reporters the law was a waste of time and a distraction from other important issues. Trump has the option to veto the bill, but it can be overturned by a more than two-thirds vote by lawmakers as well."
         ]
       },
       {
-        "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1VYdm9zSmxPVUhNRVYwSWFhOW1MaWdMWHRmR1JJWkVwdlJiWDM2dWlNWTVwbWprRlhRT3pBQ29rTDNnQkxzQ1hyMm43S2pHalJ3ZGRHWjk2c09FUWw4ZWluODZsODMxR1BicEZudDhRcmRTZFdTNEIyRGlJRVdtdWMtMVdWdEl4VzE3U0IyRm5vcmNycWI4NTZETkxpd3h3OGpNM2hsVm4yRlRkNTIxU0t3?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 15:17:20 GMT",
-        "source": "WSJ",
+        "title": "Trump says US and China will extend a trade truce set to expire Jan. 10 as he prepares to meet Xi",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 16:55:00 GMT",
+        "source": "AP News",
         "text": null
       },
       {
-        "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 14:45:53 GMT",
-        "source": "Reuters",
+        "title": "Trump Says He Called Xi About Killing of Chinese Man in New York",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3hYYXZVQ3BvYlR1UXFpV3ZNX0NhNjg1RXFlQ1VXdlhpLXlNdEZZZVZZUUxkUUsxZUM3Vkk0Vlo2d3NyaXpLSVZDaFhjQWhWMVdKNDlKOXQ3V3ItY3ptZlZxaDFwaEJ6V1VROVltd044LUpDMnRQUjJCa0xXUnFGQ0Qwc2RibzFUejkxRlRva3kwVXQ5aG1leVNkWWF2VTJXUzh0NFRrbDVVUnYtb19ZeFJzd1ladw?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 16:44:59 GMT",
+        "source": "Bloomberg",
         "text": null
       },
       {
-        "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2NlbE5VQ3hPVU1kdFYzQU81cGZvaWVYNUNBUFZRNF9GNFVTaXVsWHdrTk5QcUpjS3hpYW5sOHpCTDYxZXVsTHFINHhFX1BqNXhyeXFOX2x4QW5nbnQzbGpKWkRWQ3Q4aTNiRldtekNxY29BTE1BWkRhNU9OcWZtYUxmMmE1a182elI2QjhOZkFUM3FGS2R0bVdjSdIBoAFBVV95cUxPSHNKRUNxdVBJRHJTVnZaR0xNNHJxSkJxelRHbWEyY0tUMjFwdmgtS3BEdF9aaWhpMjJDakoyZmRvenhqQ09hekdvckZTV0ZQOWxzWHp6TXlxZzhIbWc1NU1WUGh6Z1N1NjdtNENIUmx5WUtsa1AzOUJvUXZ6aGNwUTRqaGlFaW9PZHFCbWJzal81bEdoejE0QTh4ckUyci1J?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 14:37:50 GMT",
+        "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iTVB5ZUFDSFFJQ3cxcllQY2NWVDZvakZmazlBUU5zVzN5QXBZSVRHeW9GUWVOclJGcHJCSzFtclc4REp6ekRNVHpuTkVwbnlFOW85OEhvZUlrbndGZWgyVmRSdXlZcmI2ZWtZd0dGeGo4RFRwU0trWjRR?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 16:44:48 GMT",
+        "source": "The New York Times",
+        "text": null
+      },
+      {
+        "title": "Trump says US to extend trade truce with China",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QUHd5eVdwNGhTWDJxUVhpVVJTX1BQMG4yc2pmbHFhUVVBaWdtamt1T3NNSXl2cU9TR3YwZWhlY2lGbWV5T2xabDFoVURCSV9NTUF5dE5PRHpBZ21uVFhJcEFKdXRaUHU0Ym5tbzNIRUVqLWJxd3ZTLUIwWDFfQQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 16:08:00 GMT",
+        "source": "Politico",
+        "text": null
+      },
+      {
+        "title": "Trump Says US Will Extend Its Trade Truce With China",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TZnM1SmZxX045MHN6SkdJUlNMZHJFR0JIRTdMTGJyN0pYNGZPV1RHZnN0N2FTekVYOWM4NlgwSTdJRDBvRlBBQXNWVzQ1WWtSRW4yM0tR?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 15:38:22 GMT",
+        "source": "YouTube",
+        "text": null
+      },
+      {
+        "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTdYWlNrOTVSdzNWeDhTeG5HNU1nLTdid2lfaC1zcGJfLTFuZ3NjU1BzTHIyM1JJU2RrRF9jSVpadHYyOHU2Z1ZrdDBrUDF3SVlFaDN4b1pibmNUcVJLMTJJRnAyRllCN0ZwcllrT3NQQUY2cEhlM0w4cG5TR2h3TU9UQ0d5QlR4bk13MDhwSVRrc2lSUklBcmJWOVJ4R19pNDZjd9IBqgFBVV95cUxPSC1lRG00aXgtSWlsWjJuT0oyTTFaWUszSjBGd0ZWMzZoc21rNnFJUmdLV3ozUzBRMkJvSWNYQ3pRRkNTRUhMTzVvZVIwcDI5OW9FVHdBZXBxOGJSWkp5RDdhMVQxY0NPeEhBZjhUaHlZYjFQVXphY0E0WGZMdXpKNnJwTFM2ZVNIeXBlU3lDaG9mbXZ3QVZQVEI4TkIwOVAxSzBnLWNackQ5UQ?oc=5",
+        "pubDate": "Thu, 10 Dec 2026 14:59:50 GMT",
         "source": "CNBC",
         "text": [
-          "House Intelligence Committee Chair Rick Crawford, R-Ark., said his panel plans to dig into whether Chinese espionage efforts targeting Nvidia jeopardized national security when CEO Jensen Huang returns to Capitol Hill on Thursday for a classified briefing.",
-          "\"We're dealing with a national security asset when we're talking about these types of chips, and getting after this problem set, the level of involvement, or access to, or exposure to potential Chinese espionage ... those are questions that need to be reserved for the classified space,\" Crawford told CNBC's \"Squawk Box\" on Wednesday. \"So it's not our intention to rehash what's already been said.\"",
-          "Huang's appearance before Crawford's committee will come two days after the Justice Department unsealed charges against a Chinese executive who allegedly worked on behalf of Megaspeed — the Singapore-based company at the center of the scrutiny involving Huang — to divert high-performance computer servers containing Nvidia technology to China.",
-          "It also will follow reporting from The New York Times on Tuesday that multiple Megaspeed executives in addition to Alice Huang, with whom Jensen Huang admitted having an affair, were in contact with China's top intelligence agency. The paper cited U.S. officials familiar with American intelligence reports.",
-          "Huang's appearance before Crawford's committee will be his third time before congressional lawmakers in just over a week.",
-          "The Nvidia CEO sat for roughly 12 hours of closed-door testimony before the House Foreign Affairs and China Select committees on Dec. 1. Two days later, he appeared before the Senate Banking panel, where lawmakers from both parties hammered Huang on his relationship with Alice Huang — a suspected Chinese spy — and the diversion of Nvidia's chips to China.",
-          "Lawmakers have expressed frustration with Huang's apparent lack of recall in his earlier appearances before Congress. He told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know\" more than 120 times, according to the 253-page transcript of his Dec. 1 testimony.",
-          "Huang, who in November resigned and then was reinstated as Nvidia CEO within weeks, told lawmakers that he had \"made serious mistakes in my personal life,\" but said he hadn't seen evidence Megaspeed had diverted chips to China.",
-          "No public transcript from Huang's classified hearing will be released and the panel does not plan to release a summary, a committee spokesperson told CNBC.",
-          "Crawford told CNBC on Wednesday that his committee would build on Huang's transcribed interview with the House Foreign Affairs and China Select committees \"in ways that maybe the members on HFAC and China Select didn't have the information that we have and don't know necessarily the questions to ask.\"",
-          "\"And so the context is different, and so the questions will be different. And I'm not going to disclose those lanes that we're going to go down because ... just a mere question might be enough to raise national security matters,\" Crawford said."
-        ]
-      },
-      {
-        "title": "ASML warns on US bill that could curb its China sales",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 14:09:57 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc0FyMzRaWnpiOXI5TkN4RXFoN2xYLXVkMkU5aXNlN1dPSkVXRjFWcDRHbng0MWNpYWVzeEZJYWc2bVFFSUMxTmRnQURNMUZpa3NnMjFVSl9DSURuSkstZEZGMWUtemY1NXBVc2RDUUM0elpKU19KZ3J2dkxSbFRvVV9vUFlQTjJRNVVCbElxb25Mdmw1eWc?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:54:00 GMT",
-        "source": "The New York Times",
-        "text": null
-      },
-      {
-        "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbnhsczV4VENOZUNLSUk1b2dPUndaa3VtRDR0UGJRaHhlOG5XSG9zVHZrNHJiS3dKNkFMQzA4VVVBX2hoQllNdWZkWkd5clhmekRtSlUySXQ1VVVoVUdZejdGa1lURHBERVNKUEZzOFlPV1dBN0ZEZDlibklLQ25kVzJBRERFYldTX3B4OE04cXZiUGNySEdEV1BHSUVqMlgxSVZqUXQxSHNPQUk?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:41:00 GMT",
-        "source": "The Guardian",
-        "text": [
-          "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says",
-          "An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has found, adding to concerns about the proliferating use of the technology among “bad guys” intent on causing hacking havoc.",
-          "Kimi K3.1 Pro – a model released by the Beijing-based company Moonshot AI this autumn – performed just as well at hacking into a simulated business network and a vulnerable website as Anthropic’s Claude Mythos, a model so powerful that the US government banned its export for a while after it was launched in June. Under testing on a cyber range – a simulated environment – Kimi did not refuse any of the researchers’ hacking requests.",
-          "Unlike Mythos, which is subject to strictly controlled access, Kimi is an open-weight model. This means hackers can run it on their own systems and, once released, its safeguards can be removed and it cannot be recalled.",
-          "One risk of open-source systems was illustrated last month when Artex, an open system that uses AI models to test cyber defences, was reported to have been involved in the recent attack on the UK welfare systems that left millions of benefits claimants unable to access their accounts for six days.",
-          "“Our results indicate that the capabilities at the frontier in June 2026 are now openly available,” the AI Security Institute (AISI) said in a report that noted Kimi was the first open-weight model to reach this level. “On our ranges, an open-weight model can now autonomously attack small, simulated networks with baseline security controls, including working around real-time antivirus.”",
-          "The leading US models are “closed”, which means they have to be run through the systems and datacentres of companies such as OpenAI and Anthropic. Claude Mythos models are only available to vetted organisations through Anthropic’s verification programmes.",
-          "Most of China’s leading models – including DeepSeek, Qwen and GLM – are open source and tend to be significantly cheaper to use than the closed-source models provided by the big Silicon Valley firms.",
-          "“This is quite significant,” said Jake Moore, an adviser at the global cybersecurity firm ESET. “Hacking capabilities are now downloadable in an AI model that can’t be controlled. It is very difficult to place safeguards around these so we have to be more alert to AI enabled attacks, pull our socks up, patch vulnerabilities in our systems quicker and use the same tools ourselves to locate weaknesses before the bad guys.”",
-          "The findings came as the UK’s security minister, Dan Jarvis, became the latest senior figure to sound the alarm over AI hacking risks. He said Iran was behind a worldwide attack on industrial devices in July that hit a UK firm – possibly a power plant. The rapid deployment of AI was “accelerating identification of cyber weaknesses” and “exposing chronic vulnerabilities” in systems, Jarvis added.",
+          "Stellantis announced a turnaround plan Thursday for its embattled Maserati luxury brand that leans on Chinese partnerships, new products and other unique investments such as a \"Maserati Island\" in Dubai.",
+          "The automaker on Thursday disclosed \"long-term industrial and technological\" collaborations with Chinese automaker JAC and Chinese technology firms HIMA and Yinwang, both affiliates ​of Huawei.",
+          "Maserati said the partnerships, details of which were not disclosed, will allow the company to cut planned investments by 50%, lower production costs by 20% and more quickly inject new technologies into the Italian carmaker.",
+          "\"JAC will contribute its [electric vehicle] development and manufacturing expertise in China, while Yinwang is expected to provide intelligent vehicle components, and HIMA to bring capabilities in software, intelligent vehicle technologies, automotive retail and customer experience,\" the company said in a release Thursday.",
+          "Maserati executives also downplayed prior reports about the potential that the brand could be spun off or sold by Stellantis, saying the plan detailed Thursday is its future roadmap.",
+          "The company Thursday also announced an executive shakeup and said Enrico Galliera, who led marketing and commercial operations for Ferrari, would be its new CEO, effective Jan. 1. He succeeds Santo Ficili, who will continue to lead Stellantis' Alfa Romeo brand.",
+          "Maserati has struggled under Stellantis, which was formed in 2021 through the merger of Fiat Chrysler and French automaker Groupe PSA. Maserati's sales have plummeted from a peak of roughly 51,500 vehicles in 2017 to less than 8,000 last year.",
+          "Shares of Stellantis were down slightly during premarket trading after closing near a record-low of $3.27 a share Wednesday.",
+          "The tie-ups come amid geopolitical tensions between China and the U.S., which is a crucial market for Maserati, and as Chinese automakers rapidly expand outside of their home market.",
+          "Stellantis said outside of mainland China, Maserati will continue to \"lead the definition of key vehicle attributes, from concept and design to performance, driving dynamics, validation, quality and customer experience.\"",
+          "In China, the company will lean on its partners for all-electric vehicles and range-extended EVs, with Maserati leading design and chassis dynamics tuning.",
+          "The first new vehicle under the turnaround plan is expected in 2028, with ⁠a new Levante SUV. A new crossover model inspired by Maserati's 1963 Quattroporte sedan will follow in 2030, \"significantly broadening\" its market coverage, the company said.",
+          "The automaker on Thursday revealed a \"Tridente\" concept car to showcase the brand's future design vision.",
+          "Maserati also plans to put more emphasis on customization for its most lucrative vehicles, which has been a successful route for fellow Italian automaker Ferrari.",
+          "Not all of Maserati's new projects will be vehicles. The company on Thursday said it has plans for 10 \"branded residences,\" including a \"Maserati Island\" in Dubai that was announced last month through a partnership with ultra-luxury real estate brand Samana Collecta.",
           "[continua sulla fonte originale]"
         ]
-      },
-      {
-        "title": "China is the global leader in clinical trials — and it’s changing what drugs get made",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fY09JTUFXeUVWak5tWmdsUXljREl5RzlqVzR4MTVRYllFYTl2b2dhRUthRGstTFlubXVhLWZSQzc5dzRzV2MyX0JubzVFOUpPRkVnYUhnWlJDRGFILUVB?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:37:52 GMT",
-        "source": "Nature",
-        "text": [
-          "China has embedded its position as global leader of industry-sponsored clinical trials, according to an industry report. Researchers say this shift is already changing the types of drug that are developed and the populations that benefit from them.",
-          "China accounted for 22.5% of commercial clinical trials — those funded or conducted by pharmaceutical and biotechnology companies — in 2025, almost tripling their share from 8.3% in 2018. These trials are designed to assess a medicine’s safety and efficacy and to generate evidence that can support regulatory approval and commercialization.",
-          "North America accounted for about 19.5% of such clinical trials in 2025, down from 26% in 2018, and Europe’s share of dropped from 26.5% in 2018 to 19.3% in 2025. China share of trials overtook North America in 2023. The latest figures come from a report produced by the European Federation of Pharmaceutical Industries and Associations (EFPIA) and the clinical research company IQVIA in Durham, North Carolina. The report was published on 30 November.",
-          "Meanwhile, another pathway for clinical trial in China has been in the spotlight this year, after two children died in separate gene-editing trials. These trials were investigator-initiated trials, called IITs, which are small trials that, unlike pharma-sponsored trials, allow researchers and clinicians to test therapies quickly in hospitals without oversight from China’s drug regulator. In May, the government introduced a regulation to increase scrutiny of them.",
-          "The growth of China’s biopharmaceutical industry follows years of government policies and economic incentives that encouraged companies to invest in drug development and clinical research, says Jennifer Kao, who studies innovation in health care at the University of California, Los Angeles.",
-          "“We are now seeing many of these investments reach late-stage trials,” Kao says. China now hosts 45% of trials involving CAR-T-cell therapies, which wipe out cells that attack healthy tissues, for the autoimmune disease lupus. The country also hosts 39% of the trials for cardiovascular-disease therapies involving oligonucleotides — short strands of RNA or DNA molecules that can modulate gene or protein expression — and 24% of trials for stem-cell therapies for type 1 diabetes.",
-          "Researchers say that several factors explain China’s growing share of global clinical trials (see ‘Chinese pharma boom’). Its large population provides access to people who are willing to participate in trials, and the country has a massive hospital network with close ties to industry and academia. These make China an attractive place for pharma companies to perform trials.",
-          "Kao attributes Europe’s declining share of trials partly to stricter data-protection laws that came into effect in 2018. Although measures to protect patients’ rights are necessary, Kao says, they add to the cost of trials for drug companies that need to reuse or share data.",
-          "[continua sulla fonte originale]"
-        ]
-      },
-      {
-        "title": "EU tools up for prolonged trade conflict with China",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkRTbU03QnBXaExLbjROMkZyX09hSmF5MG5UNHpoRXUydnFoTGtSOHBpTG1HSkl5RmpsQ0lDWGgwVm9ZVWVZWVROc3RxT3BBaGI4S2xhZWhSNkZUSk4zVmhILS1MM1lfSW5ld1I4X094SUVPWDBVV1VtQUNrNXUxcjBMcG4?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 13:30:10 GMT",
-        "source": "Financial Times",
-        "text": null
-      },
-      {
-        "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 12:51:40 GMT",
-        "source": "Yahoo Finance",
-        "text": [
-          "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia           Jake Conley    · Breaking Business News Reporter  Wed, December 9, 2026 at 7:51 AM EST 5 min read                                       Congressional negotiators in the House and Senate have included provisions from three measures aimed at tightening restrictions on US chip sales to China in competing versions of an annual defense policy bill, even as broader negotiations over the legislation remain unresolved.",
-          "The measures' inclusion in the dueling draft versions of the 2027 National Defense Authorization Act (NDAA) comes after a series of revelations involving Nvidia (NVDA), the world's leading AI chip designer, and its chief executive, Jensen Huang, have intensified bipartisan scrutiny in Congress of US chip sales to China and the national security risks posed by those sales.",
-          "The three measures — the AI OVERWATCH Act, Chip Security Act and MATCH Act — seek to restrict China's ability to acquire advanced American chips through both legal and illicit channels, as well as its ability to manufacture sophisticated semiconductors domestically.",
-          "The AI OVERWATCH Act would give Congress a greater say in which chips American companies can sell to China, requiring the Commerce Department, which oversees US export controls, to submit certain export licensing decisions to lawmakers for review. The Chip Security Act would require advanced chips sold abroad to be equipped with safeguards that can be used to detect if they have been illegally diverted to countries such as China, such as on-site visits or software that can be used to track the location of the chips.",
-          "The MATCH Act, meanwhile, would seek to close gaps between US and allied export controls on semiconductor manufacturing equipment, giving Washington a deadline to secure equivalent restrictions from allied governments before extending US controls to foreign-made equipment.",
-          "Taken together, the measures codify restrictions on the flow of advanced semiconductor technology to China, which have shifted throughout previous administrations. Restrictions imposed by the Biden administration on the sale of Nvidia's H200 chips, for example, were loosened by the Trump White House in 2025 after lobbying by Huang.",
-          "The Senate's version of the NDAA text \"includes my Overwatch bill and other export control legislation to stop our best chips from going to China,\" Sen. Jim Banks (R-Ind.) said on Tuesday, calling the draft bill the \"strongest, most comprehensive export control legislation in American history.\"",
-          "At the heart of the legislative effort over semiconductors is a divide in Washington over how the United States should preserve its technological advantage over China. Huang has argued that restricting the sale of American chips to China risks pushing Chinese companies such as Huawei to accelerate development of their own alternatives independent of the US.",
-          "Proponents of tighter export controls, meanwhile, have argued that the sale of advanced US chips to China risks accelerating Beijing's development of technological and military capabilities the US government seeks to constrain.",
-          "[continua sulla fonte originale]"
-        ]
-      },
-      {
-        "title": "China, Spies and A.I.",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkZLRDViZUNkRDRmbEZXczNSa1FBQVVzLW1pWmtoZjRhdGpRU0pBVXlLRjRhZ2NUV3JHS2NQOFRtbVVDcWNEa2NkZkg3cmR1enBFSmFKVTZ0cEI1QlItSUQ2clV0bnlnWjNaalMtSmQtSXhEcU9pc2lzWG51UFA0OVpR?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 12:49:43 GMT",
-        "source": "The New York Times",
-        "text": null
-      },
-      {
-        "title": "Vance walks fine line between Silicon Valley and China hawks on Nvidia",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMVRieHhMcDlFM3ZIUVlxOS1FYVBFNm0xNWN0eG5uU1U3dmJuZVFWVW85SmZ4WXJZRHloVTBKQi0wQmZacDZuVUNrUGwwMkFsSy12UHZYVlpwZEktQU9haWFlR0ZPX09FZlRiYXY3ZEJRb3I1YV9VT0JCRXhKcDVPa193Y3dlQnpnYVHSAY8BQVVfeXFMTW1JQXBxMTRuMUNaSkc3Rm1YQkFFaWVaVU9Mb1RwblFVRGc1cGFRSnJOZjBPTTFPZzhmU3dfQUJmQlFPaEdQMmFSd25admVUTFpmQS1sSHd2QUptTk9QSVozNmlJekVobXZfWllzS3NHZzE1OWNBWXdoSFNFQm9ueGdieEZpbEQzNWt5eFZYdVE?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 11:00:00 GMT",
-        "source": "The Hill",
-        "text": null
-      },
-      {
-        "title": "China executes former official after rare death sentence in $330 million graft case",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPejNyNFUyZHhkaTlyQTNjZW9adUtaUmxsTkxqMGd6Tm5VV2k3N3l4eXVRZlhiSUp2V1BWemFRcjJmSFJWeUYtX1ZPMU8wWktmczVBcnFLU0RhWjBnUV8zaGl1NjJxWnRORDRWandiS2VfQ3RCQU1vNFVsLUFUR05iTDYzMzhnaDhYOTNldENfVGFjOWZ5cHhRZUc5WnUwWmk0d0dBOFFraElINkllaV83QlpYdFZSQ2xadWNRMFFBV2U?oc=5",
-        "pubDate": "Wed, 09 Dec 2026 10:52:02 GMT",
-        "source": "Reuters",
-        "text": null
       }
     ]
   }
