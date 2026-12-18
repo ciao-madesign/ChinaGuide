@@ -1,10 +1,38 @@
 {
-  "generatedAt": "2026-12-17T11:31:18.720Z",
+  "generatedAt": "2026-12-18T11:01:47.562Z",
   "sources": {
     "xinhua": {
       "status": "ok",
-      "feedUrl": "https://news.google.com/rss/search?q=site%3Aenglish.news.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Anews.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
+        {
+          "title": "1 soldier killed, 3 injured in southwestern Colombia attack",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NUHpIUUs5ZGVrTWt1WUZLUTVqNVVRcEJDbVNQZ3hIOUNRZnVFWWhqZ1FJU1FDX0RiYVpNeGNKMVNHbE9LMjNNRGRpZkZmU1VhZjFXM0ZFX0hLcjJSZzRHc2hBd1k5WXYwUk9Sc3A2bG5EMDFpNmhiYlFHZHc?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 01:15:45 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "China lodges protest with Japan over Taiwan-related agreement",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4waW5VQnM0MmQ1ME5OUWlLcVFhellzOXIxbUtRZmQtZG1tOWhBd1ZPandFaF9CNERaQUtyTnZsRk41OHNNWXMxblVFdlFKSkpuZGZUVjNYeUdGS0xuV2NsVmFJZ3NZTmxRNjNVaS1QNjl0TF8zc0Rkd2k5c04?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 10:40:15 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "Xi returns to Beijing after G20 summit",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56OUx2dDdRRTZZc1d5djMyRTJ5akt6UWU1N1VQbWJ2UExlRzA1Ykh2Wl9Gdnd6QmtMVnpHSWF1QUxnSTJsdmdwdmROS2tROUhQOE1WZHdpUjZueUtWTzVIS01DVXpxOURPYlE3TnNQeFptZTZjV3l1bDZFUU0?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 06:27:15 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
+        {
+          "title": "Xinhua world news summary at 1530 GMT, Dec. 16",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBTmQwOVdYaDk2VENTZHFQWll0RktmZzBJSmJJTlFlbkJ6SDd5R2VWVlRfYkVsNmRSTS1qaG5hWlRScEdDbkV5d0dqdzhBUnVRSjdfVXI3TmNjcHpTbGFRd0tXaGhETzBOT3p1aTVHZW94MVBSQy1HbU9KeW0?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 15:35:45 GMT",
+          "source": "Xinhua",
+          "text": null
+        },
         {
           "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UODFrdFc0S2FqQ2VmQmpvckJELUlpZWZPaEZmVU5vR2hnazFZbzRxRW5KTjhrV0dmRnNTYkV0NUtlMlpUbXJhb1E4SlZBMDJTVVB5ZUdsZHgwNUlWRnZrSUZBOExHd1lGY21wM2NhNlVURFFOMGZBb3d5Y1g?oc=5",
@@ -34,65 +62,19 @@
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pUmtZR3JIN053X1c2dWR6dl9GS3BxZzRQbzkweUVSVE5SNzdESHVxZDFDU25YcHc3QmF2b05vZkJ1UXFiaWZnQndQX19VbkpXdWpPeC1jd2kxMW1oU2plTnBVWlVzM29PMFp3Z2J0Vk1sc2lPYWlEUUYtbC0?oc=5",
           "pubDate": "Wed, 16 Dec 2026 04:17:45 GMT",
           "source": "Xinhua",
-          "text": [
-            "MIAMI, United States, Dec. 15 (Xinhua) -- Chinese President Xi Jinping said Tuesday that China and the United States should remain committed to their constructive relationship of strategic stability.",
-            "Xi made the remarks at the dinner hosted by U.S. President Donald Trump in Miami, the U.S. state of Florida.  ■"
-          ]
+          "text": null
+        },
+        {
+          "title": "Full text: Remarks by Chinese President Xi Jinping at Session III of the G20 Summit",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyMXVpMDVvMXFQOUpRZDhoallKbWRMN3pCaDc1el9IVUlxZUlyMTg1SGVtdnd3ODJZYWlUSEx5R3M2XzN1OFJMMXVWQlY3M3QyOFpOLXlOV0I5NVR6UWVoOWdDMUxRYlpuTXZtMm5oa3BWLVJub1ZwS2p1eU8?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 01:46:30 GMT",
+          "source": "Xinhua",
+          "text": null
         },
         {
           "title": "Xi calls for upholding people-centered approach in AI development at G20 summit",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WWVpvdFl4dWN6ZFppZFBnQzlaeGtZNzhLZjBOM0FkbDJ0cWoyV3dkNldFZkNOc28ybG9Ialh3WEVXcDBoZ29zT1RlTVI1Q0JlcXRUVllGNmt1Y2UtNFV0aGJ5MkQxWlBEXzZJZjBDbFhsN3h2aHliNFJBUG8?oc=5",
           "pubDate": "Tue, 15 Dec 2026 21:20:30 GMT",
-          "source": "Xinhua",
-          "text": [
-            "Chinese President Xi Jinping delivers a speech at a session of the 21st G20 Summit in Miami, the United States, Dec. 15, 2026. Xi attended the 21st G20 Summit in Miami for the second day on Tuesday and delivered speeches on energy abundance and innovation. (Xinhua/Xie Huanchi)",
-            "MIAMI, United States, Dec. 15 (Xinhua) -- Chinese President Xi Jinping said on Tuesday that developing artificial intelligence should uphold a people-centered approach and the principle for the positive and for good.",
-            "Xi made the remarks in his address when attending the 21st G20 Summit in Miami for the second day.",
-            "Xi said that G20 members are responsible for guiding innovation toward the benefit of all humanity, calling on countries to adopt macroeconomic policies and international cooperation that are conducive to innovation.",
-            "China is going to offer 100 exchange programs for science and innovation talents from interested developing countries over the next three years, he said. ■"
-          ]
-        },
-        {
-          "title": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16d3lOM0hLRG12YzJwMm1sNlZXX3BqSEJRZndZQV81eEt1ZFFoOVEzM3RpNVQyblFUSWEtYVJRYmlIa21XdHNoRFFwUnhOR1llU3BDRjJpTkpTOUZWcUk2V1daVzdsZXhScnZWNU5QVUpVR0pRdmZLd1A4OUk?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 18:53:15 GMT",
-          "source": "Xinhua",
-          "text": [
-            "SANAA, Dec. 15 (Xinhua) -- Yemen's Houthi group said on Tuesday it had carried out six attacks across Saudi Arabia, targeting a landmark skyscraper, an oil refinery and a power station in Riyadh, as well as Jeddah port, a major petrochemical complex and a military base.",
-            "In a statement aired by the Houthi-run Al-Masirah TV channel, Houthi military spokesperson Yahya Sarea said the group had conducted six \"large-scale military operations\" in response to continued Saudi military operations and blockade against Yemen.",
-            "Sarea claimed that attacks on Al Faisaliah Tower in the Saudi capital and Jeddah port, a major commercial shipping hub on the Red Sea coast, had scored \"direct hits,\" damaging both facilities.",
-            "The group had also targeted a power station and an oil refinery in Riyadh, as well as the Sadara petrochemical complex in the eastern industrial city of Jubail, he said, claiming that the attacks had sparked fires at the refinery and the petrochemical facility.",
-            "Sarea also claimed that an attack on a newly established military base in the Al-Mawsim area of Saudi Arabia's southwestern Jazan region had killed and wounded Saudi military personnel, without providing casualty figures.",
-            "\"Saudi ports will not remain open as long as our country's ports remain closed,\" Sarea said, warning that the group would continue its attacks as long as Yemen remained under bombardment and blockade.",
-            "Sarea did not specify the timing of the attacks or the weapons used. The group's claims could not be independently verified.",
-            "The reported attacks came amid intensifying fighting between the Houthis and Yemeni government forces backed by a Saudi-led coalition, with escalating airstrikes across Houthi-controlled areas as the group continues to claim attacks on military facilities and strategic infrastructure inside Saudi Arabia.■"
-          ]
-        },
-        {
-          "title": "Xi says China, France should jointly tackle global challenges like AI governance, energy security, climate change",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jOXlCNlBmSUJNSHF0akVYRzhhSHNieDhTbXA0akM3ZG5RdmhoWUZEanpZNXlkcmdBUlAtT1pNd2pTNkx2ZUszVDNaUzhveW1md2lqc1Y0cjlZZ1ZwQXhBcm9VRGJ6NmthLXN2cHNCMndKNUNPSlY5RDBRa3U?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 04:44:45 GMT",
-          "source": "Xinhua",
-          "text": null
-        },
-        {
-          "title": "Xi urges China, Britain to further tap cooperation potential in finance, biomedicine, new energy, AI",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43b1dEdHNKcjVvWTNUSnJXWFBPS0xVMTNqR1FGdW83TVpKM1Q3Zjg3UzFHZm4zVmFjM2hfYjk4R0NsX1lhWW1ndF85bUpMdElVbG5NS2R0WS1nNUp5X2JpN0c1YlZFSWNGUUlPbE55UDlwSzI0R1V3a3I1SHc?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 03:58:00 GMT",
-          "source": "Xinhua",
-          "text": null
-        },
-        {
-          "title": "China, UNCTAD release G20-themed reports on trade, investment",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2NHBIUnpmOURiUHNBQzhXLTdPSXBVSThYTXVZb0paZlJVcXJxM1VNVFI0dWgwU1RMWjRFeW9SRjM2cVFiLVppUEYyYXRXamdPYlNWb3k3c0lwYXZ0bDdBRERFMmZvYi1EMnVNZEpXRENINmYtaVBGeFVxbE8?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 02:40:15 GMT",
-          "source": "Xinhua",
-          "text": null
-        },
-        {
-          "title": "Xinhua Middle East news summary at 2200 GMT, Dec. 14",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVDJZZzluU2xuWWxDekFjRGhPdDJPcXR3dlVLTUNpS002Skc4bGl2aHZGZElsR0IzMGxZU2FCcUI4TnJJV2toRFQxYVJ3YUZxQ1ctU3VzTE9NVmJKQ09ITEZibmNSbnQzVVNzNE85NlFyNi02bnRzeXhvV1I?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 22:06:15 GMT",
           "source": "Xinhua",
           "text": null
         }
@@ -103,135 +85,115 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Apeople.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
+          "title": "Addressing global economic headwinds through open cooperation",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80dkJ1aUxGN0VxUnJpUnkwRVliMXd3dkVPMmVNVHpYLWtTU2NLZzF0Y3lmRU5zaDZCVWkzbEJfRHhJTi0xaGFQYlo3MkpjanoyX0ZrdjBoNTNlNnJTQmExRURpa20?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 06:32:00 GMT",
+          "source": "People's Daily Online",
+          "text": [
+            "Miami, renowned for its dynamic climate and cosmopolitan character, hosted the 21st G20 Summit from Dec. 14 to 15. Delegates and observers alike hope all parties will work together to navigate prevailing economic headwinds and promote strong, sustainable, balanced, and inclusive growth.",
+            "Currently, global economic growth remains sluggish. In its latest World Economic Outlook, the International Monetary Fund (IMF) projects global economic growth to slow from 3.5 percent in 2025 to 3.1 percent in 2026.",
+            "Photo shows a banner for the 21st G20 Summit hung along a road near the venue of the event in Miami, the U.S. (People's Daily/Xiao Yi)",
+            "Compounding factors such as geopolitical tensions, energy market volatility, and escalating tariff barriers continue to weigh on the global economy. Meanwhile, rapid advancements in artificial intelligence are stimulating cross-border trade and investment, even as they introduce fresh regulatory and structural challenges.",
+            "Global challenges can only be tackled through coordinated efforts. The 33rd APEC Economic Leaders' Meeting held in November in Shenzhen, south China's Guangdong province, offered an example of working together to promote development.",
+            "The 75 major outcomes delivered in the 2026 APEC \"China Year\" have built momentum for regional cooperation. Stakeholders now look to the G20 to translate this regional progress into broader global action.",
+            "Since 2013, Chinese President Xi Jinping has attended or chaired G20 summits on multiple occasions. Always keeping the broader development of the global economy in mind, he has put forward ideas to help address major real-world issues facing global development and improve global economic governance, winning widespread recognition from the international community.",
+            "In 2016, the G20 Hangzhou Summit put the issue of development front and center of the global macro policy framework for the first time. A Canadian scholar said the event set the direction for G20 cooperation.",
+            "At the 2017 G20 Summit in Hamburg, Germany, President Xi delivered an important speech on the state of the global economy. A former German government official said the speech is of great practical relevance even today.",
+            "At the 2022 G20 Summit in Bali, President Xi called for more inclusive, beneficial to all, and more resilient global development. A former speaker of the People's Representative Council of Indonesia said that China's efforts to promote practical cooperation have brought real benefits to people in many countries.",
+            "Photo shows the Cirata floating solar plant built by a Chinese company in Indonesia. (Photo/Zhang Yizhou)",
+            "China's proposals have resonated widely, primarily because they stem from its own development experience and match what the world needs for growth.",
+            "China has worked with partners to make the pie of global common development even bigger. In the first 11 months of 2026, China's total imports and exports of goods reached 49.8 trillion yuan (about $7.43 trillion), up 20.8 percent year on year.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "Trump fires deputy U.S. ambassador to UN",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80dUFYXy1BcUFIbEpNaVlZUXR4MnVnRktqd0QxN2F5X2dkTEtFMkF0U2FKMEluVEpkeUtEZE9ZdkVSQzFnOUg0alNEekNVMlZKbzdiZjQ3SjB2d0xwUF9PbE56NA?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 05:32:00 GMT",
+          "source": "People's Daily Online",
+          "text": null
+        },
+        {
+          "title": "Japan's public opinion manipulation masks dangerous security policy shift",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kMHRyU2JiMElPLXVaTHlBVTBjQmpQS29zLUIxOU9JWE1TTzZlMnF4VlZDNnBEb2VfTXJpY3RkNTJUTHVFY2FNcmI4bWExYXdsZWxDMy1nVmV4QS1obURkWWhYWQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 05:25:00 GMT",
+          "source": "People's Daily Online",
+          "text": null
+        },
+        {
           "title": "Young scholars bring China's lesser-known disciplines to light",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VN3ZQb0sxQk02WEVsaDh6SlgyenhVaGdCMVpuR1c1LTBUcEw5UTlHWjJuLUdqZG9vSVA4TzBOVmlJNUNUZ0JLRW1aLVBRb2I2QmdrcC1yekFqRkhscWJ3ek1OdTI?oc=5",
           "pubDate": "Thu, 17 Dec 2026 07:06:00 GMT",
           "source": "People's Daily Online",
-          "text": [
-            "Tourists visit Yinxu Museum in Anyang, central China's Henan Province, Oct. 1, 2024. (Xinhua/Chen Yehua)",
-            "BEIJING, Dec. 17 (Xinhua) -- Qu Qiang leaned over a museum display case in Turpan, northwest China's Xinjiang Uygur Autonomous Region, examining an ancient document covered in folds. Its faded ancient Chagatai script, with tightly intertwined strokes, was partly obscured by creases and damage.",
-            "Then he spotted a familiar name in the opening lines -- that of a ruler he had studied for his doctoral dissertation. Realizing the document might be a previously unstudied decree, he spent more than a month afterwards deciphering it and writing a paper on his findings.",
-            "A year later, when Qu showed photographs of the document to his former supervisor in Japan, the professor became so absorbed in it that he forgot about the meal in front of him.",
-            "Now a lecturer at Nankai University, located in north China, 31-year-old Qu studies the history of China's western regions and has learned several languages, including Manchu, Mongolian, Persian and Chagatai, to enable him to read historical documents.",
-            "His passion reflects a growing interest among young Chinese researchers in \"lengmen juexue,\" a term encompassing neglected and endangered studies with small research communities and limited scholarly output, as well as highly specialized disciplines of distinctive cultural value that are difficult to research and risk having no successors.",
-            "Qu's interest grew from a childhood fascination with the ancient Silk Road. His interest in understanding how people lived and local authorities operated back then led him to explore Persian- and Chagatai-language documents, which offer rare insights into a period poorly covered by Chinese historical records.",
-            "His enthusiasm has also attracted students: nearly 30 took his elective on northwestern frontier history in 2025, while 14 joined his extracurricular Manchu reading group, including undergraduates, although regular Manchu classes were offered only at the master's level.",
-            "Zhang Ting, a 31-year-old doctoral student at Nanjing University in east China's Jiangsu Province, has found similar satisfaction in studying silk manuscripts excavated from the Mawangdui Tombs of the Han Dynasty (202 B.C.-220 A.D.). One text she works on, which records how ancient people selected auspicious dates for activities such as marriage and travel, is so badly damaged that more than 200 fragments remain unconnected.",
-            "For Zhang, piecing together these fragments is much like detective work. But the greater attraction, she said, is the opportunity to glimpse the everyday concerns of people two millennia ago, rather than just the lives of historical figures.",
-            "Han Yumo, 30, who works at the Inner Mongolia Academy of Social Sciences, north China, has taken another path, documenting five languages of the Manchu-Tungus family, namely Manchu, Hezhen, Xibe, Oroqen and Ewenki. Through fieldwork, she and her colleagues record words, folk songs and stories, turning them into searchable language corpora.",
-            "[continua sulla fonte originale]"
-          ]
+          "text": null
         },
         {
           "title": "French, Ukrainian presidents meet in Paris",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43X0hNbzV5dVA1S3VWTEt6blg0bzFJSENOVU1IRlFROWc0RHh3VXR1RHNvWXV0UkFadjhuWUJud2FOUGd6aUtGX0pDODhXUUdZX0xNaWJMYkNDajJNS1BiN0lUaw?oc=5",
           "pubDate": "Thu, 17 Dec 2026 06:57:00 GMT",
           "source": "People's Daily Online",
-          "text": [
-            "French President Emmanuel Macron (2nd L) shakes hands with visiting Ukrainian President Volodymyr Zelensky at the Elysee Palace in Paris, France, Dec. 16, 2026. (Photo by Aurelien Morissard/Xinhua)",
-            "French President Emmanuel Macron (R) greets visiting Ukrainian President Volodymyr Zelensky at the Elysee Palace in Paris, France, Dec. 16, 2026. (Photo by Aurelien Morissard/Xinhua)",
-            "French President Emmanuel Macron (L) shakes hands with visiting Ukrainian President Volodymyr Zelensky at the Elysee Palace in Paris, France, Dec. 16, 2026. (Photo by Aurelien Morissard/Xinhua)",
-            "French President Emmanuel Macron (R, front) greets visiting Ukrainian President Volodymyr Zelensky at the Elysee Palace in Paris, France, Dec. 16, 2026. (Photo by Aurelien Morissard/Xinhua)",
-            "Ukrainian President Volodymyr Zelensky arrives at the Elysee Palace in Paris, France, Dec. 16, 2026. (Photo by Aurelien Morissard/Xinhua)"
-          ]
+          "text": null
         },
         {
           "title": "China strives to advance economic transformation and development",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oS01GVmNMX3JoUmpYLUhxc1NFM1VpaE1XMWlKM2NhdW5nT3BzYllLSllXeGxxcXhDcG5tSWRUVVZmeWtRQWRxWTFGWHJfVXkxYTdkZGZHWEZjQlJka2Roem01OA?oc=5",
           "pubDate": "Thu, 17 Dec 2026 06:38:00 GMT",
           "source": "People's Daily Online",
-          "text": null
-        },
-        {
-          "title": "China responds to global uncertainties with its stable development",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PcDJucVFWcnUyUld5cXR1YVk2TUpyeDhyYnkxOWpmZVBicF9RNHhoeEtTcTdPNktnc0E0a3IyMnBiWjBuVHhieGx2WUxaUjVWZ1lTQkh2RmZWNnhobjNtdlo5eUw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 02:21:00 GMT",
-          "source": "People's Daily Online",
           "text": [
-            "China's annual Central Economic Work Conference was recently held in Beijing. Chinese President Xi Jinping, also general secretary of the Communist Party of China (CPC) Central Committee, delivered an important speech, reviewing economic work in 2026, analyzing the current economic situation, and laying out priorities for 2027.",
-            "At present, changes unseen in a century are accelerating across the world, major-country relations are shaping the international landscape, and shifts in the global environment are deeply affecting domestic development.",
-            "Photo shows a busy scene at the international container terminal at Yantai Port in Yantai, east China's Shandong province. (Photo/Tang Ke)",
-            "Despite a constantly changing external environment and weakening momentum for global growth, China's economy has continued to grow steadily, increasingly driven by new growth drivers and an improved economic structure. This fact sends a clear message of China's firm resolve to respond to global uncertainties with its stable development.",
-            "The certainty of China's economic development is a scarce source of strength that the world needs.",
-            "According to the World Investment Report 2026 released by the United Nations Conference on Trade and Development (UNCTAD), geopolitical tensions, trade policy uncertainty, high financing costs and economic fragmentation are intertwined, creating multiple risks that continue to weigh on the global economic recovery.",
-            "In such turbulent times, the international community's desire for steady growth and stable expectations has grown even stronger.",
-            "Backed by its vast market potential, complete industrial system, rich talent pool, and well-developed infrastructure, China has shown strong resilience under pressure and played an important role in keeping global industrial and supply chains stable.",
-            "In the first three quarters of this year, China's economy grew by between 4.5 and 5 percent. China's economy generated an additional 5.7 trillion yuan (about $851 billion) in economic output, the largest increase for the same period in five years and ranking among the fastest-growing major economies.",
-            "Several foreign media outlets have noted that against a backdrop of frequent policy shifts in major economies, China's steady economic growth and consistent policies stand out even more clearly, injecting much-needed confidence into the world economy in a turbulent era.",
-            "New growth drivers are gaining strong momentum, providing solid support for high-quality development. China is developing new quality productive forces suited to local conditions to drive economic transformation, and their leading role is becoming increasingly clear.",
-            "Photo shows an intelligent assembly line for new energy excavators at Xuzhou Construction Machinery Group (XCMG) in Xuzhou, east China's Jiangsu province. (Photo/Kuai Chuang)",
-            "In the first three quarters of this year, new growth drivers, such as high-end manufacturing, the digital and intelligent economy, and modern services, accounted for more than 40 percent of China's economic growth.",
+            "Economic transformation and development underpin Chinese modernization and determine the true caliber of high-quality growth.",
+            "China's annual Central Economic Work Conference conducted an in-depth analysis of several major issues to be addressed in next year's economic work, one of which is promoting economic transformation and development.",
+            "Robots tighten bolts on an intelligent assembly line for new energy excavators at Xuzhou Construction Machinery Group (XCMG) in Xuzhou, east China's Jiangsu province, Dec. 7, 2026. (Photo/Kuai Chuang)",
+            "Since the dawn of this new era, China's economy has entered a period of profound transformation, with high-quality development emerging as its defining theme.",
+            "Through continued efforts to deepen supply-side structural reform and vigorously implement the innovation-driven development strategy, China has steadily improved the quality and efficiency of economic development, bringing about profound shifts in development models, economic structure, and growth drivers.",
+            "In today's China, traditional industries are upgrading and transforming, with tens of thousands of smart factories across the country. The \"new trio,\" namely electric vehicles, lithium batteries and photovoltaic products, has achieved leapfrog growth and leads the world.",
+            "Quantum information, integrated circuits, nuclear fusion and other technologies are advancing rapidly, while multiple large AI models have achieved fresh breakthroughs in performance.",
+            "In the first three quarters of this year, new growth drivers, represented by high-end manufacturing, the digital and intelligent economy, and modern services, accounted for more than 40 percent of China's economic growth.",
+            "As traditional industries upgrade, emerging industries stay ahead, and future industries break new ground, China's economy is gaining new growth drivers while its structure continues to optimize, showing strong resilience and vitality.",
+            "At the same time, policymakers acknowledge that economic transformation is a gradual process, not an overnight achievement. The meeting made a major assessment: \"China's economy is at a critical stage of transformation and development.\"",
+            "A 5G-powered intelligent robot and maintenance personnel conduct a special inspection of power supply equipment at a substation in Chuzhou, east China's Anhui province, Dec. 10, 2026. (Photo/Song Weixing)",
+            "Today, global changes unseen in a century are accelerating, competition in key technologies is intensifying, resource and environmental constraints are tightening, the cost advantages of traditional production factors are gradually diminishing, and the traditional ways of combining factors of production are no longer sustainable.",
+            "With its total output exceeding 140 trillion yuan (about $20.94 trillion), the Chinese economy needs stronger driving forces to move forward.",
+            "Meanwhile, a new round of scientific and technological revolution and industrial transformation is advancing at an accelerated pace, making scientific and technological strength and innovation capacity increasingly central to a nation's core competitiveness.",
             "[continua sulla fonte originale]"
           ]
         },
         {
-          "title": "East China city leverages robots, AI platform for smart traffic governance",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tMV9zRUpVR3o1dkxDRGhJVU9ZM3NRdy1pUWFnQmhSem1lYlJBRExkRnpqUWRJOFdxYkZMOEpmTU1kSDlFR3FrYmgwZVZoX3NkYUdIcGhyVFgzTWZNVmhJaUpzc1Q?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 01:21:00 GMT",
+          "title": "Overseas viewership of Chinese esports hits record high",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4c3FMZFhyLWw0Qzk2X0EwelV5aXlqQ3V5QTd3VUROY0VyUnNIckl6dXo5REFUZUgzQXpmMjRKMlpFOWE5MTZESFpDd09YLWM1bnp5MnVqTGh5UmV4YjV0RVJZb1E?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 06:18:00 GMT",
           "source": "People's Daily Online",
           "text": [
-            "A robot traffic police officer is seen at an intersection near Changzhou Olympic Sports Center in Changzhou, east China's Jiangsu Province, Nov. 11, 2026. (Xinhua)",
-            "NANJING, Dec. 16 (Xinhua) -- Managing the bustling roads of Changzhou in east China's Jiangsu Province was once a tricky job for traffic police, who had to stay alert amid dense crowds and heavy traffic. Now they have a reliable new sidekick -- intelligent robots -- to help them navigate the throngs.",
-            "At an intersection near Changzhou Olympic Sports Center, robot traffic police officers changed their directing gestures to channel vehicles through, identified riders not wearing safety helmets and issued voice reminders on the day of the opening football match of this year's Su Super League in April. The event attracted more than 40,000 fans to the venue, leaving the nearby area bustling with crowds and heavy traffic.",
-            "Not far away, such robots could be seen answering the fans' questions about match times, team details, event schedules and other game-related information.",
-            "In Changzhou, efforts to integrate smart technology into urban traffic management are steadily taking shape.",
-            "This approach reflects the city's broader push for human-robot collaboration, using AI to ease urban traffic congestion. It also echoes China's broader push to empower urban governance with AI, aiming to deploy the technology to run cities more efficiently.",
-            "In Changzhou, the AI-powered robot traffic police use visual recognition and voice interaction to manage road conditions more effectively. They can also spot and warn against dangerous, unlawful behavior, such as pedestrians crossing against red lights or non-motor vehicles traveling the wrong way.",
-            "In crowded scenarios such as large-scale sporting events, the robots can also take on tasks such as information guidance, safety reminders and crowd flow management, assisting human officers in maintaining order on site.",
-            "With robot traffic police taking on high-frequency patrol and service tasks, frontline officers are better placed to respond to emergencies and complex incidents, according to the local police authorities.",
-            "SMART PLATFORM FOR UNMANNED DRIVING VEHICLES",
-            "Supporting traffic police with robotic \"colleagues\" is just one part of Changzhou's broader push to leverage AI technology to upgrade its urban traffic governance. The city is also advancing coordinated progress in traffic safety, governance efficiency, and industrial innovation and development.",
-            "To meet the growing demand for unmanned driving applications, the city has built an intelligent regulatory service platform covering the full operation cycle of such vehicles. It focuses on key links such as road access approval, operation monitoring, risk warning and emergency response.",
-            "This platform enables real-time visibility of unmanned vehicles' operating status and full traceability of driving routes. It can issue real-time warnings for incidents such as route deviation and speeding, and facilitate coordination among vehicle operators, regional safety officers and public security traffic management departments.",
-            "[continua sulla fonte originale]"
+            "China's esports sector generated 30.06 billion yuan (about $4.49 billion) in revenue in 2026, with its user base reaching 496 million, both up on the year, according to a report released at the 2026 China Esports Industry Annual Conference.",
+            "Overseas markets did even better. Esports tournaments featuring Chinese-developed games were held across Southeast Asia, South Asia, Europe and Latin America.",
+            "The most-watched tournament drew roughly 124 million watch hours across its schedule, while a single match peaked at more than 5.68 million concurrent viewers — an all-time high.",
+            "Players of KSG compete during the grand final of the Honor of Kings between AG.AL of China and KSG of China at the 2026 Esports World Cup in Paris, France, Aug. 8, 2026. (Xinhua/Wu Huiwo)",
+            "Tang Jiajun, deputy secretary-general of the China Audio-Video and Digital Publishing Association and director of its esports committee, said Chinese esports titles are moving beyond appearances at international tournaments toward localized operations in overseas markets.",
+            "In addition to sending teams to compete overseas, Chinese companies are partnering with local operators to plan tournament schedules, stage matches and tailor broadcasts to local tastes — while continuing to engage fan communities and build commercial partnerships between seasons.",
+            "At the 20th Asian Games Aichi-Nagoya 2026, held in September and October this year, two games developed by NetEase Games — Naraka: Bladepoint and Identity V — debuted as official medal events, drawing eight and 10 teams from Asia respectively.",
+            "In August this year, The International 2026, Dota 2's premier annual tournament, was held in Shanghai. Huang Xiao'ou, vice president of Perfect World, the operator of Dota 2 in China, recalled that seven years ago, when China first hosted The International 2019, many in the industry questioned whether the country could stage such an event.",
+            "Chinese companies handled The International 2026's global operations, proving they have what it takes to attract, engage and monetize global esports audiences.",
+            "The International 2026 brought together 16 of the world's top professional teams and drew nearly 60,000 spectators, including 12,000 from overseas, representing more than 70 countries and regions.",
+            "Eric Wu, head of the esports ecosystem business at MOONTON Games, said the core value of esports lies in long-term operations and player loyalty.",
+            "\"We have built hybrid teams of Chinese and local staff around the world, establishing a mature cross-cultural workflow,\" he said.",
+            "Tang Jiajun said China's esports industry focused on quality in 2026. He noted that clear standards, solid operations, cultural appeal and homegrown talent are driving its global expansion."
           ]
         },
         {
-          "title": "Chinese enterprises donate medical supplies to Zambian hospitals",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qT2p0Q2dhZFJRNWJ1YWRfTDMyZF9wN2haTUFfTFBjdUhJb085VWp3YUt4Rm5Sem1sTUM2SzlQeVY2dXVtOFJuc2o4QWZEMTh4VkhhOE9qSjRyQVRaZnRWTk5CNmI?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 00:52:00 GMT",
+          "title": "Critical supplies running low as needs rise in Yemen's Taiz City: UN",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94WEVEU0E2bFBYZy1zYkx2QmxCZVhoQXc1ZjJzNVpQT0RCU2FiOHRobDBfamQ4WUplQU5BY2l0RldZRy1wYWFNcENNRmNKemQtbkRTd1ZBQVRKTnNZSC1hNHZmaE0?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 02:14:00 GMT",
           "source": "People's Daily Online",
           "text": [
-            "LUSAKA, Dec. 16 (Xinhua) -- Chinese enterprises in Zambia on Wednesday donated medical and patient-care supplies to three hospitals to support health care delivery at a ceremony in Lusaka, the country's capital.",
-            "The Chinese Chamber of Commerce in Zambia, in collaboration with Zambia's first lady, Mutinta Hichilema, handed over the supplies to Mumbwa, Chongwe and Liteta district hospitals.",
-            "The donation included 200 crank beds, 45 wheelchairs, 15 oxygen cylinders, 25 drip stands, eight patient monitors, 180 mattresses and 300 boxes of cooking oil.",
-            "Hichilema commended the Chinese enterprises for their support, saying the donation demonstrated friendship, solidarity and a shared commitment to community well-being and national development.",
-            "She expressed hope that the supplies would ease pressure on the beneficiary hospitals and help healthcare workers provide better services to local communities.&nbsp;"
-          ]
-        },
-        {
-          "title": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sQXhPQmV4djhoRmg3amxuRmRCbkQwRHVaTnZCekt6bVFZX1FGckVhYjhPZ2FjZ2ZzdVljb1VEMzFzbElTWFE5WFM3Q3Azd0JZbUVPTGVyYlFnMWpraE1mUHFQTDM?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 01:52:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "Houthi supporters take part in an armed rally staged against the involvement of Türkiye and Pakistan with Saudi Arabia in Yemen's conflict, in Sanaa, Yemen, on Oct. 7, 2026. (Photo by Mohammed Mohammed/Xinhua)",
-            "SANAA, Dec. 15 (Xinhua) -- Yemen's Houthi group said on Tuesday it had carried out six attacks across Saudi Arabia, targeting a landmark skyscraper, an oil refinery and a power station in Riyadh, as well as Jeddah port, a major petrochemical complex and a military base.",
-            "In a statement aired by the Houthi-run Al-Masirah TV channel, Houthi military spokesperson Yahya Sarea said the group had conducted six \"large-scale military operations\" in response to continued Saudi military operations and blockade against Yemen.",
-            "Sarea claimed that attacks on Al Faisaliah Tower in the Saudi capital and Jeddah port, a major commercial shipping hub on the Red Sea coast, had scored \"direct hits,\" damaging both facilities.",
-            "The group had also targeted a power station and an oil refinery in Riyadh, as well as the Sadara petrochemical complex in the eastern industrial city of Jubail, he said, claiming that the attacks had sparked fires at the refinery and the petrochemical facility.",
-            "Sarea also claimed that an attack on a newly established military base in the Al-Mawsim area of Saudi Arabia's southwestern Jazan region had killed and wounded Saudi military personnel, without providing casualty figures.",
-            "\"Saudi ports will not remain open as long as our country's ports remain closed,\" Sarea said, warning that the group would continue its attacks as long as Yemen remained under bombardment and blockade.",
-            "Sarea did not specify the timing of the attacks or the weapons used. The group's claims could not be independently verified.",
-            "The reported attacks came amid intensifying fighting between the Houthis and Yemeni government forces backed by a Saudi-led coalition, with escalating airstrikes across Houthi-controlled areas as the group continues to claim attacks on military facilities and strategic infrastructure inside Saudi Arabia.&nbsp;"
-          ]
-        },
-        {
-          "title": "Full text: Remarks by Chinese President Xi Jinping at Session II of the G20 Summit",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwNU1QM3ZDUjZMeXFsNUhRbEJnZ1hxUjFNWXdaUUNuTkNGTXcxSFNVWWtsbXROMDJqWnpPY0drLW5tdGhOU3dMMTJMUERlTkZrMU5OSVR0M0dyMElaOWpyakUwNHk?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 01:18:00 GMT",
-          "source": "People's Daily Online",
-          "text": [
-            "MIAMI, United States, Dec. 15 (Xinhua) -- Chinese President Xi Jinping on Tuesday delivered a speech at the second session of the 21st G20 Summit in Miami under the title \"Strengthening Global Energy Cooperation To Build a Clean and Beautiful World Together.\"",
-            "Following is the English version of the full text of the speech:",
-            "President of the People's Republic of China",
-            "At Session II of the G20 Miami Summit on Energy Abundance",
-            "Today, the international energy landscape is undergoing profound shifts, marked by interwoven opportunities and challenges. The G20 should continue working in multiple areas to jointly realize the beautiful vision of a world enjoying energy abundance together. In this connection, the Chinese side has four points to make.",
-            "First, it's important to vigorously enhance energy accessibility. We need to give top priority to heeding and meeting the needs of developing countries, always put the people first, develop an international energy supply system that is efficient, inclusive, affordable and resilient, strengthen energy infrastructure connectivity, and promote the diversification of energy sources.",
-            "Second, it's important to effectively safeguard energy security. We should strengthen policy communication and coordination to keep global energy markets stable. We need to ensure free flow through energy routes, and make energy industrial and supply chains more resilient. We should strengthen the monitoring of energy markets, and keep energy prices stable.",
-            "Third, it's important to steadily advance energy transition. We should support countries across the world in independently choosing energy transition pathways that serve their particular national conditions and stage of development. We should keep promoting the transformation of energy technologies and expand cooperation on green energy to drive industrial upgrading and the spread of better technologies. Developed countries should earnestly fulfill the pledge of supporting developing countries in funding, technology, and capacity building.",
-            "Fourth, it's important to actively engage in minerals cooperation. We should enhance policy coordination and industry synergy, help developing countries take a fair share of benefits from international cooperation on critical minerals, and develop an open and inclusive international cooperation system for minerals that ensures mutual benefit and green and clean development.",
-            "China has built the world's largest renewable energy system and most comprehensive clean energy industrial chain, providing strong support for other countries to access clean, reliable and affordable energy. China is ready to work with all parties to keep strengthening global energy cooperation and build a clean and beautiful world."
+            "UNITED NATIONS, Dec. 16 (Xinhua) -- As hunger and the water situation worsen in Yemen's Taiz City, relief efforts are being hampered by restricted access, impeding aid deliveries, UN humanitarians said Wednesday.",
+            "The UN Office for the Coordination of Humanitarian Affairs (OCHA) said commercial deliveries to the city have fallen by about 80 percent since September. Water shortages are also worsening, with the public water network now meeting less than 10 percent of the city's needs.",
+            "\"Water output from pumping facilities has fallen by more than 70 percent, while the cost of water delivered by truck has tripled,\" OCHA said. \"In a survey conducted in October, two thirds of households said they could not meet their basic food needs.\"",
+            "The office said its partners have supplies ready to reach more than 660,000 people across six priority districts in Taiz governorate over the next three months. But access constraints are preventing these supplies from reaching people in need. Of the nearly 3,500 tonnes needed, just 30 tonnes, less than 1 percent, have made it into the governorate.",
+            "The World Health Organization (WHO) said hospitals in Taiz City are struggling to cope with a growing number of trauma and emergency cases as medical supplies dwindle. All five centers providing comprehensive emergency obstetric and newborn care in Taiz governorate are now operating at reduced capacity due to shortages of medicines and supplies, putting the lives of mothers and newborns at greater risk.",
+            "The WHO said Al-Thawra Hospital, the region's main referral hospital, was hit by shelling again, with damage to its prosthetics workshop, rehabilitation center, isolation center and inpatient wards. An ambulance was also reportedly hit. However, no casualties were reported.",
+            "Hospital fuel reserves are running down, despite the WHO securing 26,000 liters through local suppliers two weeks ago. Nutrition services have been suspended in 194 health facilities across the governorate due to a lack of supplies.",
+            "The WHO warned that shortages of safe drinking water and mounting piles of uncollected waste are heightening the risk of disease outbreaks. Displaced families living in overcrowded shelters are particularly at risk of measles, acute watery diarrhea and respiratory infections.",
+            "OCHA reiterated its call for safe, sustained and unimpeded humanitarian access, as well as for the protection of health facilities, health workers and ambulances.",
+            "\"Humanitarian and commercial goods must be allowed to move freely into Taiz,\" the office said.&nbsp;"
           ]
         }
       ]
@@ -246,16 +208,44 @@
       "feedUrl": "https://news.google.com/rss/search?q=site%3Achinadaily.com.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "Prefabricated shelters erected rapidly for quake-hit residents in Gansu",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wWm05bzgwRXR3eG5LbW1xQ01tVDhRQm9oN3pwMklOWS1Nb2pTcGxGSTZ2RERNMko1TDBqbEhlSEZJWlhRc1pPSUVCQ3pFdHFvQVRET0VuRXpSazlYdWdXUnpVNS1UVnRzcDUxVndGd3FVdTFuYUIwRmJIS1ZFQQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 10:11:11 GMT",
+          "title": "Rescue work underway after 5.8-magnitude quake hits Northwest China",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUHBvLUxudlA3Q0ZoNlBJQmVqZmY0WnotTWdRaE9YZXNqdW9kdkhOVlB4WW9uREYtUVZjcmdROEszY3k3RkdOaE8xazZwOUhYNWo3QUJkQzEzd0FRYnhCdnZUUjJibUpHNmRvcHotN1ZGd01vdVhzc0o3Ynp6bEdpaUt1RQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 09:53:46 GMT",
           "source": "China Daily",
           "text": null
         },
         {
-          "title": "Individual robots to get unique digital identities",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oVWVvempBcENSZGFZaWpTTXlCdFZ2ZlQ5djVFd3pSRGRDYnUzeWRPUC02dlFBUDBIMmFyN1N3NGh2NW9yN0ZLcHNuMzdOS21KNUlLTWtTeTNvakVPRkgzcWRNRVJYZTZmUmFKV0RSRHRGdXRnTVB5TkRzT1cxdw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 08:30:03 GMT",
+          "title": "China through the eyes of Jordanian and Omani artists",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtcUloWWo0cmtfaWZUajhqMkVVaW90akhJMVhiTDIyNmxOQ2hfMTVCbEgxMThYV0FVa2VvcmFRb3QwbVJUWG1Fc0cyVThQckxxYkxNa2EzaGlBekhtYWg2ZDdRM3dOaFVSN1FZbEVxN2JrZE9mcHZxcDRSTVUzQQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 08:53:25 GMT",
+          "source": "China Daily",
+          "text": null
+        },
+        {
+          "title": "Vitalization in the Yellow River floodplain",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4YzFEVXZ5c2U1cy1aSWpSQUpoTE1HQUpFRlVYYUtlVVdmTGhJdTlMZnBKUUU2RHRzWE1UX1NESERkWDF4R0NMQWJmSExLNWJDd2VDdUY1NlFEUi1iSjVPTU4tZURBRDV2ZTlSbzJ5RHRhc1V3eUVvWjFObHlkUQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 07:12:59 GMT",
+          "source": "China Daily",
+          "text": null
+        },
+        {
+          "title": "Dunhuang heritage inspires contemporary artists",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsRHZhMGVNN0NyMl83LWdxbWxyVmNIX213MVhvM0NsYXFzMmE4dkJvSVhBUS1aS19lcDgtUjlnVko2SzltZkc5cTF0Qk15X1p4czExWE03ekxhRzdpMEpVbHctZDBpWFZFTGlPNGZYTHhOR2h4aEJaczBZdjhwQQ?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 03:28:49 GMT",
+          "source": "China Daily",
+          "text": null
+        },
+        {
+          "title": "The Gobi's silent vastness holds many stories yet untold",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE95emVhc0FmSGowajI1X1gyYkVZUWdOaGFuNS1NdGtlSDlKV1lMUnR0cURVdlZ3VmNCUE5wUUVvaV95cGlVY1NMdnZFTW4xSVVRNXhjVkxZZW5IRWNaTzVYaVFfTnIwMk41b2FWVkdTb05ZU0VqXzUwTDd4Zm9nZw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 00:07:14 GMT",
+          "source": "China Daily",
+          "text": null
+        },
+        {
+          "title": "Prefabricated shelters erected rapidly for quake-hit residents in Gansu",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wWm05bzgwRXR3eG5LbW1xQ01tVDhRQm9oN3pwMklOWS1Nb2pTcGxGSTZ2RERNMko1TDBqbEhlSEZJWlhRc1pPSUVCQ3pFdHFvQVRET0VuRXpSazlYdWdXUnpVNS1UVnRzcDUxVndGd3FVdTFuYUIwRmJIS1ZFQQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 10:11:11 GMT",
           "source": "China Daily",
           "text": null
         },
@@ -264,80 +254,14 @@
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15YXduM2pWOXRpOVg0TlRteHJ0RF9MNXVYZ2pNRUJweWNKZFBobjZ2WTM5Z0hQQ3lwdWFxdzIxQ2VobGQ2N2h5a0h2cDVvYjdIZnJRamVVTjhGOXpqMERHdW9JSDBOZjM2QmJTZWJrdl9CTUlnYTZIeTZhVUZkUQ?oc=5",
           "pubDate": "Thu, 17 Dec 2026 06:01:13 GMT",
           "source": "China Daily",
-          "text": [
-            "China's top procuratorate released seven typical cases of public interest litigation involving the protection of minors on Thursday, highlighting how prosecutors can address regulatory shortcomings and prevent violations of children's rights.",
-            "The cases cover issues of public concern, including drinking water safety on school campuses, cosmetic surgery on minors and the regulation of emerging industries.",
-            "Building on guidelines issued by the Supreme People's Procuratorate last year on handling public interest litigation involving minors, the cases aim to provide guidance for prosecutors nationwide. They highlight the importance of using both civil and administrative public interest litigation to address individual violations, strengthen industry oversight and establish long-term preventive mechanisms.",
-            "In one case in Wenzhou, Zhejiang province, prosecutors found that several private medical aesthetics institutions had performed procedures, including rhinoplasty, breast augmentation and liposuction, on minors without properly verifying their ages or obtaining written consent from their guardians.",
-            "Some institutions also failed to follow standard medical procedures or adequately disclose surgical risks. In some cases, minors underwent anesthesia and surgery before examination results were available, while some patients suffered serious postoperative complications.",
-            "Following an investigation, prosecutors issued recommendations in July urging local health authorities to investigate the institutions involved and strengthen industry oversight.",
-            "Health authorities subsequently imposed administrative penalties, launched a citywide campaign to regulate medical aesthetics services and introduced a digital identity verification system to strengthen age checks.",
-            "The SPP said cosmetic surgery performed on minors could interfere with their physical development and cause irreversible harm. It could also exacerbate appearance-related anxiety and encourage imitation among young people.",
-            "The case demonstrates how public interest litigation can turn findings from individual investigations into broader regulatory improvements, helping prevent similar violations and better protect minors' physical and mental health.",
-            "An SPP official said prosecutors nationwide would continue to strengthen public interest litigation involving minors, make greater use of digital technologies and address widespread and emerging violations of children's rights, with equal emphasis on punishing crimes and preventing harm through improved social governance."
-          ]
-        },
-        {
-          "title": "Highlights of G20 Miami Summit",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GRWNRUTM0RXVyZFMzMjdvLUFyaGo5bVNUek5NMHVRdnNlTko0M0tMNnJMLUZQUkZ6MmV3eWdNQmNyeWRRSkhWSk5LUG1Xc3dtNkNFb19FM29LNTltUmdMdGZtdEdJUi1kRWRrMmtraUhhd0tmSUt4Z3R6aHZaQQ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 23:38:11 GMT",
-          "source": "China Daily",
           "text": null
         },
         {
-          "title": "China issues first national cold weather health alert",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRZV8zTEw5ZHRqYXRZRm1iV3hkMk4tU2FfaEZqZDk3bmtMT1hmeFAzXzJFdU41UWJlS2JxY0lZWUFILXlub3ZiRVJtdDNaWVl4NXkxc2FhN2pSX3JrNXJaMldXWEVHbjVtd0VEOEF0bGZzQ0FBN21CaklsWmZmQQ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 05:19:42 GMT",
+          "title": "Marine economy touted as growth driver",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GLUVITzhFNDBZaGpXOFAxZHMwV1YtVFZ6RWNIZEpreDVVVVR0djRYWGJSLTFkb0pQUkhtb19WMUg1anFhejIxcHQxQ01DUzJ1UVU0UFVDMVkyX1VVZGpfNlo5RVNlNUNzWHg1TEVjdllMLXFCVDBZN1F3QldqUQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 01:09:51 GMT",
           "source": "China Daily",
           "text": null
-        },
-        {
-          "title": "Doral Declaration released at G20 Miami Summit",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TZUpGd2Q1NkFBeGN0bkVDNTJTOWk4NW5zZnZ3aGd1aWZHREFfWUlzeXVHX3RkMHNzR3JSNGJ6RGFWdDhzWDNwa2NNSVFzTlROZ2dRay13LUpQWk42WDg0QVF6eUcyRWJiQVI3eDB0Z251Q0toVDhSUThENnJ4UQ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 01:52:06 GMT",
-          "source": "China Daily",
-          "text": [
-            "MIAMI, United States - The Doral Declaration was released on Tuesday at the 21st G20 Summit.",
-            "The declaration reaffirmed the G20's role as the leader-led, consensus-based forum for international economic cooperation, founded to advance durable economic growth, financial stability and prosperity for all.",
-            "Advancing stronger and more durable economic growth is a key priority across G20 economies, and they will support stronger, more durable and balanced growth through measures such as simplifying and reducing red tape and regulations that are overly burdensome as well as embracing innovation, it said.",
-            "Energy security is fundamental to economic growth, national security, and human flourishing, said the declaration. Noting that promoting access to affordable, reliable, and secure energy is essential for energy abundance, economic transformation, industrialization and shared prosperity, G20 leaders underscored the importance of timely efforts to support stable, diversified, affordable and reliable energy supplies and technologies.",
-            "The declaration also said that innovation is the defining driver of economic prosperity and transformational development. The leaders noted that to maximize the benefit of Super Intelligence (also known as artificial intelligence in some other countries) for all, it is important to address its risks and enable its safe, secure, and trustworthy deployment.",
-            "It also welcomed Britain's G20 presidency in 2027."
-          ]
-        },
-        {
-          "title": "Chinese researchers turn cosmic particles into eyes for underground engineering",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWX1l4NmRrYzNQZlVqbE1ZaGhmc0tscmxXWGY0WTZVVk0xWVNvUVpTbXlvVEs1aFBSZVlVRWlUMWg0RjgtZ1piV2JXSHJBSy01SGNiN2VjNUF5UDVVeEdHdlJoQ3ByY3VSRHdGZDVzdHBOTXFMUVAxYm9yVV9LQQ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 01:36:50 GMT",
-          "source": "China Daily",
-          "text": [
-            "SHENZHEN -- A group of Chinese scientists and underground engineers have used muons, one of the particles naturally produced in the universe, to dynamically monitor shield tunneling engineering. This offers a new approach to improve safety for urban underground construction projects.",
-            "The new technology, which has been tested in South China's Shenzhen for one year, was jointly developed by Lanzhou University in Northwest China, Shenzhen Metro Group and other engineering research institutions, and the study was recently published in the Tunnelling and Underground Space Technology.",
-            "Combining strong safety and high efficiency, shield tunneling has become the go-to method for building subway tunnels. However, shield tunneling faces difficult underground conditions: shifting soft and hard rock layers, accidental over-digging, and preexisting pipes and structures. These can trigger ground subsidence, or in the worst cases, collapses.",
-            "Current mainstream underground detection technologies have to contend with shortcomings. Active electromagnetic methods such as ground-penetrating radar and transient electromagnetics suffer severe signal attenuation in water-rich strata, reinforced concrete, and the environment of the shield machine's massive metal shell.",
-            "At the same time, they are highly susceptible to electromagnetic noise interference from high-power equipment at construction sites. Seismic wave detection is also severely disturbed by the strong mechanical vibrations of shield tunneling, making it difficult to carry out accurate detection.",
-            "On the other hand, most traditional detection needs to stop the engineering operations, making it difficult to achieve uninterrupted detection during the tunneling process. In real-world engineering practice, risk alerts mostly depend on tunneling machine readings and engineers' experience, with geophysical techniques used only as a backup.",
-            "\"Muon imaging is not a new concept. It has already been applied in mineral exploration, cultural relic protection, and dam monitoring, but it has always been difficult to bring into dynamic shield tunneling sites,\" said Yang Yuzi, a researcher at Lanzhou University.",
-            "Natural muons are produced by the interaction of primary cosmic rays with the atmosphere. They have extremely high energy, are almost unaffected by electromagnetic fields, vibrations, temperature and humidity, and have penetration capabilities ranging from tens to hundreds of meters. However, their flux is limited, and traditional schemes require weeks or even months of static acquisition.",
-            "To fit the equipment inside shield machines, which vibrate and are hot, humid and cramped, the research team had to adopt innovative approaches to reconstruct the full software and hardware systems.",
-            "At the hardware level, the team developed dedicated detection equipment for the harsh working conditions inside shields, designed shock-resistant, dust-proof, and moisture-proof protective enclosures, and achieved plug-and-play operation. They relied on embedded units to complete real-time data transmission and intelligent cloud processing, enabling the equipment to operate stably over the long term.",
-            "[continua sulla fonte originale]"
-          ]
-        },
-        {
-          "title": "World's highest dam enters full-capacity operation in Sichuan",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04MFo0Y1JLaE0tZXF3RTBEclhnaTNubHZONUNfaW9HMkVHN0I1WGJ1VXpwbmJXdl85NjdjMjRBRlQ0M1RmNV9XSlRHaUR1ZkNDdmNtd3Rla1FsLWpzdFRNVkg1dWt2azBBc3BGZURRUzRJSjYxNFB1aWpYcy1tUQ?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 07:18:51 GMT",
-          "source": "China Daily",
-          "text": [
-            "The Shuangjiangkou Hydropower Station in Sichuan province, home to the world's highest dam, entered full-capacity operation on Monday.",
-            "All of its four units began to generate power after Unit 1 completed a 72-hour trial run on Monday.",
-            "With a total installed capacity of 2 million kilowatts, or 500,000 kW per unit, the station aims to support energy security and the development of a new energy system in Southwest China.",
-            "Developed and built by China Energy Investment Corp, the station is located in the Aba Tibetan-Qiang autonomous prefecture. Its dam stands at a designed height of 315 meters, making it the tallest dam in the world. It is designed to generate an average of around 7.7 billion kilowatt-hours of electricity annually and cut carbon dioxide emissions by approximately 7.18 million metric tons each year.",
-            "As a key regulating reservoir and flagship hydropower project on the upper reaches of the Dadu River, the facility's primary function is power generation, with flood control as an additional benefit.",
-            "With a total storage capacity of 2.9 billion cubic meters, the station fills the gap of a leading reservoir on the main stream of the Dadu River, enabling the cascade hydropower cluster to regulate water volumes across seasons.",
-            "Construction began in 2015, and its first unit was put into operation in June 2026. The project was built amid formidable challenges, including the high altitude, steep slopes, and frigid alpine conditions."
-          ]
         }
       ]
     },
@@ -355,6 +279,72 @@
       "status": "ok",
       "feedUrl": "https://www.sixthtone.com/rss",
       "items": [
+        {
+          "title": "China to Tighten Rules for Power Banks on Flights, Again",
+          "link": "https://www.sixthtone.com/news/1019409/China to Tighten Rules for Power Banks on Flights, Again",
+          "pubDate": "Dec 18, 2026",
+          "source": null,
+          "text": [
+            "China has proposed stricter safety requirements for power banks on flights, its third major regulatory update on the devices since 2025, raising concerns that travelers may once again have to replace devices to comply with recent regulations.",
+            "The proposal, published Dec. 11 and open for public comment until Dec. 24, would require power banks on all flights departing from the Chinese mainland to meet a national safety standard issued in March as well as bear the China Compulsory Certification (CCC) mark.&nbsp;",
+            "On Wednesday, the Civil Aviation Administration of China (CAAC) said through its official news outlet that the proposed restrictions came in response to frequent incidents in which power banks caught fire or emitted smoke on board aircraft. It noted that devices certified under previous standards were “entering the middle or later stages of their service lives, with their safety performance deteriorating significantly.”",
+            "In June 2025, the CAAC began requiring power banks carried on domestic flights to bear the CCC mark, a domestic legal certification guaranteeing product quality. The move followed a recall of over 1.2 million power banks by major Chinese brands Romoss and Anker due to faulty battery cells.&nbsp;",
+            "China then issued its first mandatory national safety standard specifically for power banks in March. While previous CCC certification covered electronic devices and lithium-ion batteries that met general safety standards, the dedicated standard introduces stricter battery safety tests. It also requires devices to monitor battery conditions in real time, record abnormal operating data, and cut off or throttle charging if something goes wrong.&nbsp;",
+            "During a transition period, manufacturers can obtain CCC certification under either the old or new standards. From April 1, 2027, compliance with the new standard will be mandatory for all power banks sold in China.&nbsp;",
+            "The latest proposal, however, could prevent travelers from carrying their existing CCC-certified power banks on flights if the devices do not meet the new standard.",
+            "Many consumers had already replaced older, uncertified power banks with CCC-certified ones to comply with last June’s flight restrictions.&nbsp;",
+            "On Thursday, a hashtag questioning whether the new rules “risk undermining consumer trust” trended on microblogging platform Weibo, garnering more than 3.2 million views as of Friday. Many commenters expressed their frustration at having to buy updated power banks yet again.",
+            "“If a power bank isn’t allowed on flights, it shouldn’t be available for me to buy in the first place, instead of constantly telling consumers what they can and can’t use,” read one Weibo post that received more than 31,000 likes.",
+            "“I’ve already bought three power banks because the rules keep changing … I’m really getting angry,” another user wrote.&nbsp;",
+            "Adding to consumers’ frustration, power banks that meet the new standard cost 20% to 30% more, according to domestic media, as stricter safety tests drive up production costs.",
+            "An implementation date for the draft regulation has not yet been specified.&nbsp;",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "On Doctor’s Orders, Shanghai’s Elderly Spend a Day at the Museum",
+          "link": "https://www.sixthtone.com/news/1019399/On Doctor’s Orders, Shanghai’s Elderly Spend a Day at the Museum",
+          "pubDate": "Dec 17, 2026",
+          "source": null,
+          "text": [
+            "SHANGHAI — For five Mondays this summer, Chen, 89, left her nursing home in Shanghai to attend therapy sessions for people with cognitive impairment.",
+            "She painted, played musical instruments, and listened to the sounds of a primeval forest, all within the city’s museums.",
+            "At the forest-themed exhibit, titled “Only the Trees Know,” the group listened through headphones to recordings of gurgling water, insects, and birds captured by ecologists. Palm trees based on flora from primeval times towered above them as a nearby device released scents of snow-covered fir trees, burnt branches, and rain-soaked earth.",
+            "“The sound is like something you might play at bedtime. Listening to it makes me sleepy,” one woman said, laughing as she squatted down.",
+            "By the end of the five sessions, Chen, who asked to be identified only by her surname, was reluctant to leave, despite initially having low expectations.",
+            "“My biggest takeaway is that I feel good and happy after taking part,” she said. “The museum makes me feel relaxed.”&nbsp;",
+            "Launched in June by the Shanghai Mental Health Center (SMHC) and the Shanghai Science and Technology Museum, the initiative seeks to make mental health support more accessible by bringing therapy into public spaces.",
+            "Shanghai plans to add 20 more therapy venues next year, including parks, libraries, and concert halls. But questions remain about how to measure the benefits of such interventions and whether they last.&nbsp;",
+            "At another therapy session in August at the Shanghai Natural History Museum, six seniors improvised on musical instruments, shaking seed wind chimes, beating African drums, and ringing bells.",
+            "Yang Yongping, whose 89-year-old mother participated in the session and lives in a local nursing home, told Sixth Tone that her mother had previously joined a painting class and loved it. “Today, she’s happiest playing instruments and singing along,”​ she said.&nbsp;",
+            "Though her mother’s memory has declined, Yang said, she remains responsive to movement-based activities. When she lived alone, she often felt down and ate irregularly. “Sometimes the food wouldn’t be thrown out even after a week.”",
+            "Her mother’s mood improved after she moved into a nursing home and began participating in group activities, Yang said.&nbsp;",
+            "She added that she hopes more museum therapy programs will be offered in the future. “Otherwise, the elderly get depressed when they have nothing to do. Being alone is not good.”&nbsp;",
+            "Zhang Dandan, a doctor and music therapist at Xinhua Hospital, affiliated with Shanghai Jiao Tong University School of Medicine, said museum therapy brings clinical methods into public spaces, making them accessible even to those whose symptoms do not warrant a clinical diagnosis.",
+            "“This demedicalization is the advantage of museum healing — it lowers psychological defenses and lets healing happen naturally through aesthetic experiences,” Zhang said.&nbsp;",
+            "She noted that patients often struggle with clinical mindfulness — a form of therapy in which the person focuses on the present moment, not letting their thoughts stray — but musical museum experiences, like the one attended by Yang’s mother, help them stay engaged.",
+            "[continua sulla fonte originale]"
+          ]
+        },
+        {
+          "title": "For Just $1.50, Tourists Entered China’s Off-Limits Temples",
+          "link": "https://www.sixthtone.com/news/1019408/For Just $1.50, Tourists Entered China’s Off-Limits Temples",
+          "pubDate": "Dec 17, 2026",
+          "source": null,
+          "text": [
+            "Tourists in northern China’s Shanxi province have been paying as little as 10 yuan ($1.50) to enter ancient temples closed to the public, exposing gaps in the protection of some of the country’s most valuable cultural heritage.",
+            "An undercover investigation published Tuesday by the Xiaoxiang Morning Herald found that travel agencies and local caretakers were charging visitors for unauthorized access to protected historic sites. Inside some temples, visitors could get close enough to touch centuries-old murals, while one tour guide was seen smoking.",
+            "Local cultural and tourism authorities in Jinzhong, where the temples are located, launched an investigation with police Tuesday evening and pledged to inspect all heritage sites closed to the public under their jurisdiction.",
+            "According to official figures, Shanxi has 531 nationally protected cultural heritage sites and approximately 28,000 ancient buildings, both the highest numbers of any province in China. Some temples remain closed to the public because of unfinished restoration work or compromised structures, according to experts.&nbsp;",
+            "The report focused on a travel agency promoting “exclusive access to historic architecture” in Shanxi on social media. The agency later claimed to have contact information for heritage protection officers at all of Shanxi’s protected cultural heritage sites.",
+            "After contacting the agency under the guise of a tourist, the reporter found it charged 200 yuan for access to each of four ancient temples in Shanxi’s Pingyao County dubbed the “Four Most Difficult to Visit” by social media users for their restricted access. The agency told the reporter the money was used to “smooth things over” with various parties, including heritage protection officers, and reminded the reporter not to post photos of the sites online. They also warned that entry could not be guaranteed if “inspectors were in the area.”",
+            "Pretending to be a tourist, the reporter also gained access to Dongyue Temple, a nationally protected cultural heritage site in Jiexiu City, after paying 10 yuan to its 70-year-old caretaker. The reporter also gained access to other temples in Jiexiu and Pingyao, but the report did not specify how much they paid.",
+            "When the reporter contacted tourism authorities in Jiexiu and Pingyao pretending to be a prospective visitor to local temples, officials denied that access could be arranged for a fee.",
+            "Sixth Tone found posts with photos and videos of several of the province’s closed sites circulating on social media. Some included descriptions from users claiming that access depended on “luck” or whether visitors encountered a “more accommodating caretaker.”",
+            "Liu Bo, a lawyer at Hunan Sixin Law Firm, told domestic media that the transactions could constitute illegal activity if cultural relics were damaged during the visits. He said staff responsible for oversight could face administrative disciplinary action or, in serious cases, criminal liability for dereliction of duty resulting in damage to or loss of valuable cultural relics.",
+            "[continua sulla fonte originale]"
+          ]
+        },
         {
           "title": "Achoo! Can a Father’s Nursery Rhymes Help Keep Shanghainese Alive?",
           "link": "https://www.sixthtone.com/news/1019407/Achoo! Can a Father’s Nursery Rhymes Help Keep Shanghainese Alive?",
@@ -457,176 +447,88 @@
             "A review by business news outlet Caixin in May found that 118 of the 147 universities given double first-class status as part of a central government funding and development initiative have introduced formal procedures to allow visitors, up from just 75 in January 2024.",
             "[continua sulla fonte originale]"
           ]
-        },
-        {
-          "title": "Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
-          "link": "https://www.sixthtone.com/news/1019384/Pet Project: Chinese Students Turn Crop Stalks into Cat Litter",
-          "pubDate": "Dec 14, 2026",
-          "source": null,
-          "text": [
-            "A team of Chinese university students has developed a cat litter made from discarded crop stalks, offering farmers a potentially profitable outlet for agricultural waste and cat owners a lighter alternative to conventional clay litter.&nbsp;",
-            "Made from 70% crop straw, the litter clumps within seconds when wet, absorbs odors, and weighs about half as much as an equivalent volume of clay-based litter, according to the team. It is expected to be priced similarly to tofu litter, a popular plant-based alternative in China retailing for around 7 to 14 yuan ($1 to $2) per kilogram.",
-            "The undergraduate students, from Shandong Normal University’s School of Chemistry, Chemical Engineering and Materials Science in eastern China, won a top prize at a national college student entrepreneurship competition last month and have since secured orders totaling 30 metric tons, domestic media reported.&nbsp;",
-            "Plans for a production line in northwestern China’s Gansu province have received local government approval, while work to convert a separate facility in Shandong, with a planned annual capacity of 3,000 metric tons, is expected to be completed by the end of December.&nbsp;",
-            "The new litter offers a potentially novel way to use leftover crop straw, which the country began to allow controlled burning of in 2025 after years of bans due to air pollution. Straw can also be shredded and returned to fields, or processed into animal feed and industrial fuel, but limited storage space and high transport costs remain challenges.",
-            "When team leader Ma Luyao joined lecturer Liu Ming’s research lab as a freshman at Shandong Normal University in 2023, the lab had already developed a technique for grinding crop straw into powder and had explored using it to make biodegradable plastics, animal feed, and fuel. But bringing those products to market would take considerable time and investment.",
-            "Ma, who owns a cat, suggested turning their attention to pet products. The team eventually settled on cat litter.",
-            "Straw powder doesn’t clump easily on its own, and using enough guar gum — a common binder in cat litter — would be costly. While exploring alternatives, the team tried starch that had accidentally been left to ferment in the lab and found that it bound well.",
-            "The team conducted further experiments and distributed free samples to local cat owners and pet supply stores, refining the formula and production process. The final formula cost 70% to 80% less than the version using guar gum.",
-            "Liu told domestic media that straw purchased for just over 200 yuan per metric ton could be worth 2,000 yuan once processed into the litter.&nbsp;",
-            "(Header image: Visuals from Weibo and VCG, reedited by Sixth Tone)"
-          ]
-        },
-        {
-          "title": "Earthquake Kills at Least 61 in NW China as Snow Hampers Rescue",
-          "link": "https://www.sixthtone.com/news/1019393/Earthquake Kills at Least 61 in NW China as Snow Hampers Rescue",
-          "pubDate": "Dec 13, 2026",
-          "source": null,
-          "text": [
-            "A magnitude 5.8 earthquake in northwestern China’s Gansu province has killed at least 61 people, with freezing temperatures and heavy snowfall hampering rescue efforts.",
-            "The earthquake struck Huining County in the city of Baiyin at 5:13 a.m. Monday at a depth of 10 kilometers, while many residents were still asleep.&nbsp;",
-            "As of 1 p.m., 59 people had been killed and 116 injured in Gansu, with another two killed and five injured in the neighboring Ningxia Hui Autonomous Region, state news agency Xinhua reported.",
-            "Gansu has mobilized 900 fire and rescue personnel and dispatched 42 ambulance teams comprising 126 emergency medical workers. Several homes in the towns of Laojunpo and Pingtouchuan suffered structural damage or collapsed.&nbsp;",
-            "By 7 a.m., several trapped residents had been rescued and taken to hospitals, state broadcaster CCTV reported. In Ningxia, rescue teams have been deployed to Xiji County, where houses have also collapsed.",
-            "Central authorities have activated Level II emergency responses for earthquake rescue and disaster relief, the second-highest level in China’s four-tier emergency response system.",
-            "With snowfall forecast to continue into the evening, transportation authorities are clearing snow and ice from highways leading to affected areas and inspecting bridges, tunnels, and slopes for damage.",
-            "Hao Nan, head of Zhuoming Information Aid, a nonprofit specializing in disaster information management, said freezing temperatures posed the greatest challenge to rescue efforts, followed by difficulties accessing villages by road.",
-            "Several villages lie within five kilometers of the epicenter. Three nearby towns and townships — Laojunpo and Pingtouchuan in Gansu, and Zhenhu in Ningxia — have a combined population of more than 27,000, according to China’s 2020 census. The area has an average elevation of around 1,945 meters.",
-            "In a preliminary assessment, Zhuoming said homes in the area are mainly built of brick, concrete, and rammed earth, alongside traditional cave dwellings. Some of these structures have poor earthquake resistance.",
-            "The organization warned that the rugged terrain of the Loess Plateau could amplify the effects of the earthquake, obstruct rescue efforts, and increase the risk of secondary disasters such as landslides.",
-            "The epicenter lies less than 20 kilometers from a cluster of lakes formed by landslides during the 1920 Haiyuan earthquake, the organization said.",
-            "Zhuoming estimated that more than 10,000 people could need temporary housing for an extended period, while tens of thousands could require emergency shelter.",
-            "(Header image: Firefighters evacuate residents after a magnitude 5.8 earthquake struck Laojunpo Town, Huining County, Gansu province, Dec. 14, 2026. Xinhua)"
-          ]
-        },
-        {
-          "title": "Chinese Music in Video Games Is More Than a Soundtrack to China",
-          "link": "https://www.sixthtone.com/news/1019383/Chinese Music in Video Games Is More Than a Soundtrack to China",
-          "pubDate": "Dec 13, 2026",
-          "source": null,
-          "text": [
-            "If you hear an erhu (a two-stringed fiddle), a pipa (a Chinese lute), or a pentatonic melody in a video game, chances are your character is walking through the streets of Hong Kong, as in the action-adventure game Sleeping Dogs, or exploring a Chinese-themed setting, such as the fictional skyscraper of Lijiang Tower in the multiplayer first-person shooter Overwatch. Alternatively, the developer may have released special content for Chinese players, as exemplified by the “Painted Face” music kit in the first-person shooter Counter-Strike: Global Offensive.",
-            "This association is understandable, but it also reveals a limitation: In most video games, Chinese music is tied to an explicitly Chinese visual or narrative setting.",
-            "Rockstar’s action-adventure game Grand Theft Auto VI (GTA 6), released last month to glowing reviews after 13 years in development, tells a different story. While driving in the game, players can tune in to radio stations that simulate real-world broadcasts. To the surprise of Chinese players, Hong Kong singer George Lam’s 1987 Cantonese hit “Gan Ai Gan Zuo” appears on the game’s Kaleidoscope FM, a station blending global pop, funk, and retro dance tracks. The song earns its place on its own merits, its energy perfectly suited to the game’s wild, retro atmosphere.",
-            "“Gan Ai Gan Zuo,” also known as “Dare to Love, Dare to Do,” was originally an adaptation of “Nothing’s Gonna Stop Us Now,” released by the American band Starship in 1987. Nearly four decades later, Lam’s explosive Cantonese rendition has found its way back into American popular culture, reversing the original direction of cultural exchange.",
-            "In GTA 6, Chinese music has broken free from the “Chinese-style” stereotype. It does not serve as background music signaling to players that “you are in China.” Instead, it is recognized in its own right as a piece of popular music in one of the world’s biggest video games. It demonstrates how Chinese music can complement scenes that have no connection to China.",
-            "If Lam’s song represents the globalization of Chinese music, then pianist Yuja Wang’s involvement in GTA 6 points to the growing cultural authority of Chinese musicians.",
-            "According to an Instagram post by Wang, she was asked to host and curate the tracks featured on Symphony FM, the game’s classical music radio station, including recordings of her performances of the finale of Prokofiev’s Piano Concerto No. 2 and Ravel’s “La Valse.”&nbsp;",
-            "Significantly, Wang, a Chinese pianist, sits behind the radio microphone, introducing Western classical music masterpieces to a global audience of players as they cruise the game’s streets. In this context, her work has directly helped to shape the musical identity of a Western cultural product.",
-            "Earlier attempts to bring Chinese music into Western games, from arrangements of the traditional folk song “Mo Li Hua” (“Jasmine Flower”) in the strategy game Civilization to orchestral themes for Chinese characters in the multiplayer shooter Valorant, have largely treated Chinese music as a novelty or a marker of cultural identity.",
-            "[continua sulla fonte originale]"
-          ]
         }
       ]
     },
     "globaltimes": {
       "status": "ok",
-      "feedUrl": "https://news.google.com/rss/search?q=site%3Ahuanqiu.com%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
+      "feedUrl": "https://news.google.com/rss/search?q=site%3Aglobaltimes.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
       "items": [
         {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5cjVjeFBEZmhJRHJ0aDJDT0NwaTkyUWRjbXdCeEpJaXFSdm8tOUpnYU4wV21PcUdXWUtxNU1kdkNvU0xxV1VJLWs4Um14dW01T0g1NUY1WTl0QnNaVVhz?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 05:52:36 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "【环球网报道】日本陆上自卫队一名队员今年9月遭包括现役自卫队员在内多人连续施暴数日后死亡，事发两个多月才对外公开，引发日本民众强烈质疑。据共同社等日媒最新报道，日本首相高市早苗12月16日在对此作出公开回应时，批评日本防卫省称其应就此事“深刻反省”，有关言论在日本网络上再次引发争议，不少日本网民认为，高市的言论是在试图“甩锅”。",
-            "据报道，高市早苗16日在结束美国之行之际召开的记者会上被问及：日本自卫队员死亡事件长达约两个半月未向首相汇报，这是否存在问题？她回答说对此次事件高度重视，对死者及其家属表示哀悼和慰问。高市还补充说：“我认为，包括向我汇报的方式在内，防卫省必须进行深刻反省，思考应做出改进的地方。”",
-            "据报道，日本内阁官房长官木原稔14日曾在记者会上声称，高市早苗12月8日，也就是这起事件被媒体曝光当天才收到有关报告。",
-            "高市早苗的最新回应很快在日本网络上引发争议，不少人认为，她的言论是在试图“甩锅”。有日本网民表示，作为日本首相，高市早苗是最高责任人，她完全没有自己应该负责的自觉，最应该反省的就是她自己。",
-            "还有人直言不讳，高市是在“蜥蜴断尾”，试图将此事的责任推给防卫省和防卫大臣小泉进次郎。",
-            "据日媒此前报道，该事件受害者25岁，军衔为三等陆尉，隶属青森县陆上自卫队弘前驻屯地。据日本媒体报道，今年9月19日至22日，他和多名现役队员以及一名退役人员在长野县松本市一处山区进行所谓“私人训练”，9月24日返回青森县家中后因伤势过重死亡，全身有多处鞭子和竹刀造成的伤痕。警方初步判定，他生前遭受暴力殴打。",
-            "这起事件12月8日被日媒曝光，小泉起初拒绝回应，称“不就个别事件作答”。随着外界关注度上升，小泉公开道歉，并称在受害者死亡次日就已接到报告。本月14日，小泉声称，他先前收到的报告称受害者“在格斗比赛后死亡”，在媒体曝光后才获知真相。然而，小泉17日在国会上承认，在12月8日前，他一共收到过3次有关该事件的报告。被国会议员问及“你是否意识到需要辞职来承担责任”时，小泉回答说：“这件事我难辞其咎，我自己将考虑是否引咎辞职。”",
-            "版权作品，未经环球网 huanqiu.com 书面授权，严禁转载，违者将被追究法律责任。"
-          ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5QWRwdkdYM0twbDI1aEFxeDJ0emNjbFRnR0ZoN3p3cUFGa2lOaTZLYkstYi1hSE9LRFVGN3Z5ZUJvc0RGRllCbTFuZ3ZHMllubmtjNTlmQ2V4a0ZZOXVv?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 05:00:24 GMT",
-          "source": "Huanqiu.com",
-          "text": [
-            "【环球网报道 记者 闫珮云】据路透社等外媒报道，美国加利福尼亚州洛杉矶市附近丰塔纳市警方近日追回价值超过2亿美元的英伟达被盗芯片，两名嫌疑人被捕。",
-            "据报道，丰塔纳市警方当地时间15日表示，附近安大略市警方上周接到报案称，一辆半挂卡车被盗，警方随后展开行动，在高速公路上截停了被盗卡车，并逮捕了25岁的司机阿姆林德·辛格。",
-            "随后，调查人员又锁定两辆涉嫌尾随这辆被盗卡车的车辆，并在洛杉矶西北部找到了第二辆被盗的挂车，逮捕了第二名嫌疑人，36岁的帕塔普·拉纳·巴努。",
-            "当地警方声明称，被追回的货物为英伟达芯片，预估零售总价值超过2亿美元。警方并没有说明被盗芯片的具体型号，也没有说明这两车芯片是否与近期其他英伟达产品被盗案有关。",
-            "美联邦移民机构称，辛格和巴努是非法入境美国的印度公民。另据美国福克斯新闻报道，美国移民与海关执法局（ICE）已向地方政府提交了对二人的拘捕令。美国联邦调查局（FBI）正从国家安全角度对该案展开调查。",
-            "FBI和国土安全部尚未对此事作出回应。美联社称，调查人员正努力确定这起盗窃案是否涉及更大规模的犯罪活动，以及还有哪些人可能参与其中。",
-            "美联社提到，美国货车运输协会表示，窃贼有时会冒充货车运输公司人员，设法直接提取贵重货物后驾车逃离。据美国运输研究机构称，2023年美国约有2/3的汽车运输公司遭遇过盗窃事件，且大多数被盗货物都未被追回。",
-            "版权作品，未经环球网 huanqiu.com 书面授权，严禁转载，违者将被追究法律责任。"
-          ]
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZZTZ3TkgwVkpwMlVObk1nTnJ1ZjhuR2RXX3hzbDF2ODdSUWY4RUx5WVVxLVpzN044SmVScERBOEh5TXVDQWRzbzNVWlU3ZnN5ZVdCRkdTU0NoM1RYM2pmbA?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 02:57:49 GMT",
-          "source": "Huanqiu.com",
+          "title": "What Japan fears most has finally come to pass",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLekRWSElFYlFkZEZtczAwQUozMVdWNmF0UDBrb2hxakZvX2NGQ3JxOVhmbVdLdGFsNWhvR2wxb0N4cjhHWGZXQll4V2FVSnBrUWk5b2lUQUpuenBaVmY2MkFn?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 14:43:00 GMT",
+          "source": "Global Times",
           "text": null
         },
         {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xNk4xaXNySXh3UEt2clFXUk95OFV6ZW1jMEZCZGduckJZTHdyaTQzSHBaNmd1MkxoS2tPSUoxOUwzcUtOWEZvLXpwMGpNdVpUMWNyOW5HeVNSZ1FGSFg4?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 00:08:41 GMT",
-          "source": "Huanqiu.com",
-          "text": null
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ocEw1NmlUYVowNjByZ2dGNzZ0X2pBZG5kaWtuNFRkaHBkTmxfaVJWcERicE0wcjMyNXI0MktuUlEza25DNXZyWk5ubl9jUkNLaWVROVVuSW4?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 15:20:38 GMT",
-          "source": "Huanqiu.com",
-          "text": null
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yeDNMbW15dVg1cUF2V1ZEQVd3RUo3Q2lVaUpDaUY2c1h1LXRGQzNGdXhZQWVwaHkyU1FWcmo5WDAzNmJ1VTVFcXBnSE5zVHVWNnVRSmdn?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 15:13:27 GMT",
-          "source": "Huanqiu.com",
-          "text": null
-        },
-        {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16aEU1RE9hVnc4VE9xcXJyZ0R0NFo3VXh4c016cC1hRFVURFdWWGJhYzhnaXROcmtXZWVoRG9IUkdpbm1qdEx6ZFNLelBWbzFwb3ZTclV4NGNjZEVicWlYOQ?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 07:32:51 GMT",
-          "source": "Huanqiu.com",
+          "title": "China launches two centers to strengthen space safety management, intl cooperation",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfdlVKMU9YXy1EbzlNNklhVG1hZWtZaF9KZ1R2SHN1NXBVRGl3MUFtdF9KZk9qdWRzd0UzTlBXLUhBd1QwNnJPRF9MaDExeEFFWFVJdWRiZzY1eWtXOWY2VU9n?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 03:48:00 GMT",
+          "source": "Global Times",
           "text": [
-            "备受关注的年度影片《复仇者联盟5》16日在中国率先上映。这部集结了多个宇宙、数十名超级英雄的最新漫威作品，能否续写7年前《复仇者联盟4：终局之战》的辉煌，再度冲击全球票房冠军，成为2026年年末世界影坛的一大悬念。而回看今年超级英雄电影的票房表现，以及整个漫威宇宙第四阶段的观众口碑，这部《复联5》显然无法成为超英片的救命稻草。",
-            "《复仇者联盟5》在中国的上映时间比北美市场还要早2天，这也体现了片方对中国市场的重视。毕竟2019年的《复仇者联盟4：终局之战》在中国拿下42.4亿元人民币票房，约占其全球票房的22%，贡献度仅次于北美市场，是其最大的海外票仓。",
-            "如今7年过去，《复仇者联盟5》在全球仍有一定号召力和市场潜力，尤其是小罗伯特·唐尼、克里斯·埃文斯、克里斯·海姆斯沃斯等主演悉数回归，X战警和神奇四侠“跨宇宙”加盟，有望为这个IP带来更高人气。",
-            "据猫眼专业版统计，截至15日9时，《复仇者联盟5》预售票房达2.57亿元，16日当天的排片占比达80.3%，想看人数为145万。不过，《复联5》没有像《复联4》那样开启零点场，而是从16日9时才正式放映。其中IMAX、杜比等巨幕厅最受欢迎，一些放映条件更好的影院票价甚至升至200元以上。",
-            "为了给影片预热造势，迪士尼和漫威影业还在多地打造了实体宣传广告，巨大的绿色标志出现在城市街头。对于影院方来说，年末上映的《复联5》和《沙丘3》被视为冲刺全年票房的最大倚仗，据“IndieWire”网站报道，全球最大的院线AMC透露，该院线这两部影片的全球预售票房均达1亿美元。",
-            "不久前，《复联5》还在上海举办了“影迷盛典”、主创见面会暨片段观影礼，唐尼、埃文斯、海姆斯沃斯和漫威影业总裁凯文·费奇来到中国，与中国影迷和媒体见面互动，解答有关新片剧情、幕后信息以及IP发展前景等问题。至于人们最关心的剧情，漫威对外公布的简介仍是“三个宇宙的超级英雄被推向一场致命的碰撞，面临前所未有的生存威胁”。",
-            "预告片中，前“美国队长”史蒂夫·罗杰斯回归复仇者联盟，来自其他宇宙的X战警和神奇四侠加盟，共同面对异常强大和神秘的新反派“毁灭博士”，其中埋藏的悬念不少。主创还建议粉丝把之前的漫威电影和剧集翻出来“补课”，毕竟哪怕是对于粉丝来说，漫威宇宙第四阶段的大多数新面孔和剧情还是十分陌生的。",
-            "而《复联5》上映前，一些变数给这一大热影片泼了冷水。作为前任复仇者联盟成员钢铁侠、现任反派“毁灭博士”的饰演者，小罗伯特·唐尼的回归本是最让漫威粉丝期待的，然而在不久前的伦敦活动现场，有视频显示他与其他演员见面时，没有同尚气的饰演者、亚裔演员刘思慕握手拥抱。还有网友结合唐尼2024年在奥斯卡颁奖礼时没有与亚裔演员关继威互动的镜头，怀疑他有歧视亚裔之嫌。",
-            "对于这些负面舆论，唐尼、刘思慕和漫威影业并没有公开回应，而是放出伦敦活动的后台视频，其中包含唐尼与刘思慕明显的搂肩说笑画面。唐尼也照常出现在上海的预热活动中，在现场摆出中式抱拳礼，给中国影迷签名并回答问题。13日，网络上又出现了另一场活动的花絮片段显示，唐尼走进直播间后第一个与刘思慕拥抱，这些镜头从侧面回应了网上对于他涉嫌歧视亚裔的猜测。",
-            "自2008年打造第一部《钢铁侠》电影以来，漫威已推出38部院线电影，全球票房总计超过350亿美元。全球影史票房TOP 10中有4部漫威电影，其中《复仇者联盟4：终局之战》以累计29亿美元票房位列影史第一。不过在《复联4》大获成功之后，漫威超级英雄题材的发展遭遇困境，尤其是美国队长退役、钢铁侠牺牲后，其他英雄角色的人气无法满足粉丝期望。",
-            "《蚁人3》《惊奇队长2》《美国队长4》等新片反响不佳，原定的漫威第四五阶段虽然开启了多元宇宙，但由于作品质量参差不齐，新英雄的能力难以服众，再加上《复联5》原定反派“征服者康”的饰演者乔纳森·梅杰斯遭遇丑闻，漫威选择重新召回旧将，重燃观众的信心。",
-            "2023年《银河护卫队3》落幕后，詹姆斯·古恩跳槽去了漫威的竞争对手DC影业，这个高人气超英团队也失去了主心骨。而在迪士尼并购二十世纪福克斯后，重新拿回了《神奇四侠》和《X战警》的版权，可以将这些角色融入漫威主宇宙之中。漫威手上可打的牌其实不少，就看如今他们在史蒂夫·罗杰斯的号召下再次“集结”后，能产生多少火花。",
-            "至于好莱坞另一家超级英雄大本营DC，其境况更加一言难尽。DC影业原本就发展得不如漫威，虽然挖来了古恩重启自家“超英宇宙”，但目前只有《超人》《泥面人》等为数不多的作品收获好评，尤其是今年暑期档的《超级少女》遭遇惨败，导致其母公司华纳信心不足。而华纳本身又被派拉蒙合并，高层经历震荡，詹姆斯·古恩与彼得·萨夫兰两位“DC掌门人”被剥夺管理权，“DC宇宙十年规划”大概率搁浅，未来前景黯淡。",
-            "从漫威和DC目前的状况来看，曾经热销全球的超级英雄电影在《复联4》达到最高峰后陷入了审美疲劳的衰退期，观众虽然享受这一类型带来的娱乐性，但也对套路化的剧情和人设感到厌倦。而作为一种流行文化产物，超英题材的兴衰本就具有周期性，想要重新吸引观众，片方和主创需要挖掘更多的创新点，像美剧《黑袍纠察队》之所以能走红出圈，正是因为对超级英雄的彻底颠覆。所以如今上映的《复联5》显然不是超英片的救命稻草，这一类型的影片仍需要更深层次的革新。",
-            "版权作品，未经环球网 huanqiu.com 书面授权，严禁转载，违者将被追究法律责任。"
+            "China's Kuaizhou-11 solid-fuel carrier rocket successfully blasted off from the Jiuquan Satellite Launch Center in Northwest China on ...",
+            "The arrival of Pakistan's first astronaut at China's space station has recently drawn attention from foreign media, including ...",
+            "Preparations for the upcoming Shenzhou-24 crewed mission are progressing smoothly, with winter-proofing measures, upgraded launch facilities and a ..."
           ]
         },
         {
-          "title": "- Huanqiu.com",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZF9CUVY4bmd5VDFQYmhCWDRlaTJMcW9FT2lwZ3FsbmEybW9DQ3NOZVdEQ1FDRDhmYVg1U3hwaFFGd1RCTkxKbGx4cm94ak5GTjFyRVlXWXRMYWkzTFFB?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 00:28:13 GMT",
-          "source": "Huanqiu.com",
+          "title": "Shanghai-Taipei City Forum held despite DPP obstruction",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Dek5nNV9KMDViQXNJOWVGQ1ZjM19CVjJLRk1LbWdjMmVhOUpYM3JxQkpRM1RQM2xzWnRmMFNuTGVSUFJtbTJvUFY2em1PRWxsd0tYaTR6dFVHUDNfaU1qREpB?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 15:20:00 GMT",
+          "source": "Global Times",
+          "text": null
+        },
+        {
+          "title": "CAS Space's Kinetica-1 completes second sea launch 15 days after first, highlighting shift toward routine commercial launches",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVbWtZUXI4aDFsNkgxODNtTElDSS1IMkVDb21VZThxZ21xaWd5Y1hTVDNhZjF2cEVCeGNfUGpmNFEzLXVpR1JSR2ROQkNnQ3FYaXNkNWdXQ0JuN0hmSGtmaVVR?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 13:59:00 GMT",
+          "source": "Global Times",
           "text": [
-            "【环球时报特约记者 孙默】“食品消费税降至1%真的会便宜吗？”“两年后还能恢复至8%吗？”日本富士新闻网14日接连抛出两个疑问。日本国会参议院当天以126票赞成、117票反对的微弱优势通过消费税减税相关法案，决定自明年4月起，将食品消费税税率从目前的8%下调至1%，为期两年。尽管日本首相高市早苗希望借此缓解物价上涨给民众带来的生活压力，但从食品涨价可能抵消减税效果、餐饮业面临客源流失，到政府财政负担进一步加重，这项涉及约10万亿日元（100日元约合4.1元人民币）税收的减税政策在日本国内引发多重担忧。",
-            "食品消费税税率下调被高市早苗称作“夙愿”，但其自提出以来便饱受争议，各方博弈持续到了法案通过的前几天。据日本《读卖新闻》14日报道，就在3天前，消费税减税相关法案还因6个在野党的反对，在参议院特别委员会以一票之差遭到否决。在未掌握参议院过半数议席的情况下，执政联盟最终是靠着保守党及部分无党派议员的支持才促成法案通过。日本媒体普遍关注到，此次政府提交的法案在委员会遭否决后又在全体会议上获得通过的情况，是近47年以来首次。",
-            "最终形成的减税方案遭到来自多个阵营的质疑。立宪民主党参议员石桥通宏11日在国会列举了反对法案的四大理由，包括难以有效应对物价上涨、两年后恢复税率将给民众带来沉重负担、约七成国民无法获得配套补助金以及政府未明确长期财源。",
-            "就连投下赞成票的日本保守党也对减税方案颇有微词。据日本TBS电视台报道，该党党首百田尚树14日表示：“‘仅限两年’和‘1%’都不行，满分100分只能打50分。”",
-            "“减税带来的喜悦恐怕连一个月都维持不了。”据日本TBS电视台报道，东京都练马区一家超市的负责人秋叶弘道此前作为行业代表在国会接受质询时表达了上述担忧。另据日本富士新闻网报道，秋叶弘道近日又表示，为弥补更换商品价签等工作带来的额外人工成本，超市可能不得不减少特价促销活动。",
-            "在日本物价快速上涨的背景下，此次税收调整的有效性也受到质疑。日本瑞穗综合研究所今年8月的测算显示，减税预计可使日本两人及以上家庭平均每年减轻约5.6万日元的负担。然而，同一份测算显示，今年日本普通家庭的食品支出预计将增加约3万日元。如果食品价格持续以这一速度上涨，减税带来的减负效果将在两年内消失殆尽。该研究所经济学家井上淳表示：“民众可能并不会像预想的那样，切实感受到负担有所减轻。”",
-            "日本《朝日新闻》15日报道称，部分行业还开始担忧减税带来的“副作用”。报道提到，由于堂食不属于减税对象，税率仍维持在10%，届时堂食与外带食品的税率差距将从目前的2个百分点扩大至9个百分点。报道引述一名尚不确定能否获得补贴的餐饮企业相关人士的话表示，希望日本政府“能考虑到整个餐饮业，避免行业陷入低迷”。",
-            "日本国内舆论的另一个关注点在于“两年之后税率是否还能涨回去”。日本富士新闻网分析称，在2029年4月恢复原有税率之前，日本将于2028年夏季举行参议院选举。执政党内部已有声音担忧，如果届时经济形势不佳，又面临选举压力，政府恐怕无法如期恢复税率。",
-            "此外，日本野村综合研究所经济学家木内登英此前撰文表示，民众可能将恢复原有税率视为增税，进而产生强烈抵触情绪。如果临时减税最终演变为永久性减税，日本政府将难以确保财源。",
-            "事实上，即便是为期两年的减税，日本政府如何筹措资金也备受质疑。财务大臣片山皋月称，政府预计通过推动“日本版DOGE（政府效率部）”计划，重新审查企业税收优惠措施、补贴及基金，挤出逾1万亿日元。",
-            "然而，富士新闻网提到，尽管政府高层强调“一定能够确保财源”，但这10万亿日元的资金来源依然不明朗。日本经济团体联合会、日本商工会议所和经济同友会三大经济团体14日分别就减税法案的通过发表声明。经团联会长筒井义信称，虽然减税有助于减轻家庭负担，但他同时强调两年期限“从财政永续性与国民安心的角度来看必须严格遵守”，并表示经济界将坚决发挥监督政府运作的角色，要求政府在编列2027年度预算时尽快明确说明财源。",
-            "上述担忧为何屡屡被日媒提及？其大背景是日本不断恶化的财政健康状况。日本财务省数据显示，预计到2026财年（2026年4月1日至2027年3月31日）末，日本普通国债余额将达1145万亿日元。受利率上升等因素影响，日本本财年的利息支出将达到13万亿日元，较上一财年增加2.5万亿日元。",
-            "“这项政策严重缺乏对国家治理全局的考虑。”《日本经济新闻》15日发表社论称，日本社会保障支出将从2026财年的144万亿日元增至2040财年的约190万亿日元。在此背景下，日本政府却要削减作为社会保障稳定财源的消费税。该报认为，若高市政府不能尽快拿出确保社会保障财源的方案，恐难逃“不负责任”的指责。",
-            "版权作品，未经环球网 huanqiu.com 书面授权，严禁转载，违者将被追究法律责任。"
+            "Global Times reporter tracking China's space programs and cutting-edge science and technology projects.",
+            "CAS Space's Kinetica-1 Y16 carrier rocket blasts off from waters off Rizhao, East China's Shandong Province, at 12:21 pm on November 16, 2026. Photo: Courtesy of CAS Space",
+            "China’s commercial rocket developer Kuaizhou Aerospace has made fresh progress on reusable liquid-propellant rockets, with its independently developed ...",
+            "Chinese defense equipment, ranging from air defense missile systems to long-range multiple rocket launchers, reportedly featured at Burkina ...",
+            "What will the next generation of Chinese launch vehicles look like? At the 16th Airshow China in Zhuhai, ..."
           ]
+        },
+        {
+          "title": "‘Liaoning’ carrier group sets new record with over two months of far-sea training, expert highlights China's growing carrier endurance",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjR3FqT0dPdUdqS3RISG1FTy1hOFlEQkhTRm1BRHduZVRMelpHdE1xa1N2MkgwMDBKakRyTGhTWGNXdUlOMXpOeEJrbFRmV0M2TlV6LTNaNVJhMzJzR2RhOFdn?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 13:54:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "The Liaoning aircraft carrier File photo: VCG",
+            "The Chinese People's Liberation Army (PLA) Navy Liaoning carrier task group, currently training in relevant waters of the ...",
+            "The Chinese PLA Navy on Wednesday sent the Liaoning Carrier task group to the waters of the Western ...",
+            "On Monday, the Chinese People's Liberation Army (PLA) Navy's Liaoning carrier group returned to its home port after ..."
+          ]
+        },
+        {
+          "title": "Musk challenges claims China's power growth is mainly coal-driven, predicts solar generation will surpass coal in 3-4 years",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81WUR4ZGpPZEo5WjM5SUptbXFCS1dfNE43WFpqZ0xjaWJXT29BekdiZnB0UlJMWldGWGlPT044b0tlcWs0QXo0aDQ3V3MzbHBIb2pGTXZLWExodnF2OXVvUVd3?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 07:45:00 GMT",
+          "source": "Global Times",
+          "text": [
+            "This photo taken on May 3, 2026 shows an aquavoltaic power station in Qiaoji Village of Bengbu City, East China's Anhui Province. Photo: Xinhua",
+            "China will accelerate the development of new types of energy storage during the 15th Five-Year Plan period (2026-2030) ...",
+            "China has established the world's largest carbon emissions trading market, with cumulative trading volume in its national carbon ...",
+            "China General Nuclear Power Group (CGN) announced on Monday that construction of a 50 MW trough-based concentrated solar ..."
+          ]
+        },
+        {
+          "title": "Xi says 2026 a historic and landmark year in China-US relations",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CRzBBeTZJUDZnMS1JcVdRYmVHUVZpdW9nQ3lqQS1hc2pIYjBaRHdhYTVqblI2SU50YkRYZzNCTnNodDlsNkt6SS1YSGtselhZSmd6V2pLOHE0LVlBQ0lJZVRR?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 06:01:00 GMT",
+          "source": "Global Times",
+          "text": null
+        },
+        {
+          "title": "Doral Declaration released at G20 Miami Summit",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1OVVlPNHBpM1pBRDQ4ZnB1VUV0WU5PMFJUNEp2RmxXU01DVzB1SThBV0NwTHppd0htV2JkMktnSHZyaXpjYnEwSFc5UmUwQWFiRHI5MDJxSHN2VTVYUU4tX0tB?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 01:54:00 GMT",
+          "source": "Global Times",
+          "text": null
         }
       ]
     }
@@ -636,134 +538,135 @@
     "feedUrl": "https://news.google.com/rss/search?q=China%20-site%3Anews.cn%20-site%3Aenglish.news.cn%20-site%3Apeople.com.cn%20-site%3Apeople.cn%20-site%3Anews.cctv.com%20-site%3Achinadaily.com.cn%20-site%3Acaixin.com%20-site%3Acaixinglobal.com%20-site%3Athepaper.cn%20-site%3Asixthtone.com%20-site%3Ahuanqiu.com%20-site%3Aglobaltimes.cn%20when%3A5d&hl=en-US&gl=US&ceid=US:en",
     "items": [
       {
-        "title": "Ex-Marine accused of training Chinese pilots extradited to US from Australia",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzNITC15OV9haEVyNDgxWkNodGo2VG1aRFpEWlhia1JOLUJPbTV2Mi1JY0ktVDRXWFR5dHNVTjN0OEY3MGoyMXpfSkJfUGtEQnVfZXViOGFCdlZuZDhEbEZlSHlWXzQ1NUs2NVFlNEpraXVNTFVFelNPOGNtN2RqdDJKdDFQZXB1WHp2YnBlRTY4Q25CemhlVk14cFBwTmJRRC1pZE9JNnVTWTBkcFIxTWVnR2ZTdlI4OFJraQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 10:46:51 GMT",
+        "title": "China stocks lose their lustre as AI euphoria gives way to hard reality",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:36:28 GMT",
         "source": "Reuters",
         "text": null
       },
       {
-        "title": "China signals extension of US trade war truce",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWMzTTFjTFZqRkpUa3Zmc19wSkJqaEZYbWx2b0sxdlQzZTlZV3ExN3d2NG0wb3dlU21Zdi16bmtMRm90TFcwRERBQVNvNHNUSmt5V3YxcEZJNDlQTDdIY1cwT24xbWh6ejhZblRkUkVrU3JoTFUwdHc4UXVYWk9yb2dVaG8?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 10:04:44 GMT",
-        "source": "Financial Times",
+        "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORW1QcUxlSU5qX1ZhV3ZLMlQ2WGRnLXgwOUMtTzZwQ1A0QjZhOXlDaEpibTR2bW5ZN19TWjlTWEhiYXgzU1NwM0V1dDltdmwwTFU5aTRJY1JOVmlEbW5yc0RzZlRpeE9CenAtM0ZIV3duUjVoMFY3XzVraExhRkwzUzB6OHRHMVpKaWgtMk9tRzZIZw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 08:15:18 GMT",
+        "source": "The New York Times",
         "text": null
       },
       {
-        "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBDMnVrSzRUdEZEMlpVSDJRRno1WHc2aWsxbDVkbjI0QWN5cWxGc0tsRHhLTS0tR05rZS1LUzVwdDR0Vi1SdG45Y0syRWxHVWt5dWJPOFBSVXJ2NXB0UkpVNVdqTGk0OGFHd0hqR1F1bVVhMlNRaHBCdi1yQUhYd9IBgwFBVV95cUxOTG11dTJ2c3NQNVZjXzg3TUJyamJydXBaTHVOcnFsZi1MYVFmQkQ1QVdfUjRVdUdERjZnT01uN0twUE1td1hNQUxSMHQ3ZngwdkxJSnYwQ0I3WWx4UjduTXVFMHVIcDJ2ZHZUUTdkSFFReGFfc2paOTFGdGd2dHFmVEtaWQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 10:00:01 GMT",
-        "source": "CNBC",
+        "title": "Ban on Chinese cars makes US auto market envy of the world",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 07:54:34 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "US says China inaccurately quoted Trump on Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 07:40:04 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EcjgtX2tEUG5oT2hKVUh4anVvanJNNlJDdWpObUo1U2oxaGJGMU1KYklXSDVvcG5CNnk1QXRPZU9vck1DUmdaeWZBUFdHMHFzLXE1eklR?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:38:45 GMT",
+        "source": "YouTube",
+        "text": null
+      },
+      {
+        "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2c1dl9kUUt6NUlSNlM1ckMySzg5bFlseFdHVW1pLVZTVTYxblVGMDVTTnJienp3cE85d1R4UWViSUtVNGt4NWVMaXZ1SEtzcEtVZ2VIUXJEbjlwMm9MbF93NEJ1OWtiOFhoVGJBYVExRm80N1VNYUhuYURuTENDc1hoQ3I1YUF1Ym1zMXVwMmxfR0JmMGJPMmFncw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:38:00 GMT",
+        "source": "The Guardian",
         "text": [
-          "Senate Banking Committee Chair Tim Scott, R-S.C., is set to press Commerce Secretary Howard Lutnick on Thursday over whether his department acted quickly enough to stop advanced Nvidia chips from reaching China through intermediaries.",
-          "Lutnick backed out of a Dec. 10 hearing, a reversal Scott called \"troubling and potentially telling.\" Scott demanded that the Commerce Department preserve records related to Nvidia and Megaspeed, a Singapore-based company at the center of suspected chip diversion.",
-          "Lutnick later agreed to a closed-door, transcribed interview on Dec. 17 before saying on X that he would testify publicly that day. The committee voted on Dec. 3 to authorize a subpoena if he did not appear voluntarily.",
-          "\"Support for a nomination does not diminish our responsibility to exercise oversight,\" Scott said in prepared remarks released Thursday. \"Nor should legitimate oversight be interpreted as opposition to an administration or an individual.\"",
-          "The hearing is scheduled to begin at 9 a.m. ET.",
-          "The Commerce Department added Megaspeed to a U.S. trade blacklist in November.",
-          "In a letter on Monday, four senators from both parties urged Lutnick to immediately suspend or revoke all active export licenses for Nvidia artificial-intelligence chips and servers headed to China or to intermediaries in Southeast Asia, including Singapore, Malaysia, Thailand and Vietnam.",
-          "They also called for independent, in-person checks of end users before Commerce issues new licenses for advanced AI chips and servers.",
-          "The hearing follows a private dinner Tuesday in Miami where President Donald Trump told Chinese President Xi Jinping that the U.S. was willing to export more chips to China, according to China's Ministry of Foreign Affairs.",
-          "Its account did not specify which chips Trump meant or whether U.S. export rules would change.",
-          "Earlier Tuesday, Reuters reported that Nvidia told Chinese customers it was suspending shipments of several AI chips it is permitted to sell in China.",
-          "\"The American people deserve clarity, candor, and accountability from their public servants,\" Scott said in his prepared remarks. \"They deserve serious answers to serious questions.\""
+          "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader",
+          "The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing.",
+          "After a dinner between the US and Chinese presidents in Miami on Tuesday, China’s ministry of foreign affairs described Trump as saying: “The United States does not support the views and actions of the leader of the Taiwan region.”",
+          "The comments prompted outrage in Taipei, which accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island.",
+          "A US state department official said in a statement on Friday: “We do not intend to ​disclose the president’s private conversations, but that is an inaccurate quote from ​China’s foreign ministry.",
+          "“Our policy on Taiwan has not changed,” the official said. “We continue standing with friends and allies ​across the Indo-Pacific to advance our shared prosperity, security and values – that ​includes Taiwan.”",
+          "Trump said after his dinner with Xi that Taiwan was discussed “very little” in the meeting.",
+          "Taiwan is a self-governing island of more than 20 million people that China claims as part of its territory. The US does not have formal diplomatic relations with Taiwan but is bound by law to provide it with the means to defend itself against a possible Chinese incursion, most notably through arms sales.",
+          "Last year, Trump approved an $11bn arms package for Taiwan, the largest ever. But after meeting with Xi in Beijing in May this year, Trump paused a second package, worth $14bn, which remains on hold.",
+          "Taiwan’s air force said on Friday that it had received three F-16V fighter jets from the US, part of a seperate $30bn backlog of orders which have been delayed because of supply chain and production issues. The air force said a further three jets were expected soon.",
+          "Beijing has long urged the US to stop or limit weapons sales to Taiwan. Trump has described the issue as a “very good negotiating chip” for Washington with Beijing.",
+          "Trump and Xi have met four times this year, an unusually frequent schedule for the leaders of the world’s two superpowers. China had framed the meetings as bringing a “strategic stability” to the US-China relationship. Beijing has also described the Taiwan issue as “the most important issue in China-US relations” and has urged Washington to reduce its arms sales to Taipei.",
+          "The US says its policy on Taiwan remains unchanged. Trump has been more focused on securing wins from China in terms of trade, rare earths, AI and diplomacy in the Middle East.",
+          "But this year’s meetings have produced few tangible breakthroughs. The US and China are expected to agree to an extension to the truce in the trade war, which is due to expire on 10 January."
         ]
       },
       {
-        "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJQZ2VaTk5rVmY4VGNnZl9FdWsxb0NQcWI1NXIyTjNFOGNkbkYydEFheDhIMEYzdTlmQzJOV2FNcTNqM3BTeDVCTUhWVVR2aElSeG1jQzI2b05QNWUyVmpLSWhabTJONWFWcWp1Z3R1R2lWMW1iVkRGSmdLYVljbnRrVDIwQQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 10:00:00 GMT",
-        "source": "NPR",
+        "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:37:54 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "China's new measures to promote global yuan use",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVEpkcDA3UVB3LTdmSjhUZ0YyRkRRQmNzS2kxbG9MN294VEsxRkVHeDZXcGZsRVo5TjdrajZMd0VwWTlEM1VobU5SRzUwbEQxVjEwR3VhMTFUT2xrX2hmQ1JNUzRKbnZ3V0pKVGNTQ3dhYVpYUkItTTNhbFdKZFc1T2k1bDlGZ0JBS0RQMGxfRVN0ankxV0NXZDk5ekwyOU1zSkh3M0ViYTc2bUFManZ4TEpwenpkQlFhWFJR?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:15:30 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 06:14:56 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYjdtUFVCMDVfYTlwMDBSazdndjloazVrUTRHMGRYblFra0pLRGhoMUUxX3E5dXBtLWNUeXU5X2I1LUZNWnpjeFF5ODJoZG11Q2RiRFJyUlpzbmY0ekFzWW5qTnpyZnpNZFZLa1JhTC04TFpGdDBYem9IR0VZUTlrMUZPU1hvSUM5a25ZcDdMQWRta1RBR19wbEVGUHdhdjlqbm1acW5id3B1UlctRnRjZGhTaGx1ak4xdXd5eg?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 05:58:00 GMT",
+        "source": "Bloomberg",
+        "text": null
+      },
+      {
+        "title": "China National Team Changes Stock-Buying Strategy, Citic Says",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWExKcFVIaWxNUVFKN3BHVG83YXhPS2k0Vm1ZcXNobjNTejFBam1XaUR1UmRDTHNIVGdZMTcyX1pnQTh3RlU0NHZFdGNoYmFZaldwSW4tc2dmeVgwZl9Bb1MtckJnRUNTRmJGSG11ajVsTXBJTmQ2ZFcxb1dFY2pIU09zWjBZQXFSZ1JnQUpJTzFRVTJIcVB3Rjljb252Tkhaa2RYUTROTVc3MXhzVHFGNA?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 04:23:00 GMT",
+        "source": "Bloomberg",
+        "text": null
+      },
+      {
+        "title": "China, Sri Lanka agree to strengthen maritime ties",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTndUQzlTbk1XMXlvREZtMndSbElvYnlFci1xdU1UYVJYUWJaVmlnNGVnTUlxZHN5YTNyWlJqdW9BMkI3S3pTb2FNMVlRRnczVi14Q0VUQWRpNngyVHpRUUxEZ2ZwWjh5MWN2c1pLaDJETDBkWWtZNWplNjFCSXQ0UF9rMlFpV2lZSVdscjkzRU96SVE4NW1WR2ZB?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 02:00:05 GMT",
+        "source": "Reuters",
+        "text": null
+      },
+      {
+        "title": "Howard Lutnick grilled over Nvidia chips diverted to China",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vQ05hR1FRckxaR2UwU0g4ZjZoemtybEVvanFjRFNudTNFa0VPSWFwQ2h4TGlITS1CZTNMN0Q2RUd6VGZ5aXlxUDByeWZ2YklmYmhFT0dB?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 01:19:39 GMT",
+        "source": "YouTube",
+        "text": null
+      },
+      {
+        "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU21RTjQ5RkhIRk1vWjRXcUJYWmZtV1BJS2RzNVFHSU82U1Jyd3dXS082QUpFQVJQdUpJczRnbmRQOXdxTVMzRXp2bGVrYjRYZjRZY0Jsc3BCT3JJaGpCUXctazFIbVVPOWtQZTVLUjd3TnRvQVBCbWxWRUZSWjZKcUdOX0dNUllIajM3cXh6cnFWQmZSNHE0U3Iya094aGRRbE5IMEV5YzZlVk1qU3ZGMW5OUmc3N2Fzbkh3VA?oc=5",
+        "pubDate": "Fri, 18 Dec 2026 00:47:00 GMT",
+        "source": "The Guardian",
         "text": [
-          "Employees work in an office building  in Midtown New York City, on January 26, 2021.\n                \n                    \n                    Timothy A. Clary/AFP via Getty Images\n                    \n                \n                hide caption",
-          "Bill Curtis spent three decades making furniture in North Carolina only to see his job go to China where workers earned a fraction of his pay. Curtis was devastated.",
-          "NPR first talked to him almost 20 years ago.",
-          "\"The first two or three weeks is a sense of guilt,\" he said in a 2007 interview from his home in Lenoir, once synonymous with furniture making. \"It takes a month to figure out: I didn't do anything wrong. It was — after that — a feeling of betrayal.\"",
-          "Curtis returned to school to try to land a job at a new Google data center. But in a story common back then, he ended up working at a prison and a Walmart, seven days a week.",
-          "Bill Curtis, pictured here in 2009, lost his decades-long job making furniture in North Carolina when manufacturing moved to China.\n                \n                    \n                    Frank Langfitt/NPR\n                    \n                \n                hide caption",
-          "Curtis, 72, is retired now and has five grandchildren. He acknowledges he's no expert, but offers this advice for American officials trying to mitigate AI's impact on jobs: Invest in training now for work that can't be replaced by Artificial Intelligence.",
-          "\"Focus on the workforce,\" he urged in a phone call last week. \"These kids are learning to work with their hands, and they're making good money.\"",
-          "As the U.S. tries to prepare for the labor fallout from AI, it has at least one advantage. America has seen a version of this movie before.",
-          "In the 2000s, Bill Curtis was among those laid off when an estimated 1.5 million manufacturing jobs disappeared as companies transferred work to China. It happened so quickly, it became known as the China Shock.",
-          "The loss of those jobs hollowed out industrial towns and triggered a backlash that reshaped American politics. In his first run, President Trump campaigned on bringing lost manufacturing jobs back from China.",
-          "\"We can't continue to allow China to rape our country,\" he told supporters at campaign rallies.",
-          "Frustrated blue-collar workers - Curtis among them - helped power Trump's win in 2016.",
-          "\"This is where it happened,\" said Howard Rosen, an economist who spent decades studying trade policy and how to help workers move from job to job. \"This is the birth of Donald Trump.\"",
-          "Economists and government officials from the China Shock era say there are lessons from that time to help workers navigate AI and prevent another backlash. David Autor, an MIT economics professor who helped coin the term, China Shock, said some who lost their jobs refused to take lower paying ones and fell out of the labor market.",
-          "\"People find it very stigmatizing and unpleasant to take a lower-paid job,\" said Autor. \"They feel, 'that's beneath my dignity.'\"",
-          "Autor says one thing the federal government can do to help people displaced by AI is to provide wage insurance. Such temporary payments serve as a bridge from a lost, higher salary to a new, lower one.",
+          "Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years",
+          "The US House overwhelmingly passed legislation ⁠Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant ⁠US auto legislation ⁠in decades ​to President Donald Trump.",
+          "The bill would ban the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea.",
+          "The focus of the bill has been China, whose car industry has begun to rival that of the US. Chinese automakers have been particularly successful in the electric vehicle market, producing relatively inexpensive models that have gained traction around the world.",
+          "Known as the Connected Vehicle Security Act, the legislation approved by the House on a 405-7 vote was unanimously approved by the Senate Wednesday. It now heads to Trump’s desk for a signature.",
+          "It ⁠would allow the commerce department to extend the ban indefinitely on national security grounds and could effectively keep Chinese vehicles out of the ⁠US market, the world’s most profitable place to sell cars, for at least a generation. ​It would extend the prohibitions to ‌Chinese heavy-duty trucks and buses ‌by 2032.",
+          "Lawmakers argue Chinese automakers could win a significant share of the US auto market, ‌forcing domestic plant closures and imperilling US national security because the cars collect data from American drivers.",
+          "Critics say the bill will keep out low-cost, high-quality electric vehicles at a time when US companies are dropping EV models.",
+          "Trump said in September he would not oppose Chinese automakers building cars in the US despite widespread opposition from ‌US lawmakers and car companies. The White House did not immediately say if he will sign the bill.",
+          "The legislation came in the same week Trump extended VIP treatment to Chinese leader Xi Jinping in Miami, piling praises on him, when the two countries are locked in a tech and economic competition.",
+          "Upon the Senate’s approval of the bill, China’s foreign ministry spokesperson, Guo Jiakun, said China urges the US to respect market principles and “stop politicising and weaponizing economic and trade issues”.",
+          "He added at a regular briefing that Beijing will monitor the developments and will “take measures to resolutely safeguard the legitimate rights and interests of Chinese companies”.",
+          "US lawmakers have cited massive job losses ​in Europe, where Chinese automakers have gained significant market share, including Ford’s announcement it would halt vehicle production at its century-old factory in Germany.",
+          "The measure has prompted sharp objections from China, which sees car exports as a crucial pillar for growth as its domestic economy sputters. ⁠Beijing recently summoned GM and other automakers for discussions on the ban, ​which the automakers support.",
+          "A change ​was made to the threshold ​where minority ownership by Chinese investors would trigger the law’s requirements, clearing ​the way for ‌its passage.",
+          "Chinese EVs ​face roughly 100% ​tariffs in the US as well.",
           "[continua sulla fonte originale]"
         ]
-      },
-      {
-        "title": "Lutnick to face questions about how restricted Nvidia chips allegedly ended up in China",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNTlvUDFnbmZtYzdYeElCd0hmWm5xS0JwaHJkWFhCUENWMHhWWjhRblJsMTduQ2xQUUh5UGxpZlcxb1NUejl4N2JVNE0wcS1vXy05em9QbXZXTDFXcVZ5SXBVeU9HSk52dllRTV9xOFROVjZJZ3dPMjl1S1dkRURBTEc3Q3FDaTZNblpWTHh2Tk9fT1lBS2R0Y09XdWE0Nndjc21BNDN0RXlHdHlNVkRR0gG0AUFVX3lxTE9STVllSzc2VkRucHRjRXAwWktTa3dEWTBZU2tRTHFLRlRWenFGZGczNG84MjhPSDBJWE1lX1lVN2R4V0k4LWJ2MXpVTndGU0VWN2xYVWJVRHhQb3JrZm1uUkxwWDUtOFFWRmI4WVJoY19ZQ3dlM0YwUDBpV09BMF9ZeThXa3lDbVlKOF9nQ01sUS1wbjZhZ2l3RzM4aHRNZEhVZnU0WV9iT29WRXZGMWFOQnE1YQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 09:57:35 GMT",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "text": null
-      },
-      {
-        "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 09:40:18 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 08:44:17 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "Taiwan says it reached agreement with China on new airport to ensure flight safety",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORW45YmRBcXhuNElHc1dGMENYdzVTZ1dqWGtqaTU5RTNTRjJFTkU3SmtXSTZfcHJUYzBiSkVIMVN3S1B0UjQ0VnBpZDkyVjYtRGxKNFhqeVVwTUtDUGw2NWw4S2lmR2F6X0dtRFBvUHNhQ05RT0t4cl83Z0FSWUhKNThVZHNiQlZqc0hyTVJRYTlhUGpjclVneWdHRS0yS1hzWTh5MFA4S0hDWjJBY1R3QWx5ZE1CaXQxSmlzNUMwLVdvUQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 08:37:43 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "US Senate passes Chinese car ban through at least 2042",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmhUZGZpa0ZtZDF5QkNKY04yTW1EWUxPRWVhMGdfYzVZOVMwQ195eU0za2poOVRRSXFSWUg3QmNwd004RkdkZl95dnlsUS14dkRBUVlWN0Y3V2ZvdnZIcGdlZ2ROVzhQTmtXRWhpUkZKWElNNXZzMjQwWjZxLVNjOEw4TmUzSDZaVllESFlJN3V2eDZyRHlkZg?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 08:28:40 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 07:38:24 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 07:23:06 GMT",
-        "source": "Reuters",
-        "text": null
-      },
-      {
-        "title": "Suspect in Air Force base bombing attempt expelled from China, arrested by FBI",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU0xmNFBsNkZURDVpeWRMSXgzcnBkQ2g4TEtVdlVqV0EtTnpxUUJ5UWt5elJvQzQ0bjlnYVpINzdMcnlJdzIzRFRwMXM4WjR3T2VDQnF2OXp1YzdJNmtVcm0td0tPWWJ3MlVYc09UNm9lX1RRbGo3TndJTmFwR0R5WWpZanhBTXNKeXZ6SWJRU2hTT0drNmx0ZWxtSmtnLXg2QlVvYjdvLVlsV2VTeGoxMXdQYTl6TmJDbmJpNUJVVGRveWg5WHZySHdB?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 07:14:41 GMT",
-        "source": "The Washington Post",
-        "text": null
-      },
-      {
-        "title": "Daniel Duggan: Former Marine accused of training Chinese military pilots has been extradited to the US",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeDJEYlpDNXZLNlYtRzlRVktDYWNYSHpINEJNR0F5LUVTUUhfVEp6c1F0V3drZlZJVm1rTmdiV3FZRHZYMEhfbXctS1VTRzVaQ0xsWHF1LXVJb1lXVFV0Vm83bVd2YU45d1IzNXpEamFtWjBkajBPYkxJZjRIOWdrZnpOWS1wZ0cxS0ZjRWdkMlhuWExhX21vQVBURFRua09iV2c?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 05:26:18 GMT",
-        "source": "CNN",
-        "text": null
-      },
-      {
-        "title": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjRqeVMzTUg0Wmp0Q01yZklGSXVoSWhFYVAzRV9QazhobnF1aXFxUDFMcUtzMFdhcTZsMnhOZVZ3eHpjbWlvUDBBeUl3SWdoc3ZSSU9SRDJPVG51ZmUzV2x1TEJDWFpmMFY0eWhDNGZSUjlYOUl6UGJUVmdzZ1ZDUG1KRm5FdFIzUm9oamFBeGRwa3BROWljQ2xVNHpzYVBzX0hIUA?oc=5",
-        "pubDate": "Thu, 17 Dec 2026 05:25:00 GMT",
-        "source": "The Washington Post",
-        "text": null
       }
     ]
   }
